@@ -14,6 +14,8 @@
   var ROOT = document.documentElement.getAttribute("data-root") || "";
   var PAGE = document.documentElement.getAttribute("data-page") || "";
   var GUM = CONFIG.gumroad || {};
+  var SITE_URL = (CONFIG.siteUrl || "https://urihalka-cmyk.github.io/-1").replace(/\/$/, "");
+  var SITE_HOST = SITE_URL.replace(/^https?:\/\//, "");
   var FX_DEFAULT = { USD: (CONFIG.fx && CONFIG.fx.usd) || 26300, KRW: (CONFIG.fx && CONFIG.fx.krw) || 19 };
 
   function $(sel, root) {
@@ -49,13 +51,13 @@
     }
   }
   function fmtVND(v) {
-    return numStr(v, 0) + " VND";
+    return numStr(v, 0) + "\u00A0VND";
   }
   function fmtUSD(v) {
     return "$" + numStr(v, 2);
   }
   function fmtKRW(v) {
-    return numStr(v, 0) + " KRW";
+    return numStr(v, 0) + "\u00A0KRW";
   }
   function fmtCur(v, cur) {
     return cur === "USD" ? fmtUSD(v) : cur === "KRW" ? fmtKRW(v) : fmtVND(v);
@@ -64,8 +66,12 @@
     if (!isFinite(v)) return "—";
     return numStr(Math.round(v * 100) / 100, 0) + "%";
   }
+  function fmtPct1(v) {
+    if (!isFinite(v)) return "—";
+    return numStr(Math.round(v * 10) / 10, 1) + "%";
+  }
   function fmtCbm(v) {
-    return numStr(v, 2) + " CBM";
+    return numStr(v, 2) + "\u00A0CBM";
   }
   function dateStr(d) {
     d = d || new Date();
@@ -98,7 +104,7 @@
     function sync() {
       if (!btn) return;
       var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      btn.textContent = dark ? "☀" : "☾";
+      btn.textContent = dark ? "☀️" : "🌙";
       btn.setAttribute("aria-pressed", dark ? "true" : "false");
     }
     on(btn, "click", function () {
@@ -208,6 +214,9 @@
     if (box) box.hidden = !active;
     if (cta) cta.hidden = active;
     if (lic) lic.hidden = active;
+    $$("[data-pro-hide]").forEach(function (el) {
+      el.hidden = active;
+    });
     var keyInput = $("#pro-license-input");
     var st = Pro.read();
     if (keyInput && st.key && !active && !keyInput.value) keyInput.value = st.key;
@@ -576,7 +585,7 @@
       ".note{font-size:11px;color:#5a6a80;margin-top:24px;border-top:1px solid #d8e1ec;padding-top:10px}.foot{font-size:11px;color:#8aa0b5;margin-top:4px}" +
       "@media print{body{margin:14mm}}";
     var h = "";
-    h += '<div class="head"><div><div class="brand">VietTradeCalc</div><div class="url">urihalka-cmyk.github.io/viettradecalc</div></div><div class="url">' + esc(rep.date) + "</div></div>";
+    h += '<div class="head"><div><div class="brand">VietTradeCalc</div><div class="url">' + esc(SITE_HOST) + '</div></div><div class="url">' + esc(rep.date) + "</div></div>";
     h += "<h1>" + esc(rep.title) + "</h1>";
     if (rep.subtitle) h += '<p class="sub">' + esc(rep.subtitle) + "</p>";
     if (rep.inputs.length) {
@@ -777,7 +786,7 @@
       setCell("landed", "amount", fmtVND(r.landed));
       setCell("effective", "base", "—");
       setCell("effective", "rate", "—");
-      setCell("effective", "amount", fmtPct(r.eff));
+      setCell("effective", "amount", fmtPct1(r.eff));
 
       var sctRow = $('#duty-breakdown tr[data-row="sct"]');
       if (sctRow) sctRow.classList.toggle("is-zero", r.sctPct <= 0);
@@ -835,7 +844,7 @@
       lines.push((T.summary_total_tax || "Total taxes payable") + ": " + fmtVND(r.total));
       lines.push((T.summary_landed || "Total landed cost") + ": " + fmtVND(r.landed));
       lines.push((T.summary_effective || "Effective tax rate") + ": " + fmtPct(r.eff));
-      lines.push("— VietTradeCalc · https://urihalka-cmyk.github.io/viettradecalc/");
+      lines.push("— VietTradeCalc · " + SITE_URL + "/");
       copyText(lines.join("\n"));
     }
     function saveCalc() {
@@ -1078,7 +1087,7 @@
       lines.push("CIT: " + fmtVND(r.cit) + " · VAT: " + fmtVND(r.vat));
       lines.push((T.fct_res_total || "Total FCT payable") + ": " + fmtVND(r.total));
       lines.push((T.fct_res_cost || "Total cost to Vietnamese payer") + ": " + fmtVND(r.payerCost));
-      lines.push("— VietTradeCalc · https://urihalka-cmyk.github.io/viettradecalc/");
+      lines.push("— VietTradeCalc · " + SITE_URL + "/");
       copyText(lines.join("\n"));
     }
     function saveCalc() {
@@ -1435,12 +1444,12 @@
         lines.push(typeName(res.id) + ": " + res.required + " · " + fmtPct(res.fillV));
       });
       lines.push((T.cbm_res_transport || "Estimated inland trucking cost") + ": " + fmtVND(r.transport));
-      lines.push("— VietTradeCalc · https://urihalka-cmyk.github.io/viettradecalc/");
+      lines.push("— VietTradeCalc · " + SITE_URL + "/");
       copyText(lines.join("\n"));
     }
 
     on(addBtn, "click", function () {
-      requirePro(function () {
+      function addAndFocus() {
         addRow(null);
         var rs = rows();
         var last = rs[rs.length - 1];
@@ -1450,7 +1459,9 @@
             inp.focus();
           } catch (e) {}
         }
-      });
+      }
+      if (rows().length < freeLimit) addAndFocus();
+      else requirePro(addAndFocus);
     });
     rowsEl.addEventListener("click", function (e) {
       var del = e.target.closest ? e.target.closest("[data-del]") : null;

@@ -25,12 +25,13 @@ LANGS = ["en", "ko", "vi"]
 TEXTS = {"en": texts_en.T, "ko": texts_ko.T, "vi": texts_vi.T}
 JSTEXT = {"en": texts_en.JS, "ko": texts_ko.JS, "vi": texts_vi.JS}
 
-BASE = "https://urihalka-cmyk.github.io/viettradecalc"
+BASE = "https://urihalka-cmyk.github.io/-1"
 SLUGS = ["index", "fct-calculator", "cbm-container-calculator", "guide"]
 PAGE_KEYS = {"index": "duty", "fct-calculator": "fct", "cbm-container-calculator": "cbm", "guide": "guide"}
 OG_LOCALE = {"en": "en_US", "ko": "ko_KR", "vi": "vi_VN"}
 LANG_LABEL = {"en": "EN", "ko": "한국어", "vi": "VI"}
 LASTMOD = "2026-12-19"
+ASSET_VER = "20261219d"
 
 GUM = {
     "cipl": "https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist",
@@ -181,7 +182,7 @@ def header_html(lang, slug, t):
     <nav class="main-nav" aria-label="Main">{nav}</nav>
     <div class="header-actions">
       <div class="lang-switch" role="group" aria-label="Language">{lang_links}</div>
-      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
       <button type="button" class="btn btn-sm btn-ghost" data-open-saved>{E(t["nav_saved"])}</button>
       <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
     </div>
@@ -259,7 +260,7 @@ def pro_modal_html(lang, slug, t):
       </div>
       <a class="btn btn-accent" href="{GUM['cipl']}?wanted=true" target="_blank" rel="noopener">{E(t['pro_cta'])}</a>
     </div>
-    <p class="field-hint">{E(t['pro_after_buy'])}</p>
+    <p class="field-hint" data-pro-hide>{E(t['pro_after_buy'])}</p>
     <div class="license-box" id="pro-license-box">
       <h3>{E(t['pro_license_title'])}</h3>
       <p class="license-help">{E(t['pro_license_help'])}</p>
@@ -330,7 +331,7 @@ def page(lang, slug, title, desc, body, toc=""):
 <meta name="twitter:image" content="{BASE}/assets/img/og-cover.png">
 <link rel="icon" href="{rp}assets/img/favicon.svg" type="image/svg+xml">
 {fonts}
-<link rel="stylesheet" href="{rp}assets/css/style.css">
+<link rel="stylesheet" href="{rp}assets/css/style.css?v={ASSET_VER}">
 {scripts}
 {jsonld(lang, slug, TEXTS[lang], desc)}
 </head>
@@ -339,9 +340,9 @@ def page(lang, slug, title, desc, body, toc=""):
 {body}
 {footer_html(lang, slug, TEXTS[lang])}
 {pro_modal_html(lang, slug, TEXTS[lang])}
-<script src="{rp}assets/js/config.js"></script>
-<script src="{rp}assets/js/i18n.js"></script>
-<script src="{rp}assets/js/app.js"></script>
+<script src="{rp}assets/js/config.js?v={ASSET_VER}"></script>
+<script src="{rp}assets/js/i18n.js?v={ASSET_VER}"></script>
+<script src="{rp}assets/js/app.js?v={ASSET_VER}"></script>
 </body>
 </html>
 """
@@ -373,7 +374,7 @@ def duty_calc_html(t):
         <div><h2>{E(t['duty_title'])}</h2><p>{E(t['duty_subtitle'])}</p></div>
         <span class="pill pill-light">{E(t['duty_badge'])}</span>
       </div>
-      <div class="field-row field-row-3">
+      <div class="field-row">
         <div class="field">
           <label for="duty-cif">{E(t['duty_cif'])}</label>
           <input id="duty-cif" type="number" inputmode="decimal" min="0" step="100" value="50000">
@@ -386,12 +387,12 @@ def duty_calc_html(t):
             <option value="VND">VND — Vietnamese Dong</option>
           </select>
         </div>
-        <div class="field" id="duty-fx-wrap">
-          <label for="duty-fx">{E(t['duty_fx'])} <span id="duty-fx-unit">USD</span> = ? VND)</label>
-          <input id="duty-fx" type="number" inputmode="decimal" min="0" step="0.01" value="26300">
-        </div>
       </div>
-      <p class="field-hint" id="duty-fx-hint" style="margin-top:-6px;margin-bottom:12px">{E(t['duty_fx_hint'])}</p>
+      <div class="field" id="duty-fx-wrap">
+        <label for="duty-fx">{E(t['duty_fx'])} <span id="duty-fx-unit">USD</span> = ? VND)</label>
+        <input id="duty-fx" type="number" inputmode="decimal" min="0" step="0.01" value="26300">
+        <span class="field-hint">{E(t['duty_fx_hint'])}</span>
+      </div>
       <div class="field-row">
         <div class="field">
           <label for="duty-group">{E(t['duty_group'])}</label>
@@ -480,7 +481,7 @@ def fct_calc_html(t):
         <div><h2>{E(t['fct_title'])}</h2><p>{E(t['fct_subtitle'])}</p></div>
         <span class="pill pill-light">{E(t['fct_badge'])}</span>
       </div>
-      <div class="field-row field-row-3">
+      <div class="field-row">
         <div class="field">
           <label for="fct-amount">{E(t['fct_amount'])}</label>
           <input id="fct-amount" type="number" inputmode="decimal" min="0" step="100" value="100000">
@@ -493,12 +494,12 @@ def fct_calc_html(t):
             <option value="VND">VND — Vietnamese Dong</option>
           </select>
         </div>
-        <div class="field" id="fct-fx-wrap">
-          <label for="fct-fx">{E(t['fct_fx'])} <span id="fct-fx-unit">USD</span> = ? VND)</label>
-          <input id="fct-fx" type="number" inputmode="decimal" min="0" step="0.01" value="26300">
-        </div>
       </div>
-      <p class="field-hint" style="margin-top:-6px;margin-bottom:12px">{E(t['fct_fx_hint'])}</p>
+      <div class="field" id="fct-fx-wrap">
+        <label for="fct-fx">{E(t['fct_fx'])} <span id="fct-fx-unit">USD</span> = ? VND)</label>
+        <input id="fct-fx" type="number" inputmode="decimal" min="0" step="0.01" value="26300">
+        <span class="field-hint">{E(t['fct_fx_hint'])}</span>
+      </div>
       <div class="field">
         <label for="fct-preset">{E(t['fct_preset'])}</label>
         <select id="fct-preset">{preset_opts}</select>
@@ -644,12 +645,12 @@ def cbm_calc_html(t):
         <div class="result-hero-item">
           <span class="res-label">{E(t['cbm_res_total_cbm'])}</span>
           <strong class="res-big" id="cbm-out-cbm">—</strong>
-          <span class="res-sub"><span id="cbm-out-weight">—</span> · <span id="cbm-out-units">—</span> · <span id="cbm-out-density">—</span></span>
+          <span class="res-sub"><span id="cbm-out-weight">—</span> · <span id="cbm-out-units">—</span> {E(t['cbm_units_word'])} · <span id="cbm-out-density">—</span></span>
         </div>
         <div class="result-hero-item accent">
           <span class="res-label">{E(t['cbm_res_transport'])}</span>
           <strong class="res-big" id="cbm-out-transport">—</strong>
-          <span class="res-sub"><span id="cbm-out-transport-container">—</span></span>
+          <span class="res-sub">{E(t['cbm_per_container_prefix'])} <span id="cbm-out-transport-container">—</span></span>
         </div>
       </div>
       <p class="res-sub" id="cbm-out-best" style="margin:0;font-weight:700"></p>

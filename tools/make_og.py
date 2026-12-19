@@ -66,7 +66,7 @@ for label, x in chips:
     d.rounded_rectangle([x, 528, x + tw + 40, 582], radius=27, fill=(255, 255, 255, 26), outline=(255, 255, 255, 80), width=2)
     d.text((x + 20, 539), label, font=f_chip, fill=(255, 255, 255, 255))
 
-url = "urihalka-cmyk.github.io/viettradecalc"
+url = "urihalka-cmyk.github.io/-1"
 tw = d.textlength(url, font=f_url)
 d.text((W - tw - 64, 540), url, font=f_url, fill=(190, 222, 232, 255))
 

@@ -1,6 +1,9 @@
 # VietTradeCalc — Vietnam Import Duty, VAT, FCT & Container Calculators
 
-**Live site:** https://urihalka-cmyk.github.io/viettradecalc/
+**Live site:** https://urihalka-cmyk.github.io/-1/  
+**Repository:** https://github.com/urihalka-cmyk/-1 (GitHub Pages is published from the `gh-pages` branch; `main` holds the same source)
+
+> If the repository is renamed (e.g. to `viettradecalc`), change `BASE` at the top of `tools/build.py` and `siteUrl` in `assets/js/config.js`, run `python3 tools/build.py`, then push both branches. GitHub Pages will serve the site at the new `https://urihalka-cmyk.github.io/<repo>/` URL.
 
 A free, static **micro-SaaS** web app that helps importers, exporters, customs brokers and logistics teams working with Vietnam estimate their landed cost and tax in seconds — in **English, 한국어 and Tiếng Việt**.
 
@@ -68,7 +71,7 @@ python3 tools/make_og.py      # regenerates assets/img/og-cover.png
 ## Switching to a dedicated Gumroad Pro product
 
 1. Create the product in Gumroad (e.g. **VietTradeCalc Pro**, $14, enable *Generate a unique license key per sale*).
-2. Update `assets/js/config.js`:
+2. Update `assets/js/config.js` (generated from `tools/build.py` → `write_js_assets()`):
    - `gumroad.proCheckoutUrl` → `https://halka2.gumroad.com/l/<pro-permalink>?wanted=true`
    - `gumroad.licenseProductId` → `<pro-permalink>`
    - `gumroad.toolkits` — keep the three existing toolkit links as the side/bottom banner

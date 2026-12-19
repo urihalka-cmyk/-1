@@ -1,6 +1,6 @@
 /* VietTradeCalc configuration — edit Gumroad links / presets here and rebuild (python3 tools/build.py) */
 window.VTC_CONFIG = {
-  "siteUrl": "https://urihalka-cmyk.github.io/viettradecalc",
+  "siteUrl": "https://urihalka-cmyk.github.io/-1",
   "gumroad": {
     "store": "https://halka2.gumroad.com",
     "proCheckoutUrl": "https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist?wanted=true",
