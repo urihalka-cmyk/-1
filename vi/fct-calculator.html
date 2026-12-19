@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="vi" data-root="../" data-page="fct">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Công cụ tính thuế nhà thầu nước ngoài (FCT) 2026 — VAT &amp; TNDN | VietTradeCalc</title>
+<meta name="description" content="Tính thuế nhà thầu nước ngoài tại Việt Nam trong vài giây: tỷ lệ VAT và TNDN cho dịch vụ, bản quyền, xây dựng, hàng hóa theo hợp đồng gross hoặc net. Miễn phí.">
+<meta name="keywords" content="tính thuế nhập khẩu, tính thuế GTGT hàng nhập khẩu, thuế nhập khẩu Việt Nam, landed cost, thuế nhà thầu nước ngoài, FCT, tính CBM, xếp hàng vào container, hải quan Việt Nam, VKFTA, AKFTA, EVFTA, thuế suất MFN, logistics Việt Nam">
+<meta name="author" content="VietTradeCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b6e6a">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/viettradecalc/vi/fct-calculator.html">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/viettradecalc/fct-calculator.html">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/viettradecalc/ko/fct-calculator.html">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/viettradecalc/vi/fct-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/viettradecalc/fct-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VietTradeCalc">
+<meta property="og:title" content="Công cụ tính thuế nhà thầu nước ngoài (FCT) 2026 — VAT &amp; TNDN | VietTradeCalc">
+<meta property="og:description" content="Tính thuế nhà thầu nước ngoài tại Việt Nam trong vài giây: tỷ lệ VAT và TNDN cho dịch vụ, bản quyền, xây dựng, hàng hóa theo hợp đồng gross hoặc net. Miễn phí.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/viettradecalc/vi/fct-calculator.html">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/viettradecalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Công cụ tính thuế nhà thầu nước ngoài (FCT) 2026 — VAT &amp; TNDN | VietTradeCalc">
+<meta name="twitter:description" content="Tính thuế nhà thầu nước ngoài tại Việt Nam trong vài giây: tỷ lệ VAT và TNDN cho dịch vụ, bản quyền, xây dựng, hàng hóa theo hợp đồng gross hoặc net. Miễn phí.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/viettradecalc/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem("vtc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ai là người nộp thuế nhà thầu nước ngoài?", "acceptedAnswer": {"@type": "Answer", "text": "Phần lớn trường hợp, bên Việt Nam khai và nộp thuế thay nhà thầu nước ngoài (cơ chế khấu trừ). FCT là gói thuế theo tỷ lệ gồm VAT và TNDN; nếu nhà thầu nước ngoài đăng ký nộp VAT theo phương pháp khấu trừ thì áp dụng đăng ký, kê khai VAT riêng."}}, {"@type": "Question", "name": "Vì sao cung cấp thuần hàng hóa không chịu thuế nhà thầu VAT?", "acceptedAnswer": {"@type": "Answer", "text": "Chỉ cung cấp hàng hóa (giao theo Incoterms, không thực hiện dịch vụ tại Việt Nam) chịu TNDN 1% và không có VAT theo tỷ lệ. Nếu kèm dịch vụ tại Việt Nam — lắp đặt, bảo hành, marketing, sau bán hàng — phần dịch vụ bị tính thuế riêng (vd VAT 3% + TNDN 2% khi không tách được giá trị máy móc và dịch vụ)."}}, {"@type": "Question", "name": "Tỷ lệ năm 2026 có khác Thông tư 103/2014 không?", "acceptedAnswer": {"@type": "Answer", "text": "Tỷ lệ và công thức TNDN được quy định lại tại Thông tư 20/2026/TT-BTC (hiệu lực 12/3/2026, áp dụng từ kỳ tính thuế 2025), thay thế phần TNDN của Thông tư 103/2014/TT-BTC; phần VAT theo Luật Thuế GTGT 2024 và Thông tư 69/2025/TT-BTC. Các nhóm tỷ lệ vẫn như bảng trên. Hợp đồng ký trước 12/3/2026 theo phương pháp hỗn hợp tiếp tục áp dụng quy định cũ."}}, {"@type": "Question", "name": "Thuế TNDN có tính trên doanh thu chưa gồm VAT không?", "acceptedAnswer": {"@type": "Answer", "text": "Với phương pháp tỷ lệ trực tiếp ở đây, VAT và TNDN đều tính trên cùng doanh thu tính thuế — doanh thu nhà thầu nhận được trước khi trừ các khoản thuế phải nộp. Với hợp đồng net, doanh thu này được quy đổi bằng cách chia số tiền net cho (1 − tỷ lệ VAT − tỷ lệ TNDN)."}}]}]}</script>
+</head>
+<body>
+
+<div class="topbar"><div class="container">Cập nhật 2026: giảm thuế GTGT 2 điểm phần trăm xuống 8% (Nghị quyết 204/2025/QH15) áp dụng cho hàng hóa, dịch vụ đủ điều kiện đến hết 31/12/2026 — sau đó trở lại 10% nếu không được gia hạn. <a href="guide.html#vat">Hướng dẫn 2026 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">VietTradeCalc</span>
+      <small>Công cụ tính toán thương mại Việt Nam</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html">Thuế NK &amp; GTGT</a><a href="fct-calculator.html" aria-current="page">Thuế nhà thầu</a><a href="cbm-container-calculator.html">CBM &amp; Container</a><a href="guide.html">Hướng dẫn 2026</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../fct-calculator.html" hreflang="en" lang="en">EN</a><a href="../ko/fct-calculator.html" hreflang="ko" lang="ko">한국어</a><a href="fct-calculator.html" hreflang="vi" lang="vi" aria-current="true">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-saved>Đã lưu</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges">
+      <span class="pill">🧾 Thông tư 20/2026 &amp; 69/2025</span>
+      <span class="pill">✓ Miễn phí · không cần đăng ký</span>
+    </div>
+    <h1>Thuế nhà thầu nước ngoài <span class="accent">(FCT) — công cụ tính</span></h1>
+    <p class="lead">Bạn cần biết phải khấu trừ bao nhiêu thuế khi trả tiền cho công ty nước ngoài về dịch vụ, bản quyền, phần mềm hay xây dựng tại Việt Nam? Nhập giá trị hợp đồng và chọn loại hoạt động — có ngay thuế TNDN, VAT và tổng chi phí.</p>
+  </div>
+</section>
+<section class="container overlap">
+  <div class="calc-card" id="fct-calc" data-report-title="Kết quả tính thuế nhà thầu nước ngoài (FCT)" data-report-subtitle="Ước tính — tạo bởi VietTradeCalc">
+    <form class="calc-form" id="fct-form" autocomplete="off" novalidate>
+      <div class="calc-title-bar">
+        <div><h2>Công cụ tính thuế nhà thầu nước ngoài</h2><p>Hợp đồng gross hay net, loại hoạt động, tỷ lệ VAT + TNDN — cập nhật tức thì.</p></div>
+        <span class="pill pill-light">Thông tư 20/2026 &amp; 69/2025</span>
+      </div>
+      <div class="field-row field-row-3">
+        <div class="field">
+          <label for="fct-amount">Giá trị hợp đồng</label>
+          <input id="fct-amount" type="number" inputmode="decimal" min="0" step="100" value="100000">
+        </div>
+        <div class="field">
+          <label for="fct-currency">Tiền tệ</label>
+          <select id="fct-currency">
+            <option value="USD">USD — US Dollar</option>
+            <option value="KRW">KRW — Korean Won</option>
+            <option value="VND">VND — Vietnamese Dong</option>
+          </select>
+        </div>
+        <div class="field" id="fct-fx-wrap">
+          <label for="fct-fx">Tỷ giá (1 <span id="fct-fx-unit">USD</span> = ? VND)</label>
+          <input id="fct-fx" type="number" inputmode="decimal" min="0" step="0.01" value="26300">
+        </div>
+      </div>
+      <p class="field-hint" style="margin-top:-6px;margin-bottom:12px">Giá trị mặc định tham khảo — dùng tỷ giá ngân hàng / tỷ giá trung tâm tại ngày thanh toán.</p>
+      <div class="field">
+        <label for="fct-preset">Loại hợp đồng (hoạt động)</label>
+        <select id="fct-preset"><option value="goods">Cung cấp / phân phối hàng hóa (thương mại, Incoterms) — TNDN 1%, không chịu VAT</option><option value="goods_services">Máy móc, thiết bị kèm dịch vụ tại Việt Nam (không tách được) — VAT 3%, TNDN 2%</option><option value="services" selected>Dịch vụ (kể cả cho thuê máy móc, bảo hiểm) — VAT 5%, TNDN 5%</option><option value="construction_incl">Xây dựng, lắp đặt — bao thầu nguyên vật liệu — VAT 3%, TNDN 2%</option><option value="construction_excl">Xây dựng, lắp đặt — không bao thầu nguyên vật liệu (chỉ nhân công) — VAT 5%, TNDN 2%</option><option value="royalty">Bản quyền / cấp phép (sở hữu trí tuệ, phần mềm, công nghệ) — VAT 5%, TNDN 10%</option><option value="hotel">Quản lý khách sạn / nhà hàng / casino — VAT 5%, TNDN 10%</option><option value="transport_other">Vận tải / hoạt động kinh doanh khác — VAT 3%, TNDN 2%</option><option value="custom">Tự nhập tỷ lệ</option></select>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="fct-vat">Tỷ lệ VAT (%)</label>
+          <div class="input-affix"><input id="fct-vat" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="5"><span class="affix">%</span></div>
+        </div>
+        <div class="field">
+          <label for="fct-cit">Tỷ lệ TNDN (%)</label>
+          <div class="input-affix"><input id="fct-cit" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="5"><span class="affix">%</span></div>
+        </div>
+      </div>
+      <div class="field">
+        <span class="field-label" id="fct-mode-label">Cơ sở hợp đồng</span>
+        <div class="segmented" role="radiogroup" aria-labelledby="fct-mode-label">
+          <label for="fct-mode-gross"><input type="radio" id="fct-mode-gross" name="fct-mode" value="gross" checked><span>Hợp đồng gross — giá đã bao gồm thuế</span></label>
+          <label for="fct-mode-net"><input type="radio" id="fct-mode-net" name="fct-mode" value="net"><span>Hợp đồng net — nhà thầu nhận đủ</span></label>
+        </div>
+      </div>
+      <p class="field-hint">Hợp đồng gross: giá thỏa thuận đã bao gồm thuế Việt Nam. VAT và TNDN tính trên giá trị hợp đồng và được khấu trừ từ đó — nhà thầu nhận giá trị trừ FCT.</p>
+      <p class="field-hint">Hợp đồng net: nhà thầu nước ngoài nhận đủ tiền, bên Việt Nam chịu thuế. Doanh thu tính thuế được quy đổi ngược: giá trị hợp đồng ÷ (1 − tỷ lệ VAT − tỷ lệ TNDN); bên Việt Nam trả thêm phần thuế.</p>
+      <div class="calc-actions">
+        <button type="button" class="btn btn-sm" id="fct-reset">Đặt lại</button>
+        <button type="button" class="btn btn-sm" id="fct-copy">Sao chép tóm tắt</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn btn-sm" id="fct-save">Lưu <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="fct-print">PDF / In báo cáo <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="fct-csv">CSV <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="fct-xls">Excel <span class="chip-pro">Pro</span></button>
+      </div>
+    </form>
+    <div class="calc-results" aria-live="polite">
+      <div class="result-hero">
+        <div class="result-hero-item">
+          <span class="res-label">Tổng thuế nhà thầu phải nộp (VAT + TNDN)</span>
+          <strong class="res-big" id="fct-out-total">—</strong>
+          <span class="res-sub" id="fct-out-total-orig"></span>
+        </div>
+        <div class="result-hero-item accent">
+          <span class="res-label">Tổng chi phí của bên Việt Nam</span>
+          <strong class="res-big" id="fct-out-cost">—</strong>
+          <span class="res-sub" id="fct-out-cost-orig"></span>
+        </div>
+      </div>
+      <p class="invalid-msg" id="fct-invalid" hidden>Tỷ lệ VAT + TNDN phải nhỏ hơn 100%.</p>
+      <div class="breakdown-wrap">
+        <table class="breakdown" id="fct-breakdown">
+          <thead><tr><th>Khoản mục</th><th>Cơ sở tính thuế</th><th>Thuế suất</th><th class="num">Số tiền (VND)</th></tr></thead>
+          <tbody>
+            <tr data-row="taxable"><td>Doanh thu tính thuế (chưa gồm VAT)</td><td class="num" data-col="base">—</td><td class="rate-cell" data-col="rate">—</td><td class="num" data-col="amount">—</td></tr>
+            <tr data-row="vat"><td>Thuế GTGT (VAT)</td><td class="num" data-col="base">—</td><td class="rate-cell" data-col="rate">—</td><td class="num" data-col="amount">—</td></tr>
+            <tr data-row="cit"><td>Thuế thu nhập doanh nghiệp (TNDN)</td><td class="num" data-col="base">—</td><td class="rate-cell" data-col="rate">—</td><td class="num" data-col="amount">—</td></tr>
+          </tbody>
+          <tfoot>
+            <tr data-row="total"><td>Tổng thuế nhà thầu phải nộp</td><td data-col="base">—</td><td data-col="rate">—</td><td class="num" data-col="amount">—</td></tr>
+            <tr data-row="net"><td>Nhà thầu thực nhận</td><td data-col="base">—</td><td data-col="rate">—</td><td class="num" data-col="amount">—</td></tr>
+            <tr data-row="cost"><td>Tổng chi phí của bên Việt Nam</td><td data-col="base">—</td><td data-col="rate">—</td><td class="num" data-col="amount">—</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="calc-note">Phương pháp tỷ lệ trực tiếp (VAT trực tiếp + TNDN theo tỷ lệ % doanh thu). Tỷ lệ minh họa theo Thông tư 103/2014/TT-BTC, được cập nhật về TNDN bởi Thông tư 20/2026/TT-BTC và về VAT bởi Thông tư 69/2025/TT-BTC. Hợp đồng ký trước 12/3/2026 theo phương pháp hỗn hợp có thể tiếp tục áp dụng quy định cũ. Giấy phép phần mềm, chuyển giao công nghệ và một số khoản thanh toán sở hữu trí tuệ có thể được miễn VAT — hãy kiểm tra từng trường hợp.</p>
+    </div>
+  </div>
+</section>
+<section class="section" id="rates">
+  <div class="container">
+    <div class="section-head"><h2>Bảng tỷ lệ thuế nhà thầu (phương pháp tỷ lệ trực tiếp)</h2><p>Tỷ lệ áp dụng trên doanh thu nhận được (chưa gồm VAT) với nhà thầu nộp theo phương pháp trực tiếp. Hợp đồng có nhiều hoạt động: nếu tách được giá trị thì áp tỷ lệ từng phần; nếu không tách được thì áp tỷ lệ cao nhất cho toàn bộ.</p></div>
+    <div class="breakdown-wrap">
+      <table class="breakdown">
+        <thead><tr><th>Hoạt động</th><th class="num">VAT</th><th class="num">TNDN</th></tr></thead>
+        <tbody><tr><td>Cung cấp / phân phối hàng hóa (thương mại, Incoterms)</td><td class="num">0%*</td><td class="num">1%</td></tr><tr><td>Máy móc, thiết bị kèm dịch vụ tại Việt Nam (không tách được)</td><td class="num">3%</td><td class="num">2%</td></tr><tr><td>Dịch vụ (kể cả cho thuê máy móc, bảo hiểm)</td><td class="num">5%</td><td class="num">5%</td></tr><tr><td>Xây dựng, lắp đặt — bao thầu nguyên vật liệu</td><td class="num">3%</td><td class="num">2%</td></tr><tr><td>Xây dựng, lắp đặt — không bao thầu nguyên vật liệu (chỉ nhân công)</td><td class="num">5%</td><td class="num">2%</td></tr><tr><td>Bản quyền / cấp phép (sở hữu trí tuệ, phần mềm, công nghệ)</td><td class="num">5%</td><td class="num">10%</td></tr><tr><td>Quản lý khách sạn / nhà hàng / casino</td><td class="num">5%</td><td class="num">10%</td></tr><tr><td>Vận tải / hoạt động kinh doanh khác</td><td class="num">3%</td><td class="num">2%</td></tr></tbody>
+      </table>
+    </div>
+    <p class="calc-note" style="margin-top:10px">Nguồn: Thông tư 103/2014/TT-BTC (Điều 12–13); TNDN cập nhật bởi Thông tư 20/2026/TT-BTC (hiệu lực 12/3/2026, áp dụng từ kỳ tính thuế 2025); VAT theo Luật Thuế GTGT 48/2024/QH15, Nghị định 181/2025/NĐ-CP và Thông tư 69/2025/TT-BTC. Cung cấp thuần hàng hóa: không áp dụng VAT.</p>
+  </div>
+</section>
+<section class="section section-alt" id="gross-net">
+  <div class="container">
+    <div class="section-head"><h2>Gross hay net — cách ghi giá thay đổi số thuế</h2></div>
+    <div class="grid-2">
+      <div class="card"><div class="card-icon">🇻🇳</div><h3>Hợp đồng gross</h3><p>Hợp đồng dịch vụ USD 100.000 (VAT 5% + TNDN 5%). VAT = 5.000, TNDN = 5.000 → tổng FCT 10.000. Bên Việt Nam khấu trừ 10.000, nhà thầu nhận 90.000. Tổng chi tiền của bên Việt Nam: 100.000.</p></div>
+      <div class="card"><div class="card-icon">🌍</div><h3>Hợp đồng net</h3><p>Nhà thầu phải nhận đủ USD 100.000 không trừ thuế Việt Nam. Doanh thu tính thuế = 100.000 ÷ (1 − 5% − 5%) = 111.111. VAT = 5.556, TNDN = 5.556 → tổng FCT 11.111. Bên Việt Nam trả tổng 111.111 (100.000 cho nhà thầu + 11.111 thuế).</p></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head"><h2>Hỏi đáp về thuế nhà thầu</h2></div>
+    <div class="faq"><details><summary>Ai là người nộp thuế nhà thầu nước ngoài?</summary><p>Phần lớn trường hợp, bên Việt Nam khai và nộp thuế thay nhà thầu nước ngoài (cơ chế khấu trừ). FCT là gói thuế theo tỷ lệ gồm VAT và TNDN; nếu nhà thầu nước ngoài đăng ký nộp VAT theo phương pháp khấu trừ thì áp dụng đăng ký, kê khai VAT riêng.</p></details><details><summary>Vì sao cung cấp thuần hàng hóa không chịu thuế nhà thầu VAT?</summary><p>Chỉ cung cấp hàng hóa (giao theo Incoterms, không thực hiện dịch vụ tại Việt Nam) chịu TNDN 1% và không có VAT theo tỷ lệ. Nếu kèm dịch vụ tại Việt Nam — lắp đặt, bảo hành, marketing, sau bán hàng — phần dịch vụ bị tính thuế riêng (vd VAT 3% + TNDN 2% khi không tách được giá trị máy móc và dịch vụ).</p></details><details><summary>Tỷ lệ năm 2026 có khác Thông tư 103/2014 không?</summary><p>Tỷ lệ và công thức TNDN được quy định lại tại Thông tư 20/2026/TT-BTC (hiệu lực 12/3/2026, áp dụng từ kỳ tính thuế 2025), thay thế phần TNDN của Thông tư 103/2014/TT-BTC; phần VAT theo Luật Thuế GTGT 2024 và Thông tư 69/2025/TT-BTC. Các nhóm tỷ lệ vẫn như bảng trên. Hợp đồng ký trước 12/3/2026 theo phương pháp hỗn hợp tiếp tục áp dụng quy định cũ.</p></details><details><summary>Thuế TNDN có tính trên doanh thu chưa gồm VAT không?</summary><p>Với phương pháp tỷ lệ trực tiếp ở đây, VAT và TNDN đều tính trên cùng doanh thu tính thuế — doanh thu nhà thầu nhận được trước khi trừ các khoản thuế phải nộp. Với hợp đồng net, doanh thu này được quy đổi bằng cách chia số tiền net cho (1 − tỷ lệ VAT − tỷ lệ TNDN).</p></details></div>
+  </div>
+</section>
+<section class="section" id="toolkit">
+  <div class="container">
+    <div class="kit-banner">
+      <div class="kit-head"><h2>Bộ tài liệu thương mại Việt Nam — dành cho nhà nhập khẩu</h2><span>Tải ngay trên Gumroad (thanh toán USD).</span></div>
+      <div class="kit-list"><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist" target="_blank" rel="noopener"><span class="kit-price">$12</span><strong>Checklist CIPL &amp; hải quan nhập khẩu Việt Nam 2026</strong><span>Checklist hóa đơn, packing list, công thức CBM và bẫy VAT với điều kiện DDP — bản tiếng Anh (PDF + Excel).</span><em>Xem trên Gumroad →</em></a><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-import-labelling-nameplate-guide" target="_blank" rel="noopener"><span class="kit-price">$14</span><strong>Hướng dẫn nhãn hàng &amp; biển tên hàng nhập khẩu Việt Nam</strong><span>Checklist trước khi giao hàng, quy cách biển tên, lịch trình và bảng xử phạt 2026 (PDF + Excel).</span><em>Xem trên Gumroad →</em></a><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-bonded-warehouse-survey-toolkit" target="_blank" rel="noopener"><span class="kit-price">$19</span><strong>Bộ mẫu báo cáo khảo sát kho ngoại quan Việt Nam</strong><span>Mẫu báo cáo chỉnh sửa được với 12 phần và checklist Annex 50 điểm (PDF + Word).</span><em>Xem trên Gumroad →</em></a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="index.html"><img src="../assets/img/logo.svg" alt="">VietTradeCalc</a>
+        <p>Công cụ tính nhanh, miễn phí cho doanh nghiệp xuất nhập khẩu và đội ngũ logistics làm việc với Việt Nam: thuế nhập khẩu, VAT, thuế nhà thầu nước ngoài, CBM và xếp container — bằng tiếng Anh, tiếng Hàn và tiếng Việt.</p>
+      </div>
+      <div>
+        <h4>Công cụ tính</h4>
+        <ul><li><a href="index.html">Thuế NK &amp; GTGT</a></li><li><a href="fct-calculator.html">Thuế nhà thầu</a></li><li><a href="cbm-container-calculator.html">CBM &amp; Container</a></li><li><a href="guide.html">Hướng dẫn 2026</a></li><li><a href="#" data-open-pro>★ Nâng cấp Pro</a></li></ul>
+      </div>
+      <div>
+        <h4>Bộ tài liệu thương mại Việt Nam</h4>
+        <ul><li><a href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist" target="_blank" rel="noopener">Checklist CIPL &amp; hải quan nhập khẩu Việt Nam 2026 — $12</a></li><li><a href="https://halka2.gumroad.com/l/vietnam-import-labelling-nameplate-guide" target="_blank" rel="noopener">Hướng dẫn nhãn hàng &amp; biển tên hàng nhập khẩu Việt Nam — $14</a></li><li><a href="https://halka2.gumroad.com/l/vietnam-bonded-warehouse-survey-toolkit" target="_blank" rel="noopener">Bộ mẫu báo cáo khảo sát kho ngoại quan Việt Nam — $19</a></li></ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p>VietTradeCalc chỉ cung cấp số liệu ước tính phục vụ lập kế hoạch. Thuế suất, mã HS, điều kiện xuất xứ FTA và cách tính thuế thay đổi tùy theo hàng hóa và giao dịch — hãy xác nhận với đại lý hải quan, chuyên gia thuế hoặc cơ quan hải quan Việt Nam trước khi khai báo hoặc nộp thuế. VietTradeCalc là công cụ độc lập, không trực thuộc Chính phủ Việt Nam, Tổng cục Hải quan hay bất kỳ cơ quan thuế nào.</p>
+      <p class="copyright">© 2026 VietTradeCalc · urihalka-cmyk.github.io/viettradecalc</p>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Đóng">×</button>
+    <span class="modal-badge">★ VietTradeCalc Pro</span>
+    <h2 id="pro-modal-title">Làm nhiều hơn với Pro</h2>
+    <p class="modal-lead">Báo cáo một chạm, xuất dữ liệu và lưu lịch sử cho chuyên viên xuất nhập khẩu, thuế và logistics.</p>
+    <ul class="pro-feature-list">
+      <li>Báo cáo báo giá &amp; tính thuế một chạm — in hoặc lưu PDF</li>
+      <li>Xuất mọi kết quả ra CSV và Excel (.xls)</li>
+      <li>Không giới hạn mặt hàng trong công cụ CBM &amp; container (miễn phí: tối đa 3 dòng)</li>
+      <li>Lưu phép tính và mở lại từ bất kỳ trang nào</li>
+      <li>Cập nhật ưu tiên khi thuế suất, quy định 2026–2027 thay đổi</li>
+    </ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro đã được kích hoạt trên thiết bị này ✓</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Hủy kích hoạt trên thiết bị này</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">thanh toán một lần</small></div>
+        <div class="price-note">Thanh toán một lần. Hiện đang đi kèm bộ tài liệu Checklist CIPL &amp; hải quan nhập khẩu Việt Nam trên Gumroad.</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist?wanted=true" target="_blank" rel="noopener">Mua Pro trên Gumroad →</a>
+    </div>
+    <p class="field-hint">Sau khi thanh toán, Gumroad gửi mã giấy phép qua email (và trong gumroad.com/library). Nhập mã dưới đây để mở khóa Pro trên thiết bị này.</p>
+    <div class="license-box" id="pro-license-box">
+      <h3>Đã mua rồi? Kích hoạt giấy phép</h3>
+      <p class="license-help">Dán mã giấy phép trong biên nhận hoặc thư viện Gumroad.</p>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="Mã giấy phép Gumroad (vd: 1A2B3C4D-…)" aria-label="Đã mua rồi? Kích hoạt giấy phép">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Xác minh &amp; kích hoạt</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">Mã được xác minh trực tiếp với Gumroad License API (api.gumroad.com) và chỉ lưu trên trình duyệt này. Sản phẩm VietTradeCalc Pro riêng sẽ ra mắt sớm — trong thời gian chờ, Pro đi kèm bộ tài liệu Checklist CIPL &amp; hải quan.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">Giá USD · thanh toán một lần, không đăng ký định kỳ · hoàn tiền theo chính sách Gumroad.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="saved-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="saved-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Đóng">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="saved-modal-title">Phép tính đã lưu</h2>
+    <p class="modal-lead">Các phép tính đã lưu chỉ nằm trong trình duyệt này (localStorage). Mở lại tại trang công cụ tương ứng.</p>
+    <ul class="saved-list" id="saved-list"></ul>
+    <p class="saved-empty" id="saved-empty">Chưa có phép tính nào được lưu. Hãy tính rồi bấm “Lưu”.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sr-only" aria-hidden="true">VietTradeCalc chỉ cung cấp số liệu ước tính phục vụ lập kế hoạch. Thuế suất, mã HS, điều kiện xuất xứ FTA và cách tính thuế thay đổi tùy theo hàng hóa và giao dịch — hãy xác nhận với đại lý hải quan, chuyên gia thuế hoặc cơ quan hải quan Việt Nam trước khi khai báo hoặc nộp thuế. VietTradeCalc là công cụ độc lập, không trực thuộc Chính phủ Việt Nam, Tổng cục Hải quan hay bất kỳ cơ quan thuế nào.</div>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

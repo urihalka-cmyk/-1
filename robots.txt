@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://urihalka-cmyk.github.io/viettradecalc/sitemap.xml

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en" data-root="" data-page="cbm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBM &amp; Container Load Calculator — 20ft / 40ft / 40HC for Vietnam Shipments | VietTradeCalc</title>
+<meta name="description" content="Free CBM and container load calculator: add cartons and pallets, get total CBM and weight, 20ft / 40ft / 40ft HC containers needed, load utilisation and inland trucking cost in VND per CBM.">
+<meta name="keywords" content="Vietnam import duty calculator, Vietnam VAT calculator, Vietnam import tax, landed cost calculator, foreign contractor tax Vietnam, FCT calculator, CBM calculator, container load calculator, Vietnam customs, VKFTA, AKFTA, EVFTA, MFN duty rate, Vietnam logistics">
+<meta name="author" content="VietTradeCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b6e6a">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/viettradecalc/cbm-container-calculator.html">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/viettradecalc/cbm-container-calculator.html">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/viettradecalc/ko/cbm-container-calculator.html">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/viettradecalc/vi/cbm-container-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/viettradecalc/cbm-container-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VietTradeCalc">
+<meta property="og:title" content="CBM &amp; Container Load Calculator — 20ft / 40ft / 40HC for Vietnam Shipments | VietTradeCalc">
+<meta property="og:description" content="Free CBM and container load calculator: add cartons and pallets, get total CBM and weight, 20ft / 40ft / 40ft HC containers needed, load utilisation and inland trucking cost in VND per CBM.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/viettradecalc/cbm-container-calculator.html">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/viettradecalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CBM &amp; Container Load Calculator — 20ft / 40ft / 40HC for Vietnam Shipments | VietTradeCalc">
+<meta name="twitter:description" content="Free CBM and container load calculator: add cartons and pallets, get total CBM and weight, 20ft / 40ft / 40ft HC containers needed, load utilisation and inland trucking cost in VND per CBM.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/viettradecalc/assets/img/og-cover.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem("vtc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many CBM fit in a 20ft, 40ft or 40ft HC container?", "acceptedAnswer": {"@type": "Answer", "text": "Internal volume is about 33.2 CBM for a 20ft GP, 67.7 CBM for a 40ft GP and 76.4 CBM for a 40ft HC. In practice you can load roughly 80–90% of that (≈27–30, 54–61 and 61–69 CBM) depending on how well cartons or pallets stack."}}, {"@type": "Question", "name": "What is volumetric weight vs CBM?", "acceptedAnswer": {"@type": "Answer", "text": "Sea LCL freight is usually charged per revenue ton: the larger of 1 CBM and 1,000 kg. Air freight uses volumetric weight factors set by IATA (usually 1 m³ = 167 kg for general cargo). Our CBM calculator gives the volume and actual weight; divide appropriately for your mode."}}, {"@type": "Question", "name": "How do I calculate a pallet's CBM?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the pallet's outer dimensions including the pallet base — e.g. 120 × 100 × 110 cm = 1.32 CBM per pallet. Add all pallets for the total. The calculator accepts pallet dimensions the same way as cartons."}}, {"@type": "Question", "name": "Can I mix goods in one container?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add every item line and the calculator sums the CBM and weight, then shows volume fill and weight fill for each container type. Check floor and stacking limits for palletised cargo before finalising a load plan."}}]}]}</script>
+</head>
+<body>
+
+<div class="topbar"><div class="container">2026 update: the 8% VAT reduction (Resolution 204/2025/QH15) applies to eligible goods until 31 Dec 2026 — then the standard rate returns to 10% unless extended. <a href="guide.html#vat">2026 Guide →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">VietTradeCalc</span>
+      <small>Vietnam trade calculators</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html">Duty &amp; VAT</a><a href="fct-calculator.html">FCT</a><a href="cbm-container-calculator.html" aria-current="page">CBM &amp; Container</a><a href="guide.html">2026 Guide</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="cbm-container-calculator.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="ko/cbm-container-calculator.html" hreflang="ko" lang="ko">한국어</a><a href="vi/cbm-container-calculator.html" hreflang="vi" lang="vi">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-saved>Saved</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges">
+      <span class="pill">📦 20ft · 40ft · 40HC</span>
+      <span class="pill">✓ Free · no sign-up</span>
+    </div>
+    <h1>CBM &amp; Container Load <span class="accent">Calculator</span></h1>
+    <p class="lead">Plan a Vietnam shipment in minutes: total CBM and weight, how many 20ft, 40ft or 40ft HC containers you need, how full each one gets, and an estimate of inland trucking in VND per CBM.</p>
+  </div>
+</section>
+<section class="container overlap">
+  <div class="calc-card" id="cbm-calc" data-report-title="CBM &amp; Container Load Calculation" data-report-subtitle="Estimate — generated by VietTradeCalc">
+    <form class="calc-form" id="cbm-form" autocomplete="off" novalidate>
+      <div class="calc-title-bar">
+        <div><h2>CBM &amp; Container Load Calculator</h2><p>Add each item line — dimensions in cm, quantity and weight per unit.</p></div>
+        <span class="pill pill-light">20ft · 40ft · 40HC</span>
+      </div>
+      <div class="field">
+        <span class="field-label">Items to ship</span>
+        <div class="cbm-rows" id="cbm-rows"><div class="cbm-row"><div class="cbm-row-head">
+        <span class="cbm-row-num">#<span>1</span></span>
+        <button type="button" class="icon-btn row-del" data-del aria-label="Remove this item" title="Remove this item">✕</button>
+      </div>
+      <div class="cbm-grid">
+        <label class="field cbm-name"><span class="field-label">Item name</span><input type="text" data-f="name" placeholder="e.g. Carton A" maxlength="40"></label>
+        <label class="field"><span class="field-label">L (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="l" value="60"></label>
+        <label class="field"><span class="field-label">W (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="w" value="40"></label>
+        <label class="field"><span class="field-label">H (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="h" value="40"></label>
+        <label class="field"><span class="field-label">Qty</span><input type="number" inputmode="numeric" min="0" step="1" data-f="qty" value="100"></label>
+        <label class="field"><span class="field-label">Kg / unit</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="kg" value="12"></label>
+      </div>
+      <p class="cbm-item-out"></p></div><div class="cbm-row"><div class="cbm-row-head">
+        <span class="cbm-row-num">#<span>2</span></span>
+        <button type="button" class="icon-btn row-del" data-del aria-label="Remove this item" title="Remove this item">✕</button>
+      </div>
+      <div class="cbm-grid">
+        <label class="field cbm-name"><span class="field-label">Item name</span><input type="text" data-f="name" placeholder="e.g. Carton A" maxlength="40"></label>
+        <label class="field"><span class="field-label">L (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="l" value="120"></label>
+        <label class="field"><span class="field-label">W (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="w" value="100"></label>
+        <label class="field"><span class="field-label">H (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="h" value="110"></label>
+        <label class="field"><span class="field-label">Qty</span><input type="number" inputmode="numeric" min="0" step="1" data-f="qty" value="8"></label>
+        <label class="field"><span class="field-label">Kg / unit</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="kg" value="180"></label>
+      </div>
+      <p class="cbm-item-out"></p></div></div>
+      </div>
+      <div class="btn-group" style="margin-bottom:8px">
+        <button type="button" class="btn btn-sm" id="cbm-add">＋ ＋ Add item</button>
+      </div>
+      <p class="field-hint" style="margin-bottom:14px">Free plan: up to 3 item rows. Pro unlocks unlimited bulk items.</p>
+      <div class="field-row" id="cbm-settings">
+        <div class="field">
+          <label for="cbm-load-factor">Usable-space factor</label>
+          <select id="cbm-load-factor"><option value="75">75%</option><option value="80">80%</option><option value="85" selected>85%</option><option value="90">90%</option><option value="95">95%</option></select>
+        </div>
+        <div class="field">
+          <label for="cbm-rate">Inland trucking rate (VND / CBM)</label>
+          <input id="cbm-rate" type="number" inputmode="numeric" min="0" step="10000" value="450000">
+        </div>
+      </div>
+      <p class="field-hint" style="margin-top:-6px;margin-bottom:12px">Share of the container&#x27;s internal volume you can realistically fill after pallets, dunnage and stowage gaps. Typical: 80–90%. Your negotiated trucking rate per CBM for the lane (e.g. Hai Phong / Bac Ninh / Hanoi). Used to estimate the total inland cost.</p>
+      <div class="calc-actions">
+        <button type="button" class="btn btn-sm" id="cbm-reset">Reset</button>
+        <button type="button" class="btn btn-sm" id="cbm-copy">Copy summary</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn btn-sm" id="cbm-save">Save <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="cbm-print">PDF / Print report <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="cbm-csv">CSV <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="cbm-xls">Excel <span class="chip-pro">Pro</span></button>
+      </div>
+    </form>
+    <div class="calc-results" aria-live="polite">
+      <div class="result-hero">
+        <div class="result-hero-item">
+          <span class="res-label">Total CBM</span>
+          <strong class="res-big" id="cbm-out-cbm">—</strong>
+          <span class="res-sub"><span id="cbm-out-weight">—</span> · <span id="cbm-out-units">—</span> · <span id="cbm-out-density">—</span></span>
+        </div>
+        <div class="result-hero-item accent">
+          <span class="res-label">Estimated inland trucking cost</span>
+          <strong class="res-big" id="cbm-out-transport">—</strong>
+          <span class="res-sub"><span id="cbm-out-transport-container">—</span></span>
+        </div>
+      </div>
+      <p class="res-sub" id="cbm-out-best" style="margin:0;font-weight:700"></p>
+      <div class="breakdown-wrap">
+        <table class="breakdown" id="cbm-container-table">
+          <thead><tr><th>Container</th><th class="num">Usable CBM / unit</th><th class="num">By volume</th><th class="num">By weight</th><th class="num">Containers needed</th><th class="num">Volume fill</th><th class="num">Weight fill</th></tr></thead>
+          <tbody><tr data-ct="20gp"><td><span data-name>20ft GP</span> <span class="best-tag" hidden>Best fit</span></td><td class="num" data-col="usable">—</td><td class="num" data-col="byvol">—</td><td class="num" data-col="bywt">—</td><td class="num" data-col="required">—</td><td class="num" data-col="fillv">—</td><td class="num" data-col="fillw">—</td></tr><tr data-ct="40gp"><td><span data-name>40ft GP</span> <span class="best-tag" hidden>Best fit</span></td><td class="num" data-col="usable">—</td><td class="num" data-col="byvol">—</td><td class="num" data-col="bywt">—</td><td class="num" data-col="required">—</td><td class="num" data-col="fillv">—</td><td class="num" data-col="fillw">—</td></tr><tr data-ct="40hc"><td><span data-name>40ft HC</span> <span class="best-tag" hidden>Best fit</span></td><td class="num" data-col="usable">—</td><td class="num" data-col="byvol">—</td><td class="num" data-col="bywt">—</td><td class="num" data-col="required">—</td><td class="num" data-col="fillv">—</td><td class="num" data-col="fillw">—</td></tr></tbody>
+        </table>
+      </div>
+      <p class="calc-note">Containers needed = the larger of volume-based and weight-based demand. Fill % is measured against usable volume (internal CBM × factor) or payload. Weights are indicative — check the CSC plate on the container and road-weight limits. Internal capacity: 20ft GP 33.2 CBM · 40ft GP 67.7 CBM · 40ft HC 76.4 CBM. Payload: about 28.2 t / 26.75 t / 26.56 t. Inland trucking = total CBM × rate. For estimates only.</p>
+    </div>
+  </div>
+  <template id="cbm-row-template"><div class="cbm-row"><div class="cbm-row-head">
+        <span class="cbm-row-num">#<span>1</span></span>
+        <button type="button" class="icon-btn row-del" data-del aria-label="Remove this item" title="Remove this item">✕</button>
+      </div>
+      <div class="cbm-grid">
+        <label class="field cbm-name"><span class="field-label">Item name</span><input type="text" data-f="name" placeholder="e.g. Carton A" maxlength="40"></label>
+        <label class="field"><span class="field-label">L (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="l"></label>
+        <label class="field"><span class="field-label">W (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="w"></label>
+        <label class="field"><span class="field-label">H (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="h"></label>
+        <label class="field"><span class="field-label">Qty</span><input type="number" inputmode="numeric" min="0" step="1" data-f="qty"></label>
+        <label class="field"><span class="field-label">Kg / unit</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="kg"></label>
+      </div>
+      <p class="cbm-item-out"></p></div></template>
+</section>
+<section class="section" id="container-spec">
+  <div class="container">
+    <div class="section-head"><h2>Standard container reference</h2><p>Typical values across major carriers — actual dimensions and payload are printed on each container&#x27;s CSC plate.</p></div>
+    <div class="breakdown-wrap">
+      <table class="breakdown">
+        <thead><tr><th>Type</th><th>Internal L × W × H (m)</th><th class="num">Internal volume</th><th class="num">Max payload</th></tr></thead>
+        <tbody>
+          <tr><td><strong>20ft GP</strong></td><td>5.90 × 2.35 × 2.39</td><td class="num">33.2 CBM</td><td class="num">≈ 28,200 kg</td></tr>
+          <tr><td><strong>40ft GP</strong></td><td>12.03 × 2.35 × 2.39</td><td class="num">67.7 CBM</td><td class="num">≈ 26,750 kg</td></tr>
+          <tr><td><strong>40ft HC</strong></td><td>12.03 × 2.35 × 2.69</td><td class="num">76.4 CBM</td><td class="num">≈ 26,560 kg</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="calc-note" style="margin-top:10px">Usable volume is usually 80–90% of internal volume because cartons and pallets cannot fill every gap. For palletised cargo also check floor fit: a 20ft holds about 10 standard 1.1 × 1.1 m pallets in one tier; a 40ft about 20–21.</p>
+  </div>
+</section>
+<section class="section section-alt" id="how-to-read">
+  <div class="container">
+    <div class="section-head"><h2>How to read the result</h2></div>
+    <div class="grid-3">
+      <div class="card"><div class="card-icon">📐</div><h3>CBM per line</h3><p>Length × width × height in metres, times quantity. 60 × 40 × 40 cm = 0.096 CBM per carton; 100 cartons = 9.6 CBM.</p></div>
+      <div class="card"><div class="card-icon">⚖️</div><h3>Volume or weight first?</h3><p>Light, bulky cargo fills a container by volume; dense cargo hits the payload limit first (e.g. 20ft tops out around 850 kg per CBM). The calculator takes the higher of the two.</p></div>
+      <div class="card"><div class="card-icon">🚚</div><h3>Inland trucking budget</h3><p>Vietnamese trucking is commonly quoted per CBM or per container. Multiply total CBM by your VND/CBM rate to get a quick budget, then compare with per-container quotes.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head"><h2>CBM &amp; container FAQ</h2></div>
+    <div class="faq"><details><summary>How many CBM fit in a 20ft, 40ft or 40ft HC container?</summary><p>Internal volume is about 33.2 CBM for a 20ft GP, 67.7 CBM for a 40ft GP and 76.4 CBM for a 40ft HC. In practice you can load roughly 80–90% of that (≈27–30, 54–61 and 61–69 CBM) depending on how well cartons or pallets stack.</p></details><details><summary>What is volumetric weight vs CBM?</summary><p>Sea LCL freight is usually charged per revenue ton: the larger of 1 CBM and 1,000 kg. Air freight uses volumetric weight factors set by IATA (usually 1 m³ = 167 kg for general cargo). Our CBM calculator gives the volume and actual weight; divide appropriately for your mode.</p></details><details><summary>How do I calculate a pallet&#x27;s CBM?</summary><p>Multiply the pallet&#x27;s outer dimensions including the pallet base — e.g. 120 × 100 × 110 cm = 1.32 CBM per pallet. Add all pallets for the total. The calculator accepts pallet dimensions the same way as cartons.</p></details><details><summary>Can I mix goods in one container?</summary><p>Yes. Add every item line and the calculator sums the CBM and weight, then shows volume fill and weight fill for each container type. Check floor and stacking limits for palletised cargo before finalising a load plan.</p></details></div>
+  </div>
+</section>
+<section class="section" id="toolkit">
+  <div class="container">
+    <div class="kit-banner">
+      <div class="kit-head"><h2>Vietnam Trade Toolkit — practical guides for importers</h2><span>Instant-download checklists, templates and guides on Gumroad (USD).</span></div>
+      <div class="kit-list"><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist" target="_blank" rel="noopener"><span class="kit-price">$12</span><strong>2026 Vietnam Import-Export CIPL &amp; Customs Checklist</strong><span>Invoice &amp; packing list checklist, CBM formulas and the DDP VAT trap — English edition (PDF + Excel).</span><em>View on Gumroad →</em></a><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-import-labelling-nameplate-guide" target="_blank" rel="noopener"><span class="kit-price">$14</span><strong>Vietnam Import Labelling &amp; Name Plate Guide</strong><span>Pre-shipment checklist, name-plate rules, schedules and 2026 penalty table (PDF + Excel).</span><em>View on Gumroad →</em></a><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-bonded-warehouse-survey-toolkit" target="_blank" rel="noopener"><span class="kit-price">$19</span><strong>Vietnam Bonded Warehouse Survey Report Toolkit</strong><span>Editable report template with 12 sections and an Annex 50-point checklist (PDF + Word).</span><em>View on Gumroad →</em></a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="index.html"><img src="assets/img/logo.svg" alt="">VietTradeCalc</a>
+        <p>Free, instant calculators for importers, exporters and logistics teams working with Vietnam: import duty, VAT, foreign contractor tax, CBM and container loading — in English, Korean and Vietnamese.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul><li><a href="index.html">Duty &amp; VAT</a></li><li><a href="fct-calculator.html">FCT</a></li><li><a href="cbm-container-calculator.html">CBM &amp; Container</a></li><li><a href="guide.html">2026 Guide</a></li><li><a href="#" data-open-pro>★ Go Pro</a></li></ul>
+      </div>
+      <div>
+        <h4>Vietnam Trade Toolkit</h4>
+        <ul><li><a href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist" target="_blank" rel="noopener">2026 Vietnam Import-Export CIPL &amp; Customs Checklist — $12</a></li><li><a href="https://halka2.gumroad.com/l/vietnam-import-labelling-nameplate-guide" target="_blank" rel="noopener">Vietnam Import Labelling &amp; Name Plate Guide — $14</a></li><li><a href="https://halka2.gumroad.com/l/vietnam-bonded-warehouse-survey-toolkit" target="_blank" rel="noopener">Vietnam Bonded Warehouse Survey Report Toolkit — $19</a></li></ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p>VietTradeCalc provides estimates for planning purposes only. Rates, HS codes, FTA origin eligibility and tax treatment change and depend on the specific goods and transaction — always confirm with a licensed customs broker, tax adviser or the Vietnamese customs authority before filing or paying. VietTradeCalc is an independent tool and is not affiliated with the Government of Vietnam, the General Department of Vietnam Customs or any tax authority.</p>
+      <p class="copyright">© 2026 VietTradeCalc · Published at urihalka-cmyk.github.io/viettradecalc</p>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ VietTradeCalc Pro</span>
+    <h2 id="pro-modal-title">Do more with Pro</h2>
+    <p class="modal-lead">One-click reports, exports and saved history for trade, tax and logistics professionals.</p>
+    <ul class="pro-feature-list">
+      <li>One-click quote &amp; tax report — print or save as PDF</li>
+      <li>Export any calculation to CSV and Excel (.xls)</li>
+      <li>Unlimited items in the CBM &amp; container calculator (free: up to 3 items)</li>
+      <li>Save calculations and reload them on any page</li>
+      <li>Priority updates when 2026–2027 rates and rules change</li>
+    </ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro is active on this device ✓</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Deactivate on this device</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">one-time</small></div>
+        <div class="price-note">One-time. Currently bundled with the Vietnam Import-Export CIPL &amp; Customs Checklist toolkit on Gumroad.</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist?wanted=true" target="_blank" rel="noopener">Get Pro on Gumroad →</a>
+    </div>
+    <p class="field-hint">After checkout, Gumroad emails you a license key (also in gumroad.com/library). Enter it below to unlock Pro on this device.</p>
+    <div class="license-box" id="pro-license-box">
+      <h3>Already bought? Activate your license</h3>
+      <p class="license-help">Paste the license key from your Gumroad receipt or library.</p>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="Gumroad license key (e.g. 1A2B3C4D-…)" aria-label="Already bought? Activate your license">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Verify &amp; activate</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">Your key is verified directly with the Gumroad License API (api.gumroad.com) and stored only in this browser. A dedicated VietTradeCalc Pro product is coming soon — until then, Pro is bundled with the CIPL &amp; Customs Checklist toolkit.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">Prices in USD. One-time payment, no subscription. Refunds follow Gumroad&#x27;s policy.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="saved-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="saved-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="saved-modal-title">Saved calculations</h2>
+    <p class="modal-lead">Your saved calculations are stored only in this browser (localStorage). Reload them on the matching calculator page.</p>
+    <ul class="saved-list" id="saved-list"></ul>
+    <p class="saved-empty" id="saved-empty">No saved calculations yet. Run a calculation and press “Save”.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sr-only" aria-hidden="true">VietTradeCalc provides estimates for planning purposes only. Rates, HS codes, FTA origin eligibility and tax treatment change and depend on the specific goods and transaction — always confirm with a licensed customs broker, tax adviser or the Vietnamese customs authority before filing or paying. VietTradeCalc is an independent tool and is not affiliated with the Government of Vietnam, the General Department of Vietnam Customs or any tax authority.</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

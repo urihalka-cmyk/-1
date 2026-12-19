@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="vi" data-root="../" data-page="cbm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Công cụ tính CBM &amp; xếp container 20ft / 40ft / 40HC — Việt Nam | VietTradeCalc</title>
+<meta name="description" content="Tính CBM miễn phí: nhập thùng carton và pallet để có tổng CBM, trọng lượng, số container 20ft, 40ft, 40HC cần dùng, tỷ lệ lấp đầy và cước vận tải nội địa VND/CBM.">
+<meta name="keywords" content="tính thuế nhập khẩu, tính thuế GTGT hàng nhập khẩu, thuế nhập khẩu Việt Nam, landed cost, thuế nhà thầu nước ngoài, FCT, tính CBM, xếp hàng vào container, hải quan Việt Nam, VKFTA, AKFTA, EVFTA, thuế suất MFN, logistics Việt Nam">
+<meta name="author" content="VietTradeCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b6e6a">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/viettradecalc/vi/cbm-container-calculator.html">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/viettradecalc/cbm-container-calculator.html">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/viettradecalc/ko/cbm-container-calculator.html">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/viettradecalc/vi/cbm-container-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/viettradecalc/cbm-container-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VietTradeCalc">
+<meta property="og:title" content="Công cụ tính CBM &amp; xếp container 20ft / 40ft / 40HC — Việt Nam | VietTradeCalc">
+<meta property="og:description" content="Tính CBM miễn phí: nhập thùng carton và pallet để có tổng CBM, trọng lượng, số container 20ft, 40ft, 40HC cần dùng, tỷ lệ lấp đầy và cước vận tải nội địa VND/CBM.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/viettradecalc/vi/cbm-container-calculator.html">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/viettradecalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Công cụ tính CBM &amp; xếp container 20ft / 40ft / 40HC — Việt Nam | VietTradeCalc">
+<meta name="twitter:description" content="Tính CBM miễn phí: nhập thùng carton và pallet để có tổng CBM, trọng lượng, số container 20ft, 40ft, 40HC cần dùng, tỷ lệ lấp đầy và cước vận tải nội địa VND/CBM.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/viettradecalc/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem("vtc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Container 20ft, 40ft, 40ft HC chứa được bao nhiêu CBM?", "acceptedAnswer": {"@type": "Answer", "text": "Thể tích trong lòng khoảng 33,2 CBM với 20ft GP, 67,7 CBM với 40ft GP và 76,4 CBM với 40ft HC. Thực tế chất được khoảng 80–90% (≈27–30, 54–61 và 61–69 CBM) tùy cách xếp."}}, {"@type": "Question", "name": "Trọng lượng thể tích khác CBM thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Cước LCL đường biển thường tính theo revenue ton: giá trị lớn hơn giữa 1 CBM và 1.000 kg. Đường hàng không dùng hệ số thể tích theo IATA (hàng thường 1 m³ = 167 kg). Công cụ cho bạn thể tích và trọng lượng thực tế để quy đổi theo phương thức vận chuyển."}}, {"@type": "Question", "name": "Tính CBM một pallet thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Nhân kích thước ngoài cùng của pallet, kể cả đế pallet — vd 120 × 100 × 110 cm = 1,32 CBM mỗi pallet. Cộng tất cả pallet để có tổng. Công cụ nhận kích thước pallet giống như thùng carton."}}, {"@type": "Question", "name": "Có thể xếp nhiều loại hàng chung một container không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Thêm tất cả dòng hàng, công cụ cộng tổng CBM và trọng lượng rồi hiển thị tỷ lệ lấp đầy thể tích, trọng lượng cho từng loại container. Kiểm tra giới hạn sàn và xếp chồng với hàng pallet trước khi chốt phương án."}}]}]}</script>
+</head>
+<body>
+
+<div class="topbar"><div class="container">Cập nhật 2026: giảm thuế GTGT 2 điểm phần trăm xuống 8% (Nghị quyết 204/2025/QH15) áp dụng cho hàng hóa, dịch vụ đủ điều kiện đến hết 31/12/2026 — sau đó trở lại 10% nếu không được gia hạn. <a href="guide.html#vat">Hướng dẫn 2026 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">VietTradeCalc</span>
+      <small>Công cụ tính toán thương mại Việt Nam</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html">Thuế NK &amp; GTGT</a><a href="fct-calculator.html">Thuế nhà thầu</a><a href="cbm-container-calculator.html" aria-current="page">CBM &amp; Container</a><a href="guide.html">Hướng dẫn 2026</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../cbm-container-calculator.html" hreflang="en" lang="en">EN</a><a href="../ko/cbm-container-calculator.html" hreflang="ko" lang="ko">한국어</a><a href="cbm-container-calculator.html" hreflang="vi" lang="vi" aria-current="true">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-saved>Đã lưu</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges">
+      <span class="pill">📦 20ft · 40ft · 40HC</span>
+      <span class="pill">✓ Miễn phí · không cần đăng ký</span>
+    </div>
+    <h1>Công cụ tính CBM &amp; <span class="accent">xếp container</span></h1>
+    <p class="lead">Lập kế hoạch lô hàng xuất nhập khẩu trong vài phút: tổng CBM và trọng lượng, cần bao nhiêu container 20ft, 40ft hay 40ft HC, tỷ lệ lấp đầy và ước tính cước vận tải nội địa theo VND/CBM.</p>
+  </div>
+</section>
+<section class="container overlap">
+  <div class="calc-card" id="cbm-calc" data-report-title="Kết quả tính CBM &amp; xếp container" data-report-subtitle="Ước tính — tạo bởi VietTradeCalc">
+    <form class="calc-form" id="cbm-form" autocomplete="off" novalidate>
+      <div class="calc-title-bar">
+        <div><h2>Công cụ tính CBM &amp; xếp container</h2><p>Thêm từng dòng hàng — kích thước tính bằng cm, số lượng và trọng lượng mỗi kiện.</p></div>
+        <span class="pill pill-light">20ft · 40ft · 40HC</span>
+      </div>
+      <div class="field">
+        <span class="field-label">Hàng hóa cần vận chuyển</span>
+        <div class="cbm-rows" id="cbm-rows"><div class="cbm-row"><div class="cbm-row-head">
+        <span class="cbm-row-num">#<span>1</span></span>
+        <button type="button" class="icon-btn row-del" data-del aria-label="Xóa dòng này" title="Xóa dòng này">✕</button>
+      </div>
+      <div class="cbm-grid">
+        <label class="field cbm-name"><span class="field-label">Tên hàng</span><input type="text" data-f="name" placeholder="vd: Thùng A" maxlength="40"></label>
+        <label class="field"><span class="field-label">Dài (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="l" value="60"></label>
+        <label class="field"><span class="field-label">Rộng (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="w" value="40"></label>
+        <label class="field"><span class="field-label">Cao (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="h" value="40"></label>
+        <label class="field"><span class="field-label">SL</span><input type="number" inputmode="numeric" min="0" step="1" data-f="qty" value="100"></label>
+        <label class="field"><span class="field-label">Kg / kiện</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="kg" value="12"></label>
+      </div>
+      <p class="cbm-item-out"></p></div><div class="cbm-row"><div class="cbm-row-head">
+        <span class="cbm-row-num">#<span>2</span></span>
+        <button type="button" class="icon-btn row-del" data-del aria-label="Xóa dòng này" title="Xóa dòng này">✕</button>
+      </div>
+      <div class="cbm-grid">
+        <label class="field cbm-name"><span class="field-label">Tên hàng</span><input type="text" data-f="name" placeholder="vd: Thùng A" maxlength="40"></label>
+        <label class="field"><span class="field-label">Dài (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="l" value="120"></label>
+        <label class="field"><span class="field-label">Rộng (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="w" value="100"></label>
+        <label class="field"><span class="field-label">Cao (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="h" value="110"></label>
+        <label class="field"><span class="field-label">SL</span><input type="number" inputmode="numeric" min="0" step="1" data-f="qty" value="8"></label>
+        <label class="field"><span class="field-label">Kg / kiện</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="kg" value="180"></label>
+      </div>
+      <p class="cbm-item-out"></p></div></div>
+      </div>
+      <div class="btn-group" style="margin-bottom:8px">
+        <button type="button" class="btn btn-sm" id="cbm-add">＋ ＋ Thêm hàng</button>
+      </div>
+      <p class="field-hint" style="margin-bottom:14px">Gói miễn phí: tối đa 3 dòng hàng. Pro mở khóa không giới hạn.</p>
+      <div class="field-row" id="cbm-settings">
+        <div class="field">
+          <label for="cbm-load-factor">Hệ số thể tích khả dụng</label>
+          <select id="cbm-load-factor"><option value="75">75%</option><option value="80">80%</option><option value="85" selected>85%</option><option value="90">90%</option><option value="95">95%</option></select>
+        </div>
+        <div class="field">
+          <label for="cbm-rate">Cước vận tải nội địa (VND / CBM)</label>
+          <input id="cbm-rate" type="number" inputmode="numeric" min="0" step="10000" value="450000">
+        </div>
+      </div>
+      <p class="field-hint" style="margin-top:-6px;margin-bottom:12px">Tỷ lệ thể tích bên trong container thực tế có thể chất được sau khi trừ pallet, vật chèn và khe hở. Thường 80–90%. Đơn giá cước theo CBM cho tuyến của bạn (vd: Hải Phòng / Bắc Ninh / Hà Nội). Dùng để ước tính tổng chi phí vận tải nội địa.</p>
+      <div class="calc-actions">
+        <button type="button" class="btn btn-sm" id="cbm-reset">Đặt lại</button>
+        <button type="button" class="btn btn-sm" id="cbm-copy">Sao chép tóm tắt</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn btn-sm" id="cbm-save">Lưu <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="cbm-print">PDF / In báo cáo <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="cbm-csv">CSV <span class="chip-pro">Pro</span></button>
+        <button type="button" class="btn btn-sm" id="cbm-xls">Excel <span class="chip-pro">Pro</span></button>
+      </div>
+    </form>
+    <div class="calc-results" aria-live="polite">
+      <div class="result-hero">
+        <div class="result-hero-item">
+          <span class="res-label">Tổng CBM</span>
+          <strong class="res-big" id="cbm-out-cbm">—</strong>
+          <span class="res-sub"><span id="cbm-out-weight">—</span> · <span id="cbm-out-units">—</span> · <span id="cbm-out-density">—</span></span>
+        </div>
+        <div class="result-hero-item accent">
+          <span class="res-label">Chi phí vận tải nội địa ước tính</span>
+          <strong class="res-big" id="cbm-out-transport">—</strong>
+          <span class="res-sub"><span id="cbm-out-transport-container">—</span></span>
+        </div>
+      </div>
+      <p class="res-sub" id="cbm-out-best" style="margin:0;font-weight:700"></p>
+      <div class="breakdown-wrap">
+        <table class="breakdown" id="cbm-container-table">
+          <thead><tr><th>Container</th><th class="num">CBM khả dụng / cont</th><th class="num">Theo thể tích</th><th class="num">Theo trọng lượng</th><th class="num">Số container cần</th><th class="num">Lấp đầy thể tích</th><th class="num">Lấp đầy trọng lượng</th></tr></thead>
+          <tbody><tr data-ct="20gp"><td><span data-name>20ft GP</span> <span class="best-tag" hidden>Tối ưu</span></td><td class="num" data-col="usable">—</td><td class="num" data-col="byvol">—</td><td class="num" data-col="bywt">—</td><td class="num" data-col="required">—</td><td class="num" data-col="fillv">—</td><td class="num" data-col="fillw">—</td></tr><tr data-ct="40gp"><td><span data-name>40ft GP</span> <span class="best-tag" hidden>Tối ưu</span></td><td class="num" data-col="usable">—</td><td class="num" data-col="byvol">—</td><td class="num" data-col="bywt">—</td><td class="num" data-col="required">—</td><td class="num" data-col="fillv">—</td><td class="num" data-col="fillw">—</td></tr><tr data-ct="40hc"><td><span data-name>40ft HC</span> <span class="best-tag" hidden>Tối ưu</span></td><td class="num" data-col="usable">—</td><td class="num" data-col="byvol">—</td><td class="num" data-col="bywt">—</td><td class="num" data-col="required">—</td><td class="num" data-col="fillv">—</td><td class="num" data-col="fillw">—</td></tr></tbody>
+        </table>
+      </div>
+      <p class="calc-note">Số container cần = giá trị lớn hơn giữa nhu cầu theo thể tích và theo trọng lượng. Tỷ lệ lấp đầy tính trên thể tích khả dụng (CBM trong lòng × hệ số) hoặc tải trọng tối đa. Trọng lượng chỉ là tham khảo — hãy kiểm tra biển CSC trên container và giới hạn trọng lượng đường bộ. Thể tích trong lòng: 20ft GP 33,2 CBM · 40ft GP 67,7 CBM · 40ft HC 76,4 CBM. Tải trọng: khoảng 28,2 t / 26,75 t / 26,56 t. Cước nội địa = tổng CBM × đơn giá. Chỉ là ước tính.</p>
+    </div>
+  </div>
+  <template id="cbm-row-template"><div class="cbm-row"><div class="cbm-row-head">
+        <span class="cbm-row-num">#<span>1</span></span>
+        <button type="button" class="icon-btn row-del" data-del aria-label="Xóa dòng này" title="Xóa dòng này">✕</button>
+      </div>
+      <div class="cbm-grid">
+        <label class="field cbm-name"><span class="field-label">Tên hàng</span><input type="text" data-f="name" placeholder="vd: Thùng A" maxlength="40"></label>
+        <label class="field"><span class="field-label">Dài (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="l"></label>
+        <label class="field"><span class="field-label">Rộng (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="w"></label>
+        <label class="field"><span class="field-label">Cao (cm)</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="h"></label>
+        <label class="field"><span class="field-label">SL</span><input type="number" inputmode="numeric" min="0" step="1" data-f="qty"></label>
+        <label class="field"><span class="field-label">Kg / kiện</span><input type="number" inputmode="decimal" min="0" step="0.1" data-f="kg"></label>
+      </div>
+      <p class="cbm-item-out"></p></div></template>
+</section>
+<section class="section" id="container-spec">
+  <div class="container">
+    <div class="section-head"><h2>Thông số container tiêu chuẩn</h2><p>Giá trị điển hình của các hãng tàu lớn — kích thước và tải trọng thực tế in trên biển CSC của từng container.</p></div>
+    <div class="breakdown-wrap">
+      <table class="breakdown">
+        <thead><tr><th>Loại</th><th>Lòng D × R × C (m)</th><th class="num">Thể tích trong lòng</th><th class="num">Tải trọng tối đa</th></tr></thead>
+        <tbody>
+          <tr><td><strong>20ft GP</strong></td><td>5.90 × 2.35 × 2.39</td><td class="num">33.2 CBM</td><td class="num">≈ 28,200 kg</td></tr>
+          <tr><td><strong>40ft GP</strong></td><td>12.03 × 2.35 × 2.39</td><td class="num">67.7 CBM</td><td class="num">≈ 26,750 kg</td></tr>
+          <tr><td><strong>40ft HC</strong></td><td>12.03 × 2.35 × 2.69</td><td class="num">76.4 CBM</td><td class="num">≈ 26,560 kg</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="calc-note" style="margin-top:10px">Thể tích khả dụng thường bằng 80–90% thể tích trong lòng vì thùng carton và pallet không lấp được mọi khe hở. Với hàng pallet, kiểm tra thêm sức chứa sàn: 20ft xếp khoảng 10 pallet chuẩn 1,1 × 1,1 m (1 tầng); 40ft khoảng 20–21 pallet.</p>
+  </div>
+</section>
+<section class="section section-alt" id="how-to-read">
+  <div class="container">
+    <div class="section-head"><h2>Cách đọc kết quả</h2></div>
+    <div class="grid-3">
+      <div class="card"><div class="card-icon">📐</div><h3>CBM từng dòng hàng</h3><p>Dài × rộng × cao (m) × số lượng. 60 × 40 × 40 cm = 0,096 CBM mỗi thùng; 100 thùng = 9,6 CBM.</p></div>
+      <div class="card"><div class="card-icon">⚖️</div><h3>Thể tích hay trọng lượng giới hạn trước?</h3><p>Hàng cồng kềnh, nhẹ sẽ đầy thể tích trước; hàng nặng chạm tải trọng trước (20ft đạt giới hạn khoảng 850 kg/CBM). Công cụ chọn số container lớn hơn giữa hai điều kiện.</p></div>
+      <div class="card"><div class="card-icon">🚚</div><h3>Dự toán vận tải nội địa</h3><p>Vận tải đường bộ Việt Nam thường báo giá theo CBM hoặc theo container. Nhân tổng CBM với đơn giá VND/CBM để có dự toán nhanh, rồi so sánh với báo giá theo container.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head"><h2>Hỏi đáp về CBM &amp; container</h2></div>
+    <div class="faq"><details><summary>Container 20ft, 40ft, 40ft HC chứa được bao nhiêu CBM?</summary><p>Thể tích trong lòng khoảng 33,2 CBM với 20ft GP, 67,7 CBM với 40ft GP và 76,4 CBM với 40ft HC. Thực tế chất được khoảng 80–90% (≈27–30, 54–61 và 61–69 CBM) tùy cách xếp.</p></details><details><summary>Trọng lượng thể tích khác CBM thế nào?</summary><p>Cước LCL đường biển thường tính theo revenue ton: giá trị lớn hơn giữa 1 CBM và 1.000 kg. Đường hàng không dùng hệ số thể tích theo IATA (hàng thường 1 m³ = 167 kg). Công cụ cho bạn thể tích và trọng lượng thực tế để quy đổi theo phương thức vận chuyển.</p></details><details><summary>Tính CBM một pallet thế nào?</summary><p>Nhân kích thước ngoài cùng của pallet, kể cả đế pallet — vd 120 × 100 × 110 cm = 1,32 CBM mỗi pallet. Cộng tất cả pallet để có tổng. Công cụ nhận kích thước pallet giống như thùng carton.</p></details><details><summary>Có thể xếp nhiều loại hàng chung một container không?</summary><p>Có. Thêm tất cả dòng hàng, công cụ cộng tổng CBM và trọng lượng rồi hiển thị tỷ lệ lấp đầy thể tích, trọng lượng cho từng loại container. Kiểm tra giới hạn sàn và xếp chồng với hàng pallet trước khi chốt phương án.</p></details></div>
+  </div>
+</section>
+<section class="section" id="toolkit">
+  <div class="container">
+    <div class="kit-banner">
+      <div class="kit-head"><h2>Bộ tài liệu thương mại Việt Nam — dành cho nhà nhập khẩu</h2><span>Tải ngay trên Gumroad (thanh toán USD).</span></div>
+      <div class="kit-list"><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist" target="_blank" rel="noopener"><span class="kit-price">$12</span><strong>Checklist CIPL &amp; hải quan nhập khẩu Việt Nam 2026</strong><span>Checklist hóa đơn, packing list, công thức CBM và bẫy VAT với điều kiện DDP — bản tiếng Anh (PDF + Excel).</span><em>Xem trên Gumroad →</em></a><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-import-labelling-nameplate-guide" target="_blank" rel="noopener"><span class="kit-price">$14</span><strong>Hướng dẫn nhãn hàng &amp; biển tên hàng nhập khẩu Việt Nam</strong><span>Checklist trước khi giao hàng, quy cách biển tên, lịch trình và bảng xử phạt 2026 (PDF + Excel).</span><em>Xem trên Gumroad →</em></a><a class="kit-item" href="https://halka2.gumroad.com/l/vietnam-bonded-warehouse-survey-toolkit" target="_blank" rel="noopener"><span class="kit-price">$19</span><strong>Bộ mẫu báo cáo khảo sát kho ngoại quan Việt Nam</strong><span>Mẫu báo cáo chỉnh sửa được với 12 phần và checklist Annex 50 điểm (PDF + Word).</span><em>Xem trên Gumroad →</em></a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="index.html"><img src="../assets/img/logo.svg" alt="">VietTradeCalc</a>
+        <p>Công cụ tính nhanh, miễn phí cho doanh nghiệp xuất nhập khẩu và đội ngũ logistics làm việc với Việt Nam: thuế nhập khẩu, VAT, thuế nhà thầu nước ngoài, CBM và xếp container — bằng tiếng Anh, tiếng Hàn và tiếng Việt.</p>
+      </div>
+      <div>
+        <h4>Công cụ tính</h4>
+        <ul><li><a href="index.html">Thuế NK &amp; GTGT</a></li><li><a href="fct-calculator.html">Thuế nhà thầu</a></li><li><a href="cbm-container-calculator.html">CBM &amp; Container</a></li><li><a href="guide.html">Hướng dẫn 2026</a></li><li><a href="#" data-open-pro>★ Nâng cấp Pro</a></li></ul>
+      </div>
+      <div>
+        <h4>Bộ tài liệu thương mại Việt Nam</h4>
+        <ul><li><a href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist" target="_blank" rel="noopener">Checklist CIPL &amp; hải quan nhập khẩu Việt Nam 2026 — $12</a></li><li><a href="https://halka2.gumroad.com/l/vietnam-import-labelling-nameplate-guide" target="_blank" rel="noopener">Hướng dẫn nhãn hàng &amp; biển tên hàng nhập khẩu Việt Nam — $14</a></li><li><a href="https://halka2.gumroad.com/l/vietnam-bonded-warehouse-survey-toolkit" target="_blank" rel="noopener">Bộ mẫu báo cáo khảo sát kho ngoại quan Việt Nam — $19</a></li></ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p>VietTradeCalc chỉ cung cấp số liệu ước tính phục vụ lập kế hoạch. Thuế suất, mã HS, điều kiện xuất xứ FTA và cách tính thuế thay đổi tùy theo hàng hóa và giao dịch — hãy xác nhận với đại lý hải quan, chuyên gia thuế hoặc cơ quan hải quan Việt Nam trước khi khai báo hoặc nộp thuế. VietTradeCalc là công cụ độc lập, không trực thuộc Chính phủ Việt Nam, Tổng cục Hải quan hay bất kỳ cơ quan thuế nào.</p>
+      <p class="copyright">© 2026 VietTradeCalc · urihalka-cmyk.github.io/viettradecalc</p>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Đóng">×</button>
+    <span class="modal-badge">★ VietTradeCalc Pro</span>
+    <h2 id="pro-modal-title">Làm nhiều hơn với Pro</h2>
+    <p class="modal-lead">Báo cáo một chạm, xuất dữ liệu và lưu lịch sử cho chuyên viên xuất nhập khẩu, thuế và logistics.</p>
+    <ul class="pro-feature-list">
+      <li>Báo cáo báo giá &amp; tính thuế một chạm — in hoặc lưu PDF</li>
+      <li>Xuất mọi kết quả ra CSV và Excel (.xls)</li>
+      <li>Không giới hạn mặt hàng trong công cụ CBM &amp; container (miễn phí: tối đa 3 dòng)</li>
+      <li>Lưu phép tính và mở lại từ bất kỳ trang nào</li>
+      <li>Cập nhật ưu tiên khi thuế suất, quy định 2026–2027 thay đổi</li>
+    </ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro đã được kích hoạt trên thiết bị này ✓</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Hủy kích hoạt trên thiết bị này</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">thanh toán một lần</small></div>
+        <div class="price-note">Thanh toán một lần. Hiện đang đi kèm bộ tài liệu Checklist CIPL &amp; hải quan nhập khẩu Việt Nam trên Gumroad.</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist?wanted=true" target="_blank" rel="noopener">Mua Pro trên Gumroad →</a>
+    </div>
+    <p class="field-hint">Sau khi thanh toán, Gumroad gửi mã giấy phép qua email (và trong gumroad.com/library). Nhập mã dưới đây để mở khóa Pro trên thiết bị này.</p>
+    <div class="license-box" id="pro-license-box">
+      <h3>Đã mua rồi? Kích hoạt giấy phép</h3>
+      <p class="license-help">Dán mã giấy phép trong biên nhận hoặc thư viện Gumroad.</p>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="Mã giấy phép Gumroad (vd: 1A2B3C4D-…)" aria-label="Đã mua rồi? Kích hoạt giấy phép">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Xác minh &amp; kích hoạt</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">Mã được xác minh trực tiếp với Gumroad License API (api.gumroad.com) và chỉ lưu trên trình duyệt này. Sản phẩm VietTradeCalc Pro riêng sẽ ra mắt sớm — trong thời gian chờ, Pro đi kèm bộ tài liệu Checklist CIPL &amp; hải quan.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">Giá USD · thanh toán một lần, không đăng ký định kỳ · hoàn tiền theo chính sách Gumroad.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="saved-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="saved-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Đóng">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="saved-modal-title">Phép tính đã lưu</h2>
+    <p class="modal-lead">Các phép tính đã lưu chỉ nằm trong trình duyệt này (localStorage). Mở lại tại trang công cụ tương ứng.</p>
+    <ul class="saved-list" id="saved-list"></ul>
+    <p class="saved-empty" id="saved-empty">Chưa có phép tính nào được lưu. Hãy tính rồi bấm “Lưu”.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sr-only" aria-hidden="true">VietTradeCalc chỉ cung cấp số liệu ước tính phục vụ lập kế hoạch. Thuế suất, mã HS, điều kiện xuất xứ FTA và cách tính thuế thay đổi tùy theo hàng hóa và giao dịch — hãy xác nhận với đại lý hải quan, chuyên gia thuế hoặc cơ quan hải quan Việt Nam trước khi khai báo hoặc nộp thuế. VietTradeCalc là công cụ độc lập, không trực thuộc Chính phủ Việt Nam, Tổng cục Hải quan hay bất kỳ cơ quan thuế nào.</div>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
