@@ -6,6 +6,6 @@ window.VPC_CONFIG = {
   "store": "https://halka2.gumroad.com",
   "proProductUrl": "https://halka2.gumroad.com/l/vietpayrollcalc-pro",
   "proCheckoutUrl": "https://halka2.gumroad.com/l/vietpayrollcalc-pro?wanted=true",
-  "licenseProductId": "vietpayrollcalc-pro",
+  "licenseProductId": "NcT2fMWbyQKNpQpAUQ0bKg==",
   "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify"
 };
