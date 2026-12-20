@@ -2025,3 +2025,14 @@ table.doc-table tr.total-row td { font-weight: 800; background: #f1f5fb; }
   .calc-card { padding: 18px 14px 22px; }
 }
 .hero-compact { padding: 40px 0 122px; }
+
+/* line-item editor: wider columns, no number spinners */
+table.items-ed { min-width: 1140px; }
+table.items-ed .w-desc { min-width: 230px; }
+table.items-ed .w-hs { width: 104px; }
+table.items-ed .w-sm { width: 72px; }
+table.items-ed .w-md { width: 92px; }
+table.items-ed .w-dim { width: 70px; }
+table.items-ed input[type="number"]::-webkit-outer-spin-button,
+table.items-ed input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+table.items-ed input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
