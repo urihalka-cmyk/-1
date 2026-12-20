@@ -31,12 +31,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=20261220a">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261220b">
 <script>(function(){try{var t=localStorage.getItem("vpc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "VietPayrollCalc", "url": "https://urihalka-cmyk.github.io/-1/vietpayrollcalc/ko/", "description": "베트남 2026~2027 급여 계산기 무료 도구: 뗏 보너스·13개월 급여, 초과근무·야간 수당(150~390%), 연차(12~16일), 법률 109/2025 신 PIT(5구간·15.5M/6.2M 공제). English · 한국어 · Tiếng Việt. 가입 불필요.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "VietPayrollCalc", "url": "https://urihalka-cmyk.github.io/-1/vietpayrollcalc/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "베트남에서 뗏 보너스는 의무인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 노동법 2019 제104조에 따라 사용자가 경영 실적과 근로자 성과를 보고 지급 여부·금액을 정합니다. 다만 근로계약·단체협약·공표한 상여 규정에 적으면 의무가 됩니다. 13개월 급여도 법정 용어는 아니며, 보통 월급 × 근무 월수 ÷ 12로 계산합니다."}}, {"@type": "Question", "name": "2026년 PIT 세율 구간은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "법률 109/2025/QH15(2025-12-10 통과)가 2026 과세연도부터 적용됩니다: 월 과세소득 1,000만 동 이하 5%, 1,000만~3,000만 10%, 3,000만~6,000만 20%, 6,000만~1억 30%, 1억 초과 35%. 본인공제 월 1,550만 동, 부양가족 1인당 월 620만 동(결의 110/2025/UBTVQH15)입니다."}}, {"@type": "Question", "name": "2026년부터 초과근무 수당도 과세되나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026 과세연도부터 노동법의 조건과 한도를 지킨 야간·초과근무 수당과 미사용 연차 수당은 PIT 비과세입니다(법률 109/2025 제4조 8항, 의정 253/2026 제26조). 회사는 야간·초과 시간과 지급액 명세를 보관하며, 법정 한도를 넘는 부분은 과세됩니다. 초과근무 수당은 사회보험료 산정 급여에도 들지 않습니다."}}, {"@type": "Question", "name": "야간 초과근무 수당은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "야간 초과 = 그날의 초과 배율 + 통상 시급의 30% + 같은 날짜 낮 시급의 20%(의정 145/2020 제57조). 그날 주간 초과근무가 없으면 평일 150% + 30% + 20% = 200%, 주 휴일 270%, 공휴일 390%입니다."}}, {"@type": "Question", "name": "2027년 뗏 연휴는 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "뗏 Đinh Mùi 2027은 2027년 2월 6일(토)입니다. 통지 11483/TB-BNV에 따라 공무원은 2027년 2월 4일(목)~2월 10일(수) 7일 연속 휴무(법정 뗏 5일 + 주 휴일 보충 2일)입니다. 기업은 뗏 전후 5일을 세 가지 안(1+4, 2+3, 3+2) 중에서 고르며, 휴무 계획을 최소 30일 전에 근로자에게 알려야 합니다."}}, {"@type": "Question", "name": "제 데이터가 어디로 전송되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 계산은 브라우저에서 실행됩니다. 시나리오와 Pro 라이선스 키는 이 브라우저의 localStorage에만 저장됩니다."}}]}</script>
-<script src="../assets/js/config.js?v=20261220a"></script>
-<script src="../assets/js/i18n.js?v=20261220a"></script>
+<script src="../assets/js/config.js?v=20261220b"></script>
+<script src="../assets/js/i18n.js?v=20261220b"></script>
 </head>
 <body>
 <div class="topbar"><div class="container">2026 개정: PIT 법률 109/2025가 2026 과세연도부터 적용(5구간, 15.5M/6.2M 공제, 초과근무·야간수당 비과세) · 뗏 Đinh Mùi 2027: 2027-02-06 · 공휴일 2/4~2/10 <a href="guide.html#s1">2026 급여 가이드 →</a></div></div>
@@ -409,6 +409,6 @@
     <p class="saved-empty" id="tpl-empty">저장한 시나리오가 없습니다. 값을 입력하고 “시나리오 저장”을 누르세요.</p>
   </div>
 </div>
-<script src="../assets/js/app.js?v=20261220a"></script>
+<script src="../assets/js/app.js?v=20261220b"></script>
 </body>
 </html>
