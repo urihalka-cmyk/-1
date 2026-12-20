@@ -351,7 +351,7 @@
     return '<div class="doc-party"><div class="doc-lbl">' + esc(lbl) + '</div><div class="doc-val">' + lines.join("<br>") + "</div></div>";
   }
   function docFoot(extra) {
-    return '<div class="doc-foot"><span>' + esc(T.lb_generated) + " · " + esc(SITE_FOOT) + "</span><span>" + esc(extra || "") + "</span></div>";
+    return '<div class="doc-foot"><span>' + esc(T.lb_generated) + " · " + esc(SITE_HOST) + "</span><span>" + esc(extra || "") + "</span></div>";
   }
 
   function renderInvoice(st) {
@@ -715,7 +715,7 @@
     ci.push(xmlRow([xmlCell(T.lb_insurance, "b"), xmlCell(""), xmlCell(""), xmlCell(""), xmlCell(""), xmlCell(""), xmlCell(money(tt.insurance), "num", "Number")]));
     ci.push(xmlRow([xmlCell(T.lb_total, "b"), xmlCell(""), xmlCell(""), xmlCell(""), xmlCell(""), xmlCell(""), xmlCell(money(tt.total), "num", "Number")]));
     ci.push(xmlRow([xmlCell(T.lb_notes, "b"), xmlCell(inv.notes)]));
-    ci.push(xmlRow([xmlCell(T.lb_generated + " · " + SITE_FOOT)]));
+    ci.push(xmlRow([xmlCell(T.lb_generated + " · " + SITE_HOST)]));
 
     var pl = [];
     pl.push(xmlRow([xmlCell("PACKING LIST", "title")]));
@@ -728,7 +728,7 @@
       pl.push(xmlRow([xmlCell(i + 1), xmlCell(it.desc), xmlCell(it.hs), xmlCell(toNum(it.qty), "int", "Number"), xmlCell(toNum(it.pkgs), "int", "Number"), xmlCell(toNum(it.nw), "num", "Number"), xmlCell(toNum(it.gw), "num", "Number"), xmlCell(toNum(it.l), "num", "Number"), xmlCell(toNum(it.w), "num", "Number"), xmlCell(toNum(it.h), "num", "Number"), xmlCell(Math.round(itemCbm(it) * 1000) / 1000, "num3", "Number")]));
     });
     pl.push(xmlRow([xmlCell(T.lb_pl_summary.toUpperCase(), "b"), xmlCell(""), xmlCell(""), xmlCell(""), xmlCell(tt.pkgs, "int", "Number"), xmlCell(tt.nw, "num", "Number"), xmlCell(tt.gw, "num", "Number"), xmlCell(""), xmlCell(""), xmlCell(""), xmlCell(Math.round(tt.cbm * 1000) / 1000, "num3", "Number")]));
-    pl.push(xmlRow([xmlCell(T.lb_generated + " · " + SITE_FOOT)]));
+    pl.push(xmlRow([xmlCell(T.lb_generated + " · " + SITE_HOST)]));
 
     var og = [];
     var verdict = c.cth ? T.org_pass_psr : (c.passValue ? T.org_pass : T.org_fail);
@@ -750,7 +750,7 @@
     }
     og.push(xmlRow([]));
     og.push(xmlRow([xmlCell(T.org_disclaimer)]));
-    og.push(xmlRow([xmlCell(T.lb_generated + " · " + SITE_FOOT)]));
+    og.push(xmlRow([xmlCell(T.lb_generated + " · " + SITE_HOST)]));
 
     return '<?xml version="1.0" encoding="UTF-8"?>\n<?mso-application progid="Excel.Sheet"?>\n' +
       '<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">' +
