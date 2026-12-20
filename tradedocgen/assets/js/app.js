@@ -739,7 +739,7 @@
     og.push(xmlRow([xmlCell(T.org_value, "b"), xmlCell(c.value, "num", "Number"), xmlCell(T.org_vnm, "b"), xmlCell(c.vnm, "num", "Number")]));
     og.push(xmlRow([xmlCell(c.isEv ? T.lb_ceiling : T.org_rvc, "b"), xmlCell(c.isEv ? c.ceiling : 40, "num", "Number"), xmlCell(c.isEv ? T.org_nom : T.org_rvc, "b"), xmlCell(Math.round((c.isEv ? c.share : c.rvc) * 10) / 10, "num", "Number")]));
     og.push(xmlRow([xmlCell(T.org_result, "b"), xmlCell(verdict, "b")]));
-    og.push(xmlRow([xmlCell(T.org_rule_rvc, "b"), xmlCell(c.isEv ? T.org_rule_evfta : (c.ag === "acfta" ? T.org_rule_acfta : T.org_rule_rvc))]));
+    og.push(xmlRow([xmlCell(T.org_rule_label || "Rule note", "b"), xmlCell(c.isEv ? T.org_rule_evfta : (c.ag === "acfta" ? T.org_rule_acfta : T.org_rule_rvc))]));
     og.push(xmlRow([]));
     og.push(xmlRow([xmlCell(T.org_checklist_title, "hdr")]));
     T.org_checklist.forEach(function (x, i) { og.push(xmlRow([xmlCell((i + 1) + ". " + x)])); });
@@ -802,6 +802,14 @@
         '<div class="btn-group"><button type="button" class="btn btn-sm btn-primary" data-tpl-load="' + esc(tpl.id) + '">' + esc(T.tpl_load) + '</button><button type="button" class="btn btn-sm btn-ghost" data-tpl-del="' + esc(tpl.id) + '">' + esc(T.tpl_delete) + "</button></div></li>";
     }).join("");
   }
+  on($("#btn-save-tpl"), "click", function () {
+    requirePro(function () {
+      renderTemplates();
+      openModal("tpl-modal");
+      var n = $("#tpl-name");
+      if (n) n.focus();
+    });
+  });
   on($("#tpl-save"), "click", function () {
     requirePro(function () {
       var nameEl = $("#tpl-name");
