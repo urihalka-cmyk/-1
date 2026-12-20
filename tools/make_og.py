@@ -6,8 +6,8 @@ from PIL import Image, ImageDraw, ImageFont
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "img" / "og-cover.png"
 W, H = 1200, 630
 
-FONT_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
-FONT_REG = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
+FONT_BOLD = "/workspace/work/NotoSansKR-Bold.ttf"  # Noto Sans KR covers Latin, Korean and Vietnamese
+FONT_REG = "/workspace/work/NotoSansKR-Regular.ttf"
 
 
 def lerp(a, b, t):
