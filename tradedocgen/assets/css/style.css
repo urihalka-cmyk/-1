@@ -2016,3 +2016,11 @@ table.doc-table tr.total-row td { font-weight: 800; background: #f1f5fb; }
   .topbar, .site-header, .hero, .site-footer, .modal-backdrop, .toast, .out-tabs, .out-actions { display: none !important; }
   .paper { box-shadow: none; border: none; padding: 0; }
 }
+
+/* TradeDocGen single-column layout overrides (base sheet was a two-column calculator layout) */
+.calc-card { display: block; padding: 26px 28px 30px; }
+.hero h1 .accent { color: #93c5fd; }
+.hero .lead { color: #d6e4fa; }
+@media (max-width: 700px) {
+  .calc-card { padding: 18px 14px 22px; }
+}
