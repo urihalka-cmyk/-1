@@ -2036,3 +2036,13 @@ table.items-ed .w-dim { width: 70px; }
 table.items-ed input[type="number"]::-webkit-outer-spin-button,
 table.items-ed input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 table.items-ed input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+
+/* fixed table layout so the numeric columns keep their widths */
+table.items-ed { table-layout: fixed; min-width: 1160px; }
+table.items-ed .w-desc { min-width: 0; width: auto; }
+table.items-ed .w-hs { width: 104px; }
+table.items-ed .w-sm { width: 64px; }
+table.items-ed .w-md { width: 90px; }
+table.items-ed .w-dim { width: 58px; }
+table.items-ed th:last-child { width: 38px; }
+table.items-ed .out-cell { padding-left: 2px; padding-right: 6px; font-size: 0.8rem; }
