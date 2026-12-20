@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="vi" data-lang="vi" data-page="index" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VietPayrollCalc — Công cụ tính thưởng Tết, làm thêm giờ, phép năm &amp; thuế TNCN 2026 (Miễn phí)</title>
+<meta name="description" content="Công cụ miễn phí tính lương Việt Nam 2026–2027: thưởng Tết &amp; lương tháng 13, lương làm thêm giờ và ban đêm (150–390%), phép năm (12–16 ngày), thuế TNCN theo Luật 109/2025 (5 bậc, giảm trừ 15,5/6,2 triệu). English · 한국어 · Tiếng Việt. Không cần đăng ký.">
+<meta name="keywords" content="tính lương, thưởng Tết 2027, lương tháng 13, tính lương làm thêm giờ, làm việc ban đêm, nghỉ phép năm, thuế TNCN 2026, Luật 109/2025, tính lương gross to net, bảng lương Tết, BHXH 2026">
+<meta name="author" content="VietPayrollCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/vietpayrollcalc/vi/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/vietpayrollcalc/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/vietpayrollcalc/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/vietpayrollcalc/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/vietpayrollcalc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VietPayrollCalc">
+<meta property="og:title" content="VietPayrollCalc — Công cụ tính thưởng Tết, làm thêm giờ, phép năm &amp; thuế TNCN 2026 (Miễn phí)">
+<meta property="og:description" content="Công cụ miễn phí tính lương Việt Nam 2026–2027: thưởng Tết &amp; lương tháng 13, lương làm thêm giờ và ban đêm (150–390%), phép năm (12–16 ngày), thuế TNCN theo Luật 109/2025 (5 bậc, giảm trừ 15,5/6,2 triệu). English · 한국어 · Tiếng Việt. Không cần đăng ký.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/vietpayrollcalc/vi/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/vietpayrollcalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VietPayrollCalc — Công cụ tính thưởng Tết, làm thêm giờ, phép năm &amp; thuế TNCN 2026 (Miễn phí)">
+<meta name="twitter:description" content="Công cụ miễn phí tính lương Việt Nam 2026–2027: thưởng Tết &amp; lương tháng 13, lương làm thêm giờ và ban đêm (150–390%), phép năm (12–16 ngày), thuế TNCN theo Luật 109/2025 (5 bậc, giảm trừ 15,5/6,2 triệu). English · 한국어 · Tiếng Việt. Không cần đăng ký.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/vietpayrollcalc/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261220a">
+<script>(function(){try{var t=localStorage.getItem("vpc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "VietPayrollCalc", "url": "https://urihalka-cmyk.github.io/-1/vietpayrollcalc/vi/", "description": "Công cụ miễn phí tính lương Việt Nam 2026–2027: thưởng Tết & lương tháng 13, lương làm thêm giờ và ban đêm (150–390%), phép năm (12–16 ngày), thuế TNCN theo Luật 109/2025 (5 bậc, giảm trừ 15,5/6,2 triệu). English · 한국어 · Tiếng Việt. Không cần đăng ký.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "vi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "VietPayrollCalc", "url": "https://urihalka-cmyk.github.io/-1/vietpayrollcalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thưởng Tết có bắt buộc không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Điều 104 Bộ luật Lao động 2019 để người sử dụng lao động quyết định có thưởng hay không và mức bao nhiêu, căn cứ kết quả kinh doanh và mức độ hoàn thành công việc. Khi đã ghi trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy chế thưởng đã công bố thì phải trả theo cam kết. “Lương tháng 13” không phải thuật ngữ luật; công thức phổ biến là lương tháng × số tháng làm việc ÷ 12."}}, {"@type": "Question", "name": "Năm 2026 áp dụng biểu thuế TNCN nào?", "acceptedAnswer": {"@type": "Answer", "text": "Luật 109/2025/QH15 (thông qua 10/12/2025) áp dụng từ kỳ tính thuế 2026: thu nhập tính thuế đến 10 triệu/tháng 5%, trên 10–30 triệu 10%, trên 30–60 triệu 20%, trên 60–100 triệu 30%, trên 100 triệu 35%. Giảm trừ bản thân 15,5 triệu/tháng, người phụ thuộc 6,2 triệu/tháng (Nghị quyết 110/2025/UBTVQH15)."}}, {"@type": "Question", "name": "Từ 2026 tiền làm thêm giờ có bị tính thuế không?", "acceptedAnswer": {"@type": "Answer", "text": "Từ kỳ tính thuế 2026, tiền lương làm việc ban đêm, làm thêm giờ và tiền lương ngày phép chưa nghỉ phù hợp điều kiện, thời gian và mức theo pháp luật lao động được miễn thuế TNCN (Luật 109/2025 Điều 4.8; Nghị định 253/2026 Điều 26). Doanh nghiệp lập bảng kê thời gian làm đêm, làm thêm và số tiền đã trả; phần vượt mức luật định vẫn chịu thuế. Tiền làm thêm giờ cũng không thuộc tiền lương đóng BHXH."}}, {"@type": "Question", "name": "Lương làm thêm ban đêm tính thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Làm thêm ban đêm = mức làm thêm của loại ngày + 30% tiền lương giờ thực trả + 20% tiền lương giờ ban ngày cùng loại ngày (Nghị định 145/2020 Điều 57). Ngày thường không làm thêm ban ngày: 150% + 30% + 20% = 200%; ngày nghỉ hằng tuần 270%; ngày lễ 390%."}}, {"@type": "Question", "name": "Tết 2027 nghỉ từ ngày nào?", "acceptedAnswer": {"@type": "Answer", "text": "Tết Đinh Mùi 2027 là thứ Bảy, 06/02/2027. Theo Thông báo 11483/TB-BNV, công chức, viên chức nghỉ từ thứ Năm 04/02/2027 đến hết thứ Tư 10/02/2027 (5 ngày Tết theo luật + 2 ngày nghỉ bù). Doanh nghiệp chọn một trong ba phương án 5 ngày (1+4, 2+3 hoặc 3+2 ngày quanh Tết) và phải thông báo trước ít nhất 30 ngày."}}, {"@type": "Question", "name": "Dữ liệu của tôi có được gửi đi đâu không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Mọi phép tính chạy trên trình duyệt. Kịch bản và mã giấy phép Pro chỉ lưu trong localStorage của trình duyệt này."}}]}</script>
+<script src="../assets/js/config.js?v=20261220a"></script>
+<script src="../assets/js/i18n.js?v=20261220a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">Cập nhật 2026: Luật thuế TNCN 109/2025 áp dụng từ kỳ tính thuế 2026 (5 bậc, giảm trừ 15,5 / 6,2 triệu, miễn thuế làm thêm giờ &amp; ban đêm) · Tết Đinh Mùi 2027: 06/02/2027 · nghỉ 04–10/02/2027. <a href="guide.html#s1">Hướng dẫn lương 2026 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">VietPayrollCalc</span>
+      <small>Công cụ tính lương &amp; Tết 2027</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">Công cụ tính</a><a href="guide.html">Hướng dẫn 2026</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="index.html" hreflang="vi" lang="vi" aria-current="true">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>Kịch bản đã lưu</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">⚡ Miễn phí · không đăng ký</span><span class="pill">🌐 English · 한국어 · Tiếng Việt</span><span class="pill">🇻🇳 Tết Đinh Mùi 2027 — 06/02/2027</span></div>
+    <h1>Công cụ tính lương Việt Nam, <span class="accent">sẵn sàng cho Tết 2027</span></h1>
+    <p class="lead">Thưởng Tết &amp; lương tháng 13, làm thêm giờ và làm đêm (150–390%), phép năm và thuế TNCN mới từ 2026 (Luật 109/2025: 5 bậc, giảm trừ 15,5 / 6,2 triệu) — một màn hình, chạy ngay trên trình duyệt.</p>
+    <div class="hero-stats"><span>✓ <b>4 công cụ</b> trong một trang</span><span>✓ <b>Luật TNCN 2026</b> — 5 bậc · 15,5 / 6,2 triệu</span><span>✓ <b>Pro</b> — PDF / Excel bảng lương & lưu kịch bản</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">Mở công cụ tính ↓</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">Hướng dẫn lương 2026</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card payroll" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>Thưởng Tết &amp; tháng 13 · Làm thêm &amp; ban đêm · Phép năm · TNCN &amp; lương thực nhận 2026</h2><p>Ba bước — không macro Excel, không đăng ký, không tải gì lên máy chủ.</p></div>
+        <span class="pill pill-light">2026–2027</span>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Calculators">
+        <button type="button" class="out-tab active" data-tab="tet" role="tab" aria-selected="true">Thưởng Tết &amp; tháng 13</button>
+        <button type="button" class="out-tab" data-tab="ot" role="tab" aria-selected="false">Làm thêm &amp; ban đêm</button>
+        <button type="button" class="out-tab" data-tab="leave" role="tab" aria-selected="false">Phép năm</button>
+        <button type="button" class="out-tab" data-tab="pit" role="tab" aria-selected="false">TNCN &amp; lương thực nhận 2026</button>
+      </div>
+
+      <!-- TET -->
+      <div class="pane active" data-pane="tet">
+        <div class="pane-grid">
+          <div>
+            <h3 style="margin:0 0 4px">Thưởng Tết &amp; lương tháng 13</h3>
+            <p class="field-hint" style="margin-bottom:14px">Thưởng Tết do người sử dụng lao động quyết định (Điều 104) — công thức tháng 13 phổ biến tính theo số tháng làm việc.</p>
+            <div class="field"><label for="tet-salary">Lương gross tháng (VND)</label><input id="tet-salary" type="number" inputmode="decimal" min="0" step="100000" value="12000000"></div>
+            <div class="field"><label for="tet-months">Số tháng làm việc năm 2026 (0–12)</label><input id="tet-months" type="number" inputmode="decimal" min="0" step="0.5" value="12"></div>
+            <div class="field"><label for="tet-bonus-months">Thưởng Tết thêm (tháng lương, không bắt buộc)</label><input id="tet-bonus-months" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+            <p class="field-hint">Công thức: tháng 13 = lương tháng × số tháng làm việc ÷ 12. Thưởng thêm = lương tháng × số tháng thưởng.</p>
+          </div>
+          <div>
+            <div class="result-hero">
+              <div class="result-hero-item accent">
+                <span class="res-label">Tổng chi trả cuối năm</span>
+                <span class="res-big" id="res-tet-total">—</span>
+                <span class="res-sub">VND</span>
+              </div>
+              <div class="result-hero-item">
+                <span class="res-label">Lương tháng 13 (tính theo tỷ lệ)</span>
+                <span class="res-big" id="res-tet-13th">—</span>
+                <span class="res-sub">lương × tháng làm ÷ 12</span>
+              </div>
+            </div>
+            <div class="breakdown-wrap" style="margin-top:14px">
+              <table class="breakdown">
+                <thead><tr><th>Khoản mục</th><th class="num">Giá trị (VND)</th></tr></thead>
+                <tbody>
+                  <tr><td>Lương tháng</td><td class="num" id="res-tet-salary">—</td></tr>
+                  <tr><td>Lương tháng 13</td><td class="num" id="res-tet-13th-2">—</td></tr>
+                  <tr><td>Thưởng Tết thêm</td><td class="num" id="res-tet-bonus">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="calc-note" style="margin-top:12px">Thưởng Tết không phải nghĩa vụ bắt buộc theo Điều 104 Bộ luật Lao động 2019, trừ khi đã ghi trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy chế thưởng. Thưởng Tết trả mỗi năm một lần không tính vào tiền lương đóng bảo hiểm xã hội, nhưng là thu nhập chịu thuế TNCN vào tháng chi trả (Nghị định 253/2026 Điều 8.2(i)).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- OT -->
+      <div class="pane" data-pane="ot">
+        <div class="pane-grid">
+          <div>
+            <h3 style="margin:0 0 4px">Lương làm thêm giờ &amp; làm việc ban đêm</h3>
+            <p class="field-hint" style="margin-bottom:14px">Mức tối thiểu theo Điều 98 Bộ luật Lao động 2019 và Điều 55–57 Nghị định 145/2020. Làm việc ban đêm: 22:00–06:00.</p>
+            <div class="field-row">
+              <div class="field"><label for="ot-salary">Lương gross tháng (VND)</label><input id="ot-salary" type="number" inputmode="decimal" min="0" step="100000" value="12000000"></div>
+              <div class="field"><label for="ot-workdays">Số ngày làm việc chuẩn mỗi tháng</label><select id="ot-workdays"><option value="26" selected>26 ngày (208 giờ)</option><option value="24">24 ngày (192 giờ)</option><option value="22">22 ngày (176 giờ)</option></select></div>
+            </div>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="ot-wd-day">Ngày thường — Làm thêm ban ngày (giờ)</label><input id="ot-wd-day" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+              <div class="field"><label for="ot-wd-night">Ngày thường — Làm thêm ban đêm (giờ)</label><input id="ot-wd-night" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+              <div class="field"><label for="ot-wd-nightonly">Chỉ làm đêm, không làm thêm (giờ)</label><input id="ot-wd-nightonly" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+              <div class="field"><label for="ot-we-day">Ngày nghỉ hằng tuần — Làm thêm ban ngày (giờ)</label><input id="ot-we-day" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+              <div class="field"><label for="ot-we-night">Ngày nghỉ hằng tuần — Làm thêm ban đêm (giờ)</label><input id="ot-we-night" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+              <div class="field"><label for="ot-hol-day">Ngày lễ, tết, nghỉ có hưởng lương — Làm thêm ban ngày (giờ)</label><input id="ot-hol-day" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+              <div class="field"><label for="ot-hol-night">Ngày lễ, tết, nghỉ có hưởng lương — Làm thêm ban đêm (giờ)</label><input id="ot-hol-night" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+            </div>
+            <p class="field-hint">lương tháng ÷ (số ngày × 8 giờ)</p>
+          </div>
+          <div>
+            <div class="result-hero">
+              <div class="result-hero-item accent">
+                <span class="res-label">Tổng lương làm thêm &amp; ban đêm</span>
+                <span class="res-big" id="res-ot-total">—</span>
+                <span class="res-sub">VND</span>
+              </div>
+              <div class="result-hero-item">
+                <span class="res-label">Tiền lương giờ</span>
+                <span class="res-big" id="res-ot-hourly">—</span>
+                <span class="res-sub">VND/h</span>
+              </div>
+            </div>
+            <div class="breakdown-wrap" style="margin-top:14px">
+              <table class="breakdown">
+                <thead><tr><th>Loại ngày</th><th class="num">Giờ</th><th>Mức</th><th class="num">Thành tiền</th></tr></thead>
+                <tbody id="ot-rows">
+                  <tr data-ot="wd_day"><td>Ngày thường · OT day</td><td class="num" data-h>0</td><td class="rate-cell">150%</td><td class="num" data-a>0</td></tr>
+                  <tr data-ot="wd_night"><td>Ngày thường · OT night</td><td class="num" data-h>0</td><td class="rate-cell">200% (150 + 30 + 20)</td><td class="num" data-a>0</td></tr>
+                  <tr data-ot="wd_nightonly"><td>Ngày thường · night only</td><td class="num" data-h>0</td><td class="rate-cell">thêm 30%</td><td class="num" data-a>0</td></tr>
+                  <tr data-ot="we_day"><td>Ngày nghỉ hằng tuần · OT day</td><td class="num" data-h>0</td><td class="rate-cell">200%</td><td class="num" data-a>0</td></tr>
+                  <tr data-ot="we_night"><td>Ngày nghỉ hằng tuần · OT night</td><td class="num" data-h>0</td><td class="rate-cell">270% (200 + 30 + 40)</td><td class="num" data-a>0</td></tr>
+                  <tr data-ot="hol_day"><td>Ngày lễ, tết, nghỉ có hưởng lương · OT day</td><td class="num" data-h>0</td><td class="rate-cell">300%</td><td class="num" data-a>0</td></tr>
+                  <tr data-ot="hol_night"><td>Ngày lễ, tết, nghỉ có hưởng lương · OT night</td><td class="num" data-h>0</td><td class="rate-cell">390% (300 + 30 + 60)</td><td class="num" data-a>0</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="calc-note" style="margin-top:12px">Đây là mức tối thiểu; hợp đồng hoặc thỏa ước có thể trả cao hơn. Làm thêm ngày lễ được trả thêm ngoài tiền lương ngày lễ có hưởng lương (Điều 98.1(c)). Làm thêm ban đêm = mức làm thêm của loại ngày + 30% + 20% tiền lương giờ ban ngày cùng loại ngày (Nghị định 145/2020 Điều 57; công cụ dùng mức 100% khi ngày đó không làm thêm ban ngày). Giới hạn: 40 giờ/tháng, 200 giờ/năm (60 giờ / 300 giờ với ngành được phép). Từ kỳ tính thuế 2026, tiền làm thêm giờ, làm đêm trong giới hạn luật được miễn thuế TNCN (Luật 109/2025 Điều 4.8; Nghị định 253/2026 Điều 26) và không tính vào tiền lương đóng BHXH.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- LEAVE -->
+      <div class="pane" data-pane="leave">
+        <div class="pane-grid">
+          <div>
+            <h3 style="margin:0 0 4px">Phép năm (nghỉ hằng năm)</h3>
+            <p class="field-hint" style="margin-bottom:14px">Điều 113–114 Bộ luật Lao động 2019 và Điều 65–66 Nghị định 145/2020.</p>
+            <div class="field"><label for="lv-type">Nhóm công việc</label><select id="lv-type"><option value="12" selected>Điều kiện bình thường — 12 ngày</option><option value="14">Nặng nhọc, độc hại; người chưa thành niên, khuyết tật — 14 ngày</option><option value="16">Đặc biệt nặng nhọc, độc hại — 16 ngày</option></select></div>
+            <div class="field-row">
+              <div class="field"><label for="lv-years">Số năm làm việc cho người sử dụng lao động này</label><input id="lv-years" type="number" inputmode="decimal" min="0" step="1" value="0"><span class="field-hint">Cứ đủ 5 năm thêm 1 ngày (Điều 114)</span></div>
+              <div class="field"><label for="lv-months">Số tháng làm việc trong năm (1–12)</label><input id="lv-months" type="number" inputmode="decimal" min="0" step="0.5" value="12"></div>
+            </div>
+            <p class="field-hint">Làm chưa đủ 12 tháng: (phép năm + ngày thâm niên) ÷ 12 × số tháng làm việc thực tế (Nghị định 145/2020 Điều 66). Một tháng làm chưa đủ được tính là 1 tháng nếu tổng ngày làm việc và nghỉ có hưởng lương đạt từ 50% ngày làm việc bình thường trong tháng. Nghị định 145 không có quy tắc làm tròn — áp dụng quy chế của doanh nghiệp hoặc thỏa thuận có lợi hơn. Khi thôi việc, bị mất việc, ngày phép chưa nghỉ được thanh toán (Điều 113.3) và từ 2026 được miễn thuế TNCN trong mức luật định.</p>
+          </div>
+          <div>
+            <div class="result-hero">
+              <div class="result-hero-item accent">
+                <span class="res-label">Phép năm của năm nay</span>
+                <span class="res-big" id="res-lv-days">—</span>
+                <span class="res-sub">Giá trị</span>
+              </div>
+              <div class="result-hero-item">
+                <span class="res-label">Phép năm — đủ 12 tháng</span>
+                <span class="res-big" id="res-lv-full">—</span>
+                <span class="res-sub" id="res-lv-sen">—</span>
+              </div>
+            </div>
+            <div class="breakdown-wrap" style="margin-top:14px">
+              <table class="breakdown">
+                <thead><tr><th>Khoản mục</th><th class="num">Giá trị</th></tr></thead>
+                <tbody>
+                  <tr><td>Nhóm công việc</td><td class="num" id="res-lv-base">—</td></tr>
+                  <tr><td>Số năm thâm niên</td><td class="num" id="res-lv-years">—</td></tr>
+                  <tr><td>Phép năm (đủ 12 tháng)</td><td class="num" id="res-lv-full2">—</td></tr>
+                  <tr><td>Phép năm của năm nay</td><td class="num" id="res-lv-days2">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PIT -->
+      <div class="pane" data-pane="pit">
+        <div class="pane-grid">
+          <div>
+            <h3 style="margin:0 0 4px">Thuế TNCN &amp; lương thực nhận 2026</h3>
+            <p class="field-hint" style="margin-bottom:14px">Luật 109/2025/QH15 (từ kỳ tính thuế 2026): 5 bậc lũy tiến, giảm trừ bản thân 15,5 triệu đồng/tháng, 6,2 triệu đồng/người phụ thuộc.</p>
+            <div class="field">
+              <span class="field-label">Tình trạng cư trú</span>
+              <div class="segmented">
+                <label><input type="radio" name="pit-resident" value="yes" checked><span>Cá nhân cư trú — 5 bậc</span></label>
+                <label><input type="radio" name="pit-resident" value="no"><span>Cá nhân không cư trú — 20%</span></label>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="pit-gross">Lương gross tháng (VND)</label><input id="pit-gross" type="number" inputmode="decimal" min="0" step="100000" value="20000000"></div>
+              <div class="field"><label for="pit-bonus">Thưởng chịu thuế trả trong tháng (VD: lương tháng 13), VND</label><input id="pit-bonus" type="number" inputmode="decimal" min="0" step="100000" value="20000000"></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="pit-deps">Số người phụ thuộc (đã đăng ký)</label><input id="pit-deps" type="number" inputmode="decimal" min="0" step="1" value="1"></div>
+              <div class="field"><label for="pit-other">Khoản giảm trừ khác (VND)</label><input id="pit-other" type="number" inputmode="decimal" min="0" step="100000" value="0"></div>
+            </div>
+            <div class="field">
+              <label for="pit-ins" style="display:flex;gap:8px;align-items:flex-start;line-height:1.35"><input type="checkbox" id="pit-ins" checked style="width:18px;height:18px;flex:none;margin-top:2px"> <span>Bảo hiểm người lao động 10,5% (BHXH 8% + BHYT 1,5% + BHTN 1%)</span></label>
+            </div>
+            <div id="pit-cap-wrap">
+              <div class="field"><label for="pit-cap">Trần đóng bảo hiểm — 20 × mức tham chiếu (VND)</label><input id="pit-cap" type="number" inputmode="decimal" min="0" step="100000" value="50600000"><span class="field-hint">Từ 01/7/2026: 50.600.000 (20 × 2.530.000; Nghị định 161/2026). Tháng 1–6/2026: 46.800.000.</span></div>
+            </div>
+            <p class="calc-note">Thu nhập tính thuế = lương gross + thưởng chịu thuế − bảo hiểm người lao động − giảm trừ bản thân 15,5 triệu − 6,2 triệu × người phụ thuộc − giảm trừ khác (Luật 109/2025 Điều 8–11). Thưởng Tết, lương tháng 13 chịu thuế vào tháng chi trả — trả tháng 1/2027 thì thuộc kỳ tính thuế 2027. Cá nhân không cư trú chịu 20% trên thu nhập từ lương tại Việt Nam, không giảm trừ (Điều 8.5). Chỉ là ước tính, không phải tư vấn lương hay thuế.</p>
+          </div>
+          <div>
+            <div class="result-hero">
+              <div class="result-hero-item accent">
+                <span class="res-label">Lương thực nhận</span>
+                <span class="res-big" id="res-pit-net">—</span>
+                <span class="res-sub">VND · <span id="res-pit-eff">—</span></span>
+              </div>
+              <div class="result-hero-item">
+                <span class="res-label">Thuế TNCN tháng này</span>
+                <span class="res-big" id="res-pit-tax">—</span>
+                <span class="res-sub">Thuế suất thực tế <span id="res-pit-eff2">—</span></span>
+              </div>
+            </div>
+            <div class="breakdown-wrap" style="margin-top:14px">
+              <table class="breakdown">
+                <thead><tr><th>Khoản mục</th><th class="num">Giá trị (VND)</th></tr></thead>
+                <tbody>
+                  <tr><td>Lương gross</td><td class="num" id="res-pit-gross">—</td></tr>
+                  <tr><td>Thưởng chịu thuế trong tháng</td><td class="num" id="res-pit-bonus">—</td></tr>
+                  <tr><td>Bảo hiểm người lao động (10,5%)</td><td class="num" id="res-pit-ins">—</td></tr>
+                  <tr><td>Thu nhập tính thuế</td><td class="num" id="res-pit-taxable">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="breakdown-wrap" style="margin-top:12px">
+              <table class="breakdown">
+                <thead><tr><th>Bậc (VND / tháng)</th><th class="num">Phần chịu thuế</th><th class="num">Thuế suất</th><th class="num">Tiền thuế</th></tr></thead>
+                <tbody id="pit-rows">
+                  <tr data-b="0"><td>Đến 10.000.000</td><td class="num" data-p>0</td><td class="num">5%</td><td class="num" data-t>0</td></tr>
+                  <tr data-b="1"><td>Trên 10 – 30 triệu</td><td class="num" data-p>0</td><td class="num">10%</td><td class="num" data-t>0</td></tr>
+                  <tr data-b="2"><td>Trên 30 – 60 triệu</td><td class="num" data-p>0</td><td class="num">20%</td><td class="num" data-t>0</td></tr>
+                  <tr data-b="3"><td>Trên 60 – 100 triệu</td><td class="num" data-p>0</td><td class="num">30%</td><td class="num" data-t>0</td></tr>
+                  <tr data-b="4"><td>Trên 100 triệu</td><td class="num" data-p>0</td><td class="num">35%</td><td class="num" data-t>0</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="out-actions" style="margin-top:16px">
+        <button type="button" class="btn btn-accent btn-sm" id="btn-print">In / Lưu PDF <span class="chip-pro" data-pro-hide>★ Pro</span></button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print-all">In cả 4 mục <span class="chip-pro" data-pro-hide>★ Pro</span></button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Xuất Excel (.xls) <span class="chip-pro" data-pro-hide>★ Pro</span></button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-save">Lưu kịch bản <span class="chip-pro" data-pro-hide>★ Pro</span></button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">Sao chép tóm tắt</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-reset">Tải dữ liệu mẫu</button>
+        <span class="spacer"></span>
+        <span class="pill pill-light" id="pro-state-pill" hidden>★ Pro</span>
+      </div>
+      <div class="paper-wrap" style="margin-top:6px">
+        <div class="paper free-preview" id="paper" data-wm="Xem trước — VietPayrollCalc Miễn phí" aria-live="polite"></div>
+      </div>
+      <p class="field-hint" style="margin-top:12px">Bốn công cụ tính miễn phí, không giới hạn. In/PDF không watermark, xuất Excel và lưu kịch bản thuộc gói Pro (một lần $12).</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="kicker">HOW IT WORKS</span><h2>Từ thưởng Tết đến lương thực nhận trong 4 công cụ</h2><p>Ba bước — không macro Excel, không đăng ký, không tải gì lên máy chủ.</p></div>
+    <div class="grid-3"><div class="card step-card"><div class="step-num">1</div><h3>Nhập lương một lần</h3><p>Lương tháng, người phụ thuộc và giờ làm — số liệu dùng chung cho cả 4 công cụ.</p></div><div class="card step-card"><div class="step-num">2</div><h3>Kiểm tra quy tắc Tết và làm thêm</h3><p>Tháng 13 theo tỷ lệ, làm thêm 150–390% kèm phụ cấp đêm, phép năm và bậc thuế TNCN 2026 cập nhật tức thì.</p></div><div class="card step-card"><div class="step-num">3</div><h3>In hoặc xuất file</h3><p>Với Pro, in bảng tóm tắt lương không watermark hoặc xuất cả 4 công cụ sang Excel (.xls).</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head"><span class="kicker">FEATURES</span><h2>Dành cho quản lý, HR và kế toán Hàn Quốc và Việt Nam</h2></div>
+    <div class="grid-2"><div class="card"><h3>🎁 Thưởng Tết &amp; tháng 13</h3><p>Lương tháng 13 theo tỷ lệ tháng làm việc và thưởng Tết thêm, kèm cách xử lý thuế TNCN và bảo hiểm xã hội.</p></div><div class="card"><h3>⏱️ Làm thêm &amp; ban đêm</h3><p>Ngày thường 150%, ngày nghỉ hằng tuần 200%, ngày lễ 300% — cộng 30% làm đêm và 20% làm thêm ban đêm (Nghị định 145/2020 Điều 55–57).</p></div><div class="card"><h3>🌴 Phép năm</h3><p>12 / 14 / 16 ngày, +1 ngày mỗi 5 năm thâm niên, tính tỷ lệ khi chưa đủ 12 tháng (Nghị định 145/2020 Điều 66).</p></div><div class="card"><h3>🧾 TNCN 2026 &amp; lương thực nhận</h3><p>Luật 109/2025: 5 bậc 5–35%, giảm trừ bản thân 15,5 triệu, 6,2 triệu/người phụ thuộc, bảo hiểm NLĐ 10,5% (trần 50,6 triệu).</p></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="kicker">FAQ</span><h2>Câu hỏi thường gặp</h2></div>
+    <div class="faq"><details><summary>Thưởng Tết có bắt buộc không?</summary><p>Không. Điều 104 Bộ luật Lao động 2019 để người sử dụng lao động quyết định có thưởng hay không và mức bao nhiêu, căn cứ kết quả kinh doanh và mức độ hoàn thành công việc. Khi đã ghi trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy chế thưởng đã công bố thì phải trả theo cam kết. “Lương tháng 13” không phải thuật ngữ luật; công thức phổ biến là lương tháng × số tháng làm việc ÷ 12.</p></details><details><summary>Năm 2026 áp dụng biểu thuế TNCN nào?</summary><p>Luật 109/2025/QH15 (thông qua 10/12/2025) áp dụng từ kỳ tính thuế 2026: thu nhập tính thuế đến 10 triệu/tháng 5%, trên 10–30 triệu 10%, trên 30–60 triệu 20%, trên 60–100 triệu 30%, trên 100 triệu 35%. Giảm trừ bản thân 15,5 triệu/tháng, người phụ thuộc 6,2 triệu/tháng (Nghị quyết 110/2025/UBTVQH15).</p></details><details><summary>Từ 2026 tiền làm thêm giờ có bị tính thuế không?</summary><p>Từ kỳ tính thuế 2026, tiền lương làm việc ban đêm, làm thêm giờ và tiền lương ngày phép chưa nghỉ phù hợp điều kiện, thời gian và mức theo pháp luật lao động được miễn thuế TNCN (Luật 109/2025 Điều 4.8; Nghị định 253/2026 Điều 26). Doanh nghiệp lập bảng kê thời gian làm đêm, làm thêm và số tiền đã trả; phần vượt mức luật định vẫn chịu thuế. Tiền làm thêm giờ cũng không thuộc tiền lương đóng BHXH.</p></details><details><summary>Lương làm thêm ban đêm tính thế nào?</summary><p>Làm thêm ban đêm = mức làm thêm của loại ngày + 30% tiền lương giờ thực trả + 20% tiền lương giờ ban ngày cùng loại ngày (Nghị định 145/2020 Điều 57). Ngày thường không làm thêm ban ngày: 150% + 30% + 20% = 200%; ngày nghỉ hằng tuần 270%; ngày lễ 390%.</p></details><details><summary>Tết 2027 nghỉ từ ngày nào?</summary><p>Tết Đinh Mùi 2027 là thứ Bảy, 06/02/2027. Theo Thông báo 11483/TB-BNV, công chức, viên chức nghỉ từ thứ Năm 04/02/2027 đến hết thứ Tư 10/02/2027 (5 ngày Tết theo luật + 2 ngày nghỉ bù). Doanh nghiệp chọn một trong ba phương án 5 ngày (1+4, 2+3 hoặc 3+2 ngày quanh Tết) và phải thông báo trước ít nhất 30 ngày.</p></details><details><summary>Dữ liệu của tôi có được gửi đi đâu không?</summary><p>Không. Mọi phép tính chạy trên trình duyệt. Kịch bản và mã giấy phép Pro chỉ lưu trong localStorage của trình duyệt này.</p></details></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container" style="text-align:center">
+    <h2 style="margin:0 0 8px">Kiểm tra thưởng Tết 2027 và bảng lương tháng 1 ngay</h2>
+    <p style="color:var(--muted);max-width:640px;margin:0 auto 18px">Mở công cụ, tải dữ liệu mẫu và xem lương tháng 13, làm thêm giờ và TNCN 2026 trong vài giây.</p>
+    <div class="hero-cta" style="justify-content:center">
+      <a class="btn btn-accent" href="#calculator">Mở công cụ tính ↑</a>
+      <a class="btn btn-ghost" href="https://halka2.gumroad.com/l/vietpayrollcalc-pro" target="_blank" rel="noopener">Mua VietPayrollCalc Pro — $12</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>VietPayrollCalc</strong><p>VietPayrollCalc · Công cụ tính lương &amp; Tết 2027</p></div>
+      </div>
+      <div>
+        <h4>Công cụ</h4>
+        <ul>
+          <li><a href="index.html">Công cụ tính</a></li>
+          <li><a href="guide.html">Hướng dẫn 2026</a></li>
+          <li><a href="https://halka2.gumroad.com/l/vietpayrollcalc-pro" target="_blank" rel="noopener">Mua VietPayrollCalc Pro — $12</a></li>
+          <li><a href="../../tradedocgen/">TradeDocGen ↗</a></li>
+          <li><a href="../../">VietTradeCalc ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Căn cứ pháp lý (2026)</h4>
+        <ul><li>Bộ luật Lao động 2019 (45/2019/QH14) — Điều 98, 104, 112–114</li><li>Nghị định 145/2020/NĐ-CP — Điều 55–57 (làm thêm, làm đêm), 65–66 (phép năm)</li><li>Luật Thuế TNCN 109/2025/QH15 — Điều 4, 8–11 (từ kỳ tính thuế 2026)</li><li>Nghị định 253/2026/NĐ-CP — Điều 8, 26; Nghị định 161/2026/NĐ-CP — lương cơ sở 2.530.000 từ 01/7/2026</li></ul>
+      </div>
+    </div>
+    <p class="disclaimer">VietPayrollCalc là công cụ tính toán, không phải tư vấn pháp lý, thuế hay tiền lương. Hãy kiểm tra luật hiện hành và hợp đồng, thỏa ước của bạn với kế toán, luật sư hoặc chuyên gia thuế trước khi chi trả.</p>
+    <p class="disclaimer">Tự động hóa &amp; phát triển theo yêu cầu: DM Threads @urihalka · X @seominsu33</p>
+    <p class="copyright">© 2026 VietPayrollCalc · Quy định và mức thuế thay đổi — trang này phản ánh hướng dẫn năm 2026 nêu trong phần hướng dẫn.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ VietPayrollCalc Pro</span>
+    <h2 id="pro-modal-title">In bảng tóm tắt lương gọn gàng và xuất Excel</h2>
+    <p class="modal-lead">Dành cho HR, kế toán và quản lý tính thưởng Tết, bảng lương tại Việt Nam.</p>
+    <ul class="pro-feature-list"><li>In / PDF bảng tóm tắt lương không watermark (mục hiện tại hoặc cả 4 công cụ)</li><li>Xuất cả 4 công cụ sang Excel (.xls) — 4 sheet có số liệu</li><li>Lưu và tải kịch bản — lương, người phụ thuộc, giờ làm của từng nhân viên</li><li>In cả 4 công cụ trong một bảng tóm tắt lương 4 phần</li><li>Cập nhật miễn phí khi luật và mức quy định 2026–2027 thay đổi</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro đang hoạt động trên thiết bị này ✓</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Tắt trên thiết bị này</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">một lần</small></div>
+        <div class="price-note">Thanh toán một lần. Gumroad gửi mã giấy phép qua email ngay sau khi thanh toán.</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vietpayrollcalc-pro?wanted=true" target="_blank" rel="noopener">Mua Pro trên Gumroad →</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>Đã mua? Kích hoạt giấy phép</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="Mã giấy phép Gumroad (VD: 1A2B3C4D-…)" aria-label="Đã mua? Kích hoạt giấy phép">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Kiểm tra &amp; kích hoạt</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">Mã được xác thực qua Gumroad License API (api.gumroad.com) và chỉ lưu trên trình duyệt này.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">Giá USD. Thanh toán một lần, không thu phí định kỳ. Hoàn tiền theo chính sách Gumroad.</p>
+    <p class="field-hint" style="margin-top:6px">Cần tự động hóa theo yêu cầu (xuất Excel/ERP bảng lương, bảng thưởng Tết hàng loạt, mẫu HR)? Nhắn DM Threads @urihalka hoặc X @seominsu33.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">Kịch bản đã lưu</h2>
+    <p class="modal-lead">Lưu bộ lương / giờ làm một lần và tải lại lần sau. Kịch bản lưu trên trình duyệt này (localStorage) và thuộc tính năng Pro.</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="Tên kịch bản (VD: Nhân viên chuyền 2 — 12 triệu, 1 người phụ thuộc)" aria-label="Tên kịch bản (VD: Nhân viên chuyền 2 — 12 triệu, 1 người phụ thuộc)">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">Lưu kịch bản hiện tại</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">Chưa có kịch bản nào. Nhập số liệu rồi bấm “Lưu kịch bản”.</p>
+  </div>
+</div>
+<script src="../assets/js/app.js?v=20261220a"></script>
+</body>
+</html>
