@@ -31,7 +31,7 @@ PAGE_KEYS = {"index": "duty", "fct-calculator": "fct", "cbm-container-calculator
 OG_LOCALE = {"en": "en_US", "ko": "ko_KR", "vi": "vi_VN"}
 LANG_LABEL = {"en": "EN", "ko": "한국어", "vi": "VI"}
 LASTMOD = "2026-12-19"
-ASSET_VER = "20261219d"
+ASSET_VER = "20261220a"
 
 GUM = {
     "cipl": "https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist",
@@ -994,7 +994,7 @@ def write_js_assets():
         "gumroad": {
             "store": "https://halka2.gumroad.com",
             "proCheckoutUrl": GUM["cipl"] + "?wanted=true",
-            "licenseProductId": "vietnam-cipl-customs-checklist",
+            "licenseProductId": "8AdSaN7bhtirXZ6fRJd1nA==",
             "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify",
             "toolkits": [
                 {"id": "cipl", "price": "$12", "url": GUM["cipl"]},
