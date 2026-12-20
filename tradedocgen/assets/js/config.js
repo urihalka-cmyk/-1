@@ -7,6 +7,6 @@ window.TDG_CONFIG = {
   "store": "https://halka2.gumroad.com",
   "proProductUrl": "https://halka2.gumroad.com/l/tradedocgen-pro",
   "proCheckoutUrl": "https://halka2.gumroad.com/l/tradedocgen-pro?wanted=true",
-  "licenseProductId": "tradedocgen-pro",
+  "licenseProductId": "rqO6Otby17gWRFt1ffCsWw==",
   "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify"
 };
