@@ -4,7 +4,7 @@ window.VTC_CONFIG = {
   "gumroad": {
     "store": "https://halka2.gumroad.com",
     "proCheckoutUrl": "https://halka2.gumroad.com/l/vietnam-cipl-customs-checklist?wanted=true",
-    "licenseProductId": "vietnam-cipl-customs-checklist",
+    "licenseProductId": "8AdSaN7bhtirXZ6fRJd1nA==",
     "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify",
     "toolkits": [
       {
