@@ -2024,3 +2024,4 @@ table.doc-table tr.total-row td { font-weight: 800; background: #f1f5fb; }
 @media (max-width: 700px) {
   .calc-card { padding: 18px 14px 22px; }
 }
+.hero-compact { padding: 40px 0 122px; }
