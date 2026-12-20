@@ -698,10 +698,10 @@
     ci.push(xmlRow([xmlCell("COMMERCIAL INVOICE", "title")]));
     ci.push(xmlRow([xmlCell(T.lb_invoice_no, "b"), xmlCell(inv.no), xmlCell(T.lb_date, "b"), xmlCell(fmtDate(inv.date)), xmlCell(T.lb_incoterm, "b"), xmlCell(inv.incoterm), xmlCell(T.lb_currency, "b"), xmlCell(cur)]));
     ci.push(xmlRow([xmlCell(T.lb_payment, "b"), xmlCell(inv.payment), xmlCell(T.lb_origin, "b"), xmlCell(inv.origin)]));
-    ci.push(xmlRow([xmlCell(T.lb_seller, "b"), xmlCell(st.seller.name), xmlCell(T.lb_taxid, "b"), xmlCell(st.seller.tax)]));
-    ci.push(xmlRow([xmlCell(T.f_seller_addr, "b"), xmlCell(st.seller.addr), xmlCell(T.f_seller_contact, "b"), xmlCell(st.seller.contact)]));
-    ci.push(xmlRow([xmlCell(T.lb_buyer, "b"), xmlCell(st.buyer.name), xmlCell(T.lb_taxid, "b"), xmlCell(st.buyer.tax)]));
-    ci.push(xmlRow([xmlCell(T.f_buyer_addr, "b"), xmlCell(st.buyer.addr), xmlCell(T.f_buyer_contact, "b"), xmlCell(st.buyer.contact)]));
+    ci.push(xmlRow([xmlCell(T.lb_seller, "b"), xmlCell(state.seller.name), xmlCell(T.lb_taxid, "b"), xmlCell(state.seller.tax)]));
+    ci.push(xmlRow([xmlCell(T.f_seller_addr, "b"), xmlCell(state.seller.addr), xmlCell(T.f_seller_contact, "b"), xmlCell(state.seller.contact)]));
+    ci.push(xmlRow([xmlCell(T.lb_buyer, "b"), xmlCell(state.buyer.name), xmlCell(T.lb_taxid, "b"), xmlCell(state.buyer.tax)]));
+    ci.push(xmlRow([xmlCell(T.f_buyer_addr, "b"), xmlCell(state.buyer.addr), xmlCell(T.f_buyer_contact, "b"), xmlCell(state.buyer.contact)]));
     ci.push(xmlRow([xmlCell(T.lb_port_load, "b"), xmlCell(inv.portLoad), xmlCell(T.lb_port_discharge, "b"), xmlCell(inv.portDischarge)]));
     ci.push(xmlRow([xmlCell(T.lb_vessel, "b"), xmlCell(inv.vessel), xmlCell(T.lb_origin, "b"), xmlCell(inv.origin)]));
     ci.push(xmlRow([]));
@@ -720,7 +720,7 @@
     var pl = [];
     pl.push(xmlRow([xmlCell("PACKING LIST", "title")]));
     pl.push(xmlRow([xmlCell(T.lb_invoice_no, "b"), xmlCell(inv.no), xmlCell(T.lb_date, "b"), xmlCell(fmtDate(inv.date)), xmlCell(T.lb_port_discharge, "b"), xmlCell(inv.portDischarge)]));
-    pl.push(xmlRow([xmlCell(T.lb_seller, "b"), xmlCell(st.seller.name), xmlCell(T.lb_buyer, "b"), xmlCell(st.buyer.name)]));
+    pl.push(xmlRow([xmlCell(T.lb_seller, "b"), xmlCell(state.seller.name), xmlCell(T.lb_buyer, "b"), xmlCell(state.buyer.name)]));
     pl.push(xmlRow([xmlCell(T.lb_shipping_marks, "b"), xmlCell(inv.marks)]));
     pl.push(xmlRow([]));
     pl.push(xmlRow([xmlCell("#", "hdr"), xmlCell(T.lb_desc, "hdr"), xmlCell(T.lb_hs, "hdr"), xmlCell(T.lb_qty, "hdr"), xmlCell(T.lb_pkgs, "hdr"), xmlCell(T.lb_nw, "hdr"), xmlCell(T.lb_gw, "hdr"), xmlCell(T.col_dims + " L", "hdr"), xmlCell("W", "hdr"), xmlCell("H", "hdr"), xmlCell(T.lb_cbm, "hdr")]));
