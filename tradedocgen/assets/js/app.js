@@ -238,6 +238,7 @@
     }
   }
   updateProUI();
+  initLicenseUI();
 
   /* ====================================================================== APP (index page only) */
   if (PAGE !== "index" || !$("#paper")) return;
