@@ -31,12 +31,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=20261221a">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261221b">
 <script>(function(){try{var t=localStorage.getItem("vqg_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "VietQuoteGen", "url": "https://urihalka-cmyk.github.io/-1/vietquotegen/ko/", "description": "베트남 견적서·판매 인보이스를 2분 만에: 품목, 할인, 운송비, 부가세 10%(2027년)·8%(2026년), 계약금, 금액 한글 표기, 조건 — 한국어·베트남어·영어로. 무료, 가입 불필요. Pro 키트 $12.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "VietQuoteGen", "url": "https://urihalka-cmyk.github.io/-1/vietquotegen/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "VietQuoteGen은 정말 무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 작성기, 미리보기, 텍스트 복사, 인쇄(작은 워터마크)는 계정 없이 무료입니다. Pro($12 1회)는 워터마크 제거, 품목 무제한, 엑셀, 3개 언어 PDF, 견적 저장, 조항 18개 전체를 엽니다."}}, {"@type": "Question", "name": "2027년에는 어떤 부가세율을 써야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "베트남의 부가세 2%p 인하(10% 품목 → 8%)는 결의 204/2025/QH15에 따라 2026년 12월 31일까지만 적용되었습니다. 2026년 12월 19일 기준 연장은 없었으므로 2027년 1월 1일 이후 견적·계산서는 10%로 돌아갑니다(5%·0% 품목은 그대로). VietQuoteGen은 기본값을 10%로 두고, 2027년 날짜에 8%를 고르면 경고합니다."}}, {"@type": "Question", "name": "어떤 통화와 언어를 지원하나요?", "acceptedAnswer": {"@type": "Answer", "text": "VND와 USD를 지원하고 문서 언어는 베트남어·영어·한국어 중 언제든 바꿀 수 있습니다. 금액 한글 표기도 3개 언어로 자동 생성됩니다."}}, {"@type": "Question", "name": "견적서가 법적 효력이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 도구는 베트남 상법 2005 제12조가 정한 청약 기재사항(당사자, 수량·품명, 가격, 결제 방법, 납기, 회답 기한)을 갖춘 표준 상업 견적서·인보이스 양식을 만듭니다. 양식이지 법률 자문이 아니므로 중요한 계약은 전문가 검토를 받으세요."}}, {"@type": "Question", "name": "내 데이터는 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "모두 브라우저(localStorage)에만 저장됩니다. 서버로 보내지 않으며, Pro 활성화 시 Gumroad 라이선스 확인 한 번만 네트워크를 씁니다."}}]}</script>
-<script src="../assets/js/config.js?v=20261221a"></script>
-<script src="../assets/js/i18n.js?v=20261221a"></script>
+<script src="../assets/js/config.js?v=20261221b"></script>
+<script src="../assets/js/i18n.js?v=20261221b"></script>
 </head>
 <body>
 <div class="topbar"><div class="container">2027년부터 달라집니다: 베트남 부가세 8% 인하는 2026년 12월 31일 종료 — 2027년 1월 1일부터 10%로 돌아갑니다. VietQuoteGen은 기본값을 10%로 두고 날짜를 알려줍니다. <a href="guide.html">2027 부가세 가이드 →</a></div></div>
@@ -291,7 +291,7 @@
       <div>
         <h2 style="margin-top:0">VietQuoteGen Pro ($12) 구성</h2>
         <p>웹앱은 제한과 워터마크를 없애 줍니다. Gumroad 키트에는 오프라인에 쓸 수 있는 엑셀 템플릿, 인보이스 템플릿, 파이프라인 트래커, 조항 모음, AI 프롬프트 30개가 들어 있습니다.</p>
-        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>01_Quotation_Template_VI_EN_KO.xlsx — 수식 기반 3개 언어 견적서 템플릿(50줄, 부가세·할인·계약금)</li><li>02_Invoice_Template_VN.xlsx — 부가세, 전자세금계산서 기호·번호, 결제 상태가 포함된 베트남 인보이스 양식</li><li>03_Quote_Pipeline_Tracker.xlsx — 대시보드: 발송·수주·실주, 수주율, 가중 파이프라인, 후속 연락일</li><li>04_Price_Calculator.xlsx — 원가 → 판매가 (플랫폼 수수료·광고·마진·부가세)</li><li>Payment_Terms_Library_KR_EN_VI.md — 결제·납품·보증·법률 조항 18개 (베·영·한)</li><li>FollowUp_Scripts_KR_EN_VI.md — 후속 연락·협상·유효기간 만료 안내 메시지 15개</li><li>AI_Prompts_30.md — 견적 작성·협상·개선을 위한 AI 프롬프트 30개 (+ 한·베)</li><li>Notion_Quote_Pipeline.md + CSV, Checklist_BaoGia_KR_EN_VI.md, 7쪽 가이드 PDF</li></ul>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>01_Quotation_Template_VI_EN_KO.xlsx — 수식 기반 3개 언어 견적서 템플릿(50줄, 부가세·할인·계약금)</li><li>02_Invoice_Template_VN.xlsx — 부가세, 전자세금계산서 기호·번호, 결제 상태가 포함된 베트남 인보이스 양식</li><li>03_Quote_Pipeline_Tracker.xlsx — 대시보드: 발송·수주·실주, 수주율, 가중 파이프라인, 후속 연락일</li><li>04_Price_Calculator.xlsx — 원가 → 판매가 (플랫폼 수수료·광고·마진·부가세)</li><li>Payment_Terms_Library_KR_EN_VI.md — 결제·납품·보증·법률 조항 18개 (베·영·한)</li><li>FollowUp_Scripts_KR_EN_VI.md — 후속 연락·협상·유효기간 만료 안내 메시지 15개</li><li>AI_Prompts_30.md — 견적 작성·협상·개선을 위한 AI 프롬프트 30개 (+ 한·베)</li><li>Notion_Quote_Pipeline.md + CSV, Checklist_BaoGia_KR_EN_VI.md, 6쪽 가이드 PDF</li></ul>
         <p class="field-hint">Gumroad 즉시 다운로드 · 영어·한국어·베트남어 · 2027년 부가세 노트 포함.</p>
         <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vietquotegen-pro" target="_blank" rel="noopener">Pro 키트 구매 — Gumroad $12</a>
       </div>
@@ -382,6 +382,6 @@
     <p class="saved-empty" id="tpl-empty">저장한 견적이 없습니다.</p>
   </div>
 </div>
-<script src="../assets/js/app.js?v=20261221a"></script>
+<script src="../assets/js/app.js?v=20261221b"></script>
 </body>
 </html>
