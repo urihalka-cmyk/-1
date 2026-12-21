@@ -276,7 +276,9 @@
     if (s.goal) setVal("in-goal", s.goal);
     if (s.tone) setVal("in-tone", s.tone);
     if (s.length) setVal("in-length", String(s.length));
-    setVal("in-lang", s.langSel || LANG);
+    var langSel = s.langSel || LANG;
+    if (!Pro.isActive() && langSel !== LANG) langSel = LANG;
+    setVal("in-lang", langSel);
     selectedHook = (s.hookIdx != null && s.hookIdx !== "") ? Number(s.hookIdx) : null;
   }
 
@@ -676,6 +678,17 @@
       var smp = D.sample;
       setVal("in-topic", smp.T); setVal("in-audience", smp.A); setVal("in-benefit", smp.B);
       setVal("in-proof", smp.P); setVal("in-points", smp.points);
+    } else {
+      // if the saved draft is only another language's sample topic, swap to this page's sample
+      var isOtherSample = Object.keys(I18N).some(function (k) {
+        return k !== LANG && I18N[k] && I18N[k].sample && I18N[k].sample.T === val("in-topic");
+      });
+      if (isOtherSample) {
+        var smp2 = D.sample;
+        setVal("in-topic", smp2.T); setVal("in-audience", smp2.A); setVal("in-benefit", smp2.B);
+        setVal("in-proof", smp2.P); setVal("in-points", smp2.points);
+        selectedHook = null;
+      }
     }
     renderAll();
   })();
