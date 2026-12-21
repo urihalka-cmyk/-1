@@ -1,0 +1,1 @@
+window.MVG_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/multiviralgen/", "proProductUrl": "https://halka2.gumroad.com/l/multiviralgen-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/multiviralgen-pro?wanted=true", "licenseProductId": "", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};
