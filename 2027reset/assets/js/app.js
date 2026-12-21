@@ -526,7 +526,7 @@
     var secs = keys.map(function (k) { return sheetSection(k, s, c); }).join("");
     var wm = Pro.isActive() ? "" : '<div class="doc-foot"><span class="wm">' + esc(T.watermark || "") + "</span><span>" + esc(SITE_HOST) + " · " + esc(nowDate()) + "</span></div>";
     return '<div class="doc">' +
-      '<div class="doc-head"><div class="doc-brand">2027 New Year Reset OS<small>' + esc(T.watermark ? T.watermark.split("—")[0].trim() : "") + "</small></div>" +
+      '<div class="doc-head"><div class="doc-brand">2027 New Year Reset OS<small>' + esc(T.brand_sub || "2027 goal, habit & Tết planner") + "</small></div>" +
       '<div class="doc-title-wrap"><div class="doc-title">2027 RESET SHEET</div><div class="doc-no">' + esc(nowDate()) + " · " + esc(SITE_HOST) + "</div></div></div>" +
       secs + wm + "</div>";
   }
