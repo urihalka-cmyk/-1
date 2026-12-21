@@ -50,9 +50,28 @@
     return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
   }
   function nowISO() { return new Date().toISOString(); }
+  function hasBatchim(str) {
+    str = String(str).trim();
+    if (!str) return null;
+    var c = str.charCodeAt(str.length - 1);
+    if (c < 0xAC00 || c > 0xD7A3) return null;
+    return ((c - 0xAC00) % 28) !== 0;
+  }
+  var JOSA_PAIRS = [["이", "가"], ["은", "는"], ["을", "를"], ["이란", "란"], ["과", "와"]];
+  function josa(word, post) {
+    var b = hasBatchim(word);
+    if (b === null) return post;
+    for (var i = 0; i < JOSA_PAIRS.length; i++) {
+      var pr = JOSA_PAIRS[i];
+      if (post === pr[0] || post === pr[1]) return b ? pr[0] : pr[1];
+    }
+    return post;
+  }
   function fill(tpl, s) {
-    return String(tpl == null ? "" : tpl).replace(/\{(\w+)\}/g, function (m, k) {
-      return s && s[k] != null ? String(s[k]) : "";
+    return String(tpl == null ? "" : tpl).replace(/\{(\w+)\}(이란|이|은|을|를|과|와)?/g, function (m, k, post) {
+      var v = s && s[k] != null ? String(s[k]) : "";
+      if (post) v += josa(v, post);
+      return v;
     });
   }
   function slugify(str) {
