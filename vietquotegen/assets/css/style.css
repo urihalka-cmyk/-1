@@ -2330,3 +2330,5 @@ html[data-theme="dark"] .warn-callout { background: #3a2c07; color: #fde68a; }
   .doc-paper .d-head { flex-direction: column; }
   .doc-paper .d-title, .doc-paper .d-meta { text-align: left; }
 }
+
+.hero h1 .accent { color: #5eead4; }
