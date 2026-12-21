@@ -59,7 +59,7 @@
     var s = String(str || "");
     try { s = s.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); } catch (e) {}
     s = s.replace(/đ/gi, "d").toLowerCase().replace(/[^a-z0-9]/g, "");
-    return s.slice(0, 18);
+    return s.slice(0, 16);
   }
   function truncate(str, n) { str = String(str || ""); return str.length > n ? str.slice(0, n - 1) + "…" : str; }
 
@@ -356,7 +356,7 @@
         out.broll = d.beat_broll.hook;
       } else if (key === "problem") {
         out.label = d.beat_labels.problem;
-        out.vo = sl.problem;
+        out.vo = sl.slots.problem;
         out.os = d.beat_os.problem;
         out.broll = d.beat_broll.problem;
       } else if (key === "value") {
