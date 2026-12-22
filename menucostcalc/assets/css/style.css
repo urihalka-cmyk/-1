@@ -2558,3 +2558,4 @@ html[data-theme="dark"] .warn-callout { background: #3a2c07; color: #fde68a; }
   .p-wm { margin-top: 10px; color: #b45309; font-weight: 700; font-size: 9.5px; }
   .p-foot { margin-top: 12px; border-top: 1px solid #eee2da; padding-top: 5px; font-size: 9px; color: #64748b; }
 }
+.topbar { background: linear-gradient(90deg, #7c2d12, #c2410c); color: #ffedd5; }
