@@ -2644,3 +2644,5 @@ html[data-theme="dark"] .res-big.neg { color: #f87171; }
   .p-note { font-size: 10px; color: #334155; }
   .p-wm { margin-top: 10px; color: #b45309; font-weight: 700; font-size: 9.5px; }
 }
+.result-hero-item.accent .res-big.pos, .result-hero-item.accent .res-big.neg { color: #ffffff; }
+html[data-theme="dark"] .result-hero-item.accent .res-big.pos, html[data-theme="dark"] .result-hero-item.accent .res-big.neg { color: #ffffff; }
