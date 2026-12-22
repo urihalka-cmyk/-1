@@ -436,12 +436,13 @@
   function applyPlatform(id) {
     var p = platformById(id);
     state.platformId = id;
+    var switched = false;
+    if (p.cur !== "*" && p.cur !== state.cur) { convertAll(state.cur, p.cur); switched = true; }
     state.commission = p.commission; state.ads = p.ads; state.payment = p.payment;
     state.feeVat = p.feeVat; state.withhold = p.withhold;
-    var d = +p.delivery || 0;
-    if (p.cur !== "*" && p.cur !== state.cur) d = roundMoney(conv(d, p.cur, state.cur), state.cur);
-    state.delivery = d;
+    state.delivery = +p.delivery || 0;
     saveState();
+    if (switched) { renderAll(); return; }
     syncDeliveryInputs(); renderDeliveryOut(); if (state.be.auto) renderBeOut();
   }
 
