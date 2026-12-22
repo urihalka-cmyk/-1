@@ -1,0 +1,1 @@
+window.TBG_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/tripbudgetgen/", "proProductUrl": "https://halka2.gumroad.com/l/tripbudgetgen-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/tripbudgetgen-pro?wanted=true", "licenseProductId": "", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};

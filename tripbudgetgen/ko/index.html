@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-page="index" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TripBudgetGen — 2027 여행 경비·환율·일정 플래너 (KRW · VND · USD)</title>
+<meta name="description" content="무료 2027 여행 경비 계산기: 베트남·한국 항공·숙소·식비·교통·쇼핑을 원·동·달러로 한 번에, 실시간 환율(1원=19.52동), 일정 빌더, 준비물 체크리스트. 가입 불필요.">
+<meta name="keywords" content="여행 경비 계산기, 2027 여행 계획, 베트남 여행 경비, 원 동 환율, 환전 계산기, 일정표 양식, 준비물 체크리스트, 뗏 2027 여행, 여행 예산 엑셀">
+<meta name="author" content="TripBudgetGen">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0369a1">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/tripbudgetgen/ko/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/tripbudgetgen/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/tripbudgetgen/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/tripbudgetgen/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/tripbudgetgen/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TripBudgetGen">
+<meta property="og:title" content="TripBudgetGen — 2027 여행 경비·환율·일정 플래너 (KRW · VND · USD)">
+<meta property="og:description" content="무료 2027 여행 경비 계산기: 베트남·한국 항공·숙소·식비·교통·쇼핑을 원·동·달러로 한 번에, 실시간 환율(1원=19.52동), 일정 빌더, 준비물 체크리스트. 가입 불필요.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/tripbudgetgen/ko/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/tripbudgetgen/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TripBudgetGen — 2027 여행 경비·환율·일정 플래너 (KRW · VND · USD)">
+<meta name="twitter:description" content="무료 2027 여행 경비 계산기: 베트남·한국 항공·숙소·식비·교통·쇼핑을 원·동·달러로 한 번에, 실시간 환율(1원=19.52동), 일정 빌더, 준비물 체크리스트. 가입 불필요.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/tripbudgetgen/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261222a">
+<script>(function(){try{var t=localStorage.getItem("tbg_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "TripBudgetGen", "url": "https://urihalka-cmyk.github.io/-1/tripbudgetgen/ko/", "description": "무료 2027 여행 경비 계산기: 베트남·한국 항공·숙소·식비·교통·쇼핑을 원·동·달러로 한 번에, 실시간 환율(1원=19.52동), 일정 빌더, 준비물 체크리스트. 가입 불필요.", "applicationCategory": "TravelApplication", "operatingSystem": "Any", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "TripBudgetGen", "url": "https://urihalka-cmyk.github.io/-1/tripbudgetgen/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 경비 계산기, 환율 계산기, 일정 빌더(8행), 준비물 3개 분류는 가입 없이 무료입니다. Pro($12 1회)는 무제한 행, 일정 6종 전체, 전체 체크리스트, 엑셀, 워터마크 없는 PDF, 여행 저장을 엽니다."}}, {"@type": "Question", "name": "어떤 환율을 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 12월 22일 기준 환율입니다: 1원 = 19.52동, 1달러 = 26,120동, 1달러 = 1,338원. 세 환율 모두 직접 고치고 카드·환전 수수료를 넣을 수 있습니다."}}, {"@type": "Question", "name": "프리셋 가격은 실제 2027년 가격인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026~27년 시즌 자료(Trip.com, 베트남 항공국, Thanh Niên, 베트남 관광청)를 바탕으로 반올림한 계획용 범위입니다. 항공·숙소는 매일 바뀌니 실제 견적으로 고쳐 쓰세요."}}, {"@type": "Question", "name": "한국 여행에도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 서울·부산·제주를 고르면 원화 프리셋과 한국 준비물 목록이 나옵니다."}}, {"@type": "Question", "name": "입력한 내용은 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 브라우저(localStorage)에만 저장되고 서버로 보내지 않습니다. 엑셀이나 PDF로 내보내 보관하세요."}}, {"@type": "Question", "name": "뗏 2027에도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 출발일이 2027년 2월 4~10일 근처면 뗏 경고가 뜨고, 가이드에 2027년 가격 패턴이 정리돼 있습니다."}}]}</script>
+<script src="../assets/js/config.js?v=20261222a"></script>
+<script src="../assets/js/i18n.js?v=20261222a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">2027 여행 성수기: 새해 1/1~1/3 · 뗏 2/4~2/10 — 가격 달력 먼저 확인하세요 <a href="guide.html">예약 전에 보기 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">TripBudgetGen</span>
+      <small>여행 경비 · 환율 · 일정</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">경비 계산기</a><a href="guide.html">2027 가이드</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="index.html" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="../vi/index.html" hreflang="vi" lang="vi">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>저장한 여행</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">원 · 동 · 달러</span><span class="pill">2027 성수기 데이터</span><span class="pill">무료 · 가입 불필요</span></div>
+    <h1>2027 여행, 실제로 <span class="accent">얼마면 될까요?</span></h1>
+    <p class="lead">한 화면에서 끝내는 여행 준비: 실제 환율로 원·동·달러 경비를 계산하고, 일수를 채운 일정표를 만들고, 계절과 목적지에 맞는 준비물까지 챙기세요 — 베트남이든 한국이든.</p>
+    <div class="hero-stats"><span>1원 = 19.52동</span><span>1달러 = 26,120동</span><span>뗏 2027 · 2월 6일</span><span>새해 2027 · 1월 1일(금)</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">경비 계산기 열기</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">2027 여행 가이드 보기</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>2027 여행 경비 플래너</h2><p>경비 → 일정 → 준비물. 모든 내용은 내 브라우저에만 저장되고 서버로 보내지 않습니다.</p></div>
+        <span class="pill pill-light">KRW · VND · USD</span>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="budget" role="tab" aria-selected="true">① 경비</button>
+        <button type="button" class="out-tab" data-tab="itinerary" role="tab" aria-selected="false">② 일정</button>
+        <button type="button" class="out-tab" data-tab="checklist" role="tab" aria-selected="false">③ 준비물</button>
+        <button type="button" class="out-tab" data-tab="fx" role="tab" aria-selected="false">④ 환율 계산</button>
+      </div>
+
+      <!-- ================= BUDGET ================= -->
+      <div class="pane active" data-pane="budget">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">여행 기본 정보</h3>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="in-dest">목적지</label><select id="in-dest"><option value="vn-hanoi" selected>하노이·하롱</option><option value="vn-danang">다낭·호이안</option><option value="vn-hcmc">호찌민</option><option value="vn-nhatrang">나트랑·달랏</option><option value="vn-phuquoc">푸꾸옥</option><option value="vn-sapa">사파·하장</option><option value="kr-seoul">서울</option><option value="kr-busan">부산</option><option value="kr-jeju">제주</option><option value="other">기타</option></select></div>
+              <div class="field"><label for="in-date">출발일</label><input id="in-date" type="date" value="2027-01-01"></div>
+              <div class="field"><label for="in-cur">금액 통화</label><select id="in-cur"><option value="VND" selected>VND ₫</option><option value="KRW">KRW ₩</option><option value="USD">USD $</option></select></div>
+            </div>
+            <div class="form-grid cols-4">
+              <div class="field"><label for="in-travelers">인원</label><input id="in-travelers" type="number" min="1" max="30" step="1" value="2"></div>
+              <div class="field"><label for="in-days">일수</label><input id="in-days" type="number" min="1" max="60" step="1" value="4"></div>
+              <div class="field"><label for="in-nights">박수</label><input id="in-nights" type="text" value="3" readonly tabindex="-1"></div>
+              <div class="field"><label>경비 스타일 프리셋</label><div class="style-chips" id="style-chips">
+                <button type="button" class="style-chip" data-style="budget">알뜰</button>
+                <button type="button" class="style-chip active" data-style="comfort">보통</button>
+                <button type="button" class="style-chip" data-style="premium">여유</button>
+              </div></div>
+            </div>
+            <p class="field-hint" style="margin-top:8px">프리셋은 아래 항목을 한 번에 채워 줍니다. 항공권과 숙소는 변동이 크니 실제 견적으로 꼭 고쳐 주세요.</p>
+
+            <h3 class="form-h">항목별 경비</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">위에서 고른 통화로 1인당 금액(매일 쓰는 항목은 1인 1일)을 입력하면 합계가 바로 계산됩니다.</p>
+            <div class="items-wrap">
+              <table class="items-table budget-table">
+                <thead><tr><th>항목</th><th>1인당 금액</th><th>기준</th><th style="text-align:right">총액</th></tr></thead>
+                <tbody id="budget-body">
+<tr class="bud-row" data-cat="flight">
+  <td class="col-cat"><label for="b-flight">항공권 (왕복)</label></td>
+  <td class="col-input"><input id="b-flight" data-cat="flight" type="number" min="0" step="any" inputmode="decimal" aria-label="항공권 (왕복)"></td>
+  <td class="col-basis" id="basis-flight">1인 1회</td>
+  <td class="col-total" id="tot-flight">—</td>
+</tr>
+<tr class="bud-row" data-cat="stay">
+  <td class="col-cat"><label for="b-stay">숙소</label></td>
+  <td class="col-input"><input id="b-stay" data-cat="stay" type="number" min="0" step="any" inputmode="decimal" aria-label="숙소"></td>
+  <td class="col-basis" id="basis-stay">1인 1일</td>
+  <td class="col-total" id="tot-stay">—</td>
+</tr>
+<tr class="bud-row" data-cat="food">
+  <td class="col-cat"><label for="b-food">식비</label></td>
+  <td class="col-input"><input id="b-food" data-cat="food" type="number" min="0" step="any" inputmode="decimal" aria-label="식비"></td>
+  <td class="col-basis" id="basis-food">1인 1일</td>
+  <td class="col-total" id="tot-food">—</td>
+</tr>
+<tr class="bud-row" data-cat="transport">
+  <td class="col-cat"><label for="b-transport">현지 교통</label></td>
+  <td class="col-input"><input id="b-transport" data-cat="transport" type="number" min="0" step="any" inputmode="decimal" aria-label="현지 교통"></td>
+  <td class="col-basis" id="basis-transport">1인 1일</td>
+  <td class="col-total" id="tot-transport">—</td>
+</tr>
+<tr class="bud-row" data-cat="activities">
+  <td class="col-cat"><label for="b-activities">투어·입장권</label></td>
+  <td class="col-input"><input id="b-activities" data-cat="activities" type="number" min="0" step="any" inputmode="decimal" aria-label="투어·입장권"></td>
+  <td class="col-basis" id="basis-activities">1인 1일</td>
+  <td class="col-total" id="tot-activities">—</td>
+</tr>
+<tr class="bud-row" data-cat="shopping">
+  <td class="col-cat"><label for="b-shopping">쇼핑·기념품</label></td>
+  <td class="col-input"><input id="b-shopping" data-cat="shopping" type="number" min="0" step="any" inputmode="decimal" aria-label="쇼핑·기념품"></td>
+  <td class="col-basis" id="basis-shopping">1인 1일</td>
+  <td class="col-total" id="tot-shopping">—</td>
+</tr>
+<tr class="bud-row" data-cat="esim">
+  <td class="col-cat"><label for="b-esim">eSIM·데이터</label></td>
+  <td class="col-input"><input id="b-esim" data-cat="esim" type="number" min="0" step="any" inputmode="decimal" aria-label="eSIM·데이터"></td>
+  <td class="col-basis" id="basis-esim">1인 1회</td>
+  <td class="col-total" id="tot-esim">—</td>
+</tr>
+<tr class="bud-row" data-cat="buffer">
+  <td class="col-cat"><label for="b-buffer">예비비</label></td>
+  <td class="col-input"><input id="b-buffer" data-cat="buffer" type="number" min="0" step="any" inputmode="decimal" aria-label="예비비"></td>
+  <td class="col-basis" id="basis-buffer">소계의 %</td>
+  <td class="col-total" id="tot-buffer">—</td>
+</tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="form-grid cols-2" style="margin-top:14px">
+              <div class="field"><label for="in-target">목표 예산 (선택, 총액)</label><input id="in-target" type="number" min="0" step="any" inputmode="decimal" placeholder="예: 30000000"></div>
+            </div>
+          </div>
+
+          <!-- summary column -->
+          <div>
+            <div class="summary-card">
+              <h3>이번 여행 경비</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">여행 총경비</span><span class="res-big" id="sum-total">—</span></div>
+                <div class="result-hero-item"><span class="res-label">1인당</span><span class="res-big" id="sum-pp">—</span></div>
+              </div>
+              <table class="breakdown summary-table" style="margin-top:10px">
+                <tbody>
+                  <tr><td>하루당 (일행 전체)</td><td class="num" id="sum-perday">—</td></tr>
+                  <tr><td>1인 1일당</td><td class="num" id="sum-ppd">—</td></tr>
+                  <tr><td>다른 통화로 보기</td><td class="num" id="sum-other">—</td></tr>
+                  <tr><td>목표 예산</td><td class="num" id="sum-target">—</td></tr>
+                  <tr id="target-row" hidden><td id="target-label">—</td><td class="num" id="target-diff">—</td></tr>
+                </tbody>
+              </table>
+              <h4 class="mini-h">어디에 얼마를 쓰나</h4>
+              <div id="budget-bars" class="budget-bars"></div>
+              <div class="callout warn-callout" id="season-note"></div>
+              <div class="out-actions" style="margin-top:14px">
+                <button type="button" class="btn btn-primary btn-sm" id="btn-copy">요약 복사</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-print">인쇄 / PDF</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">엑셀 (.xls)</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-save">여행 저장</button>
+              </div>
+              <p class="calc-note" style="margin-top:10px">무료: 인쇄에는 작은 워터마크가 붙고, 엑셀 내보내기와 여행 저장은 Pro입니다. 항공·숙소는 추정치이니 예약 전 실제 가격을 확인하세요.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ITINERARY ================= -->
+      <div class="pane" data-pane="itinerary">
+        <h3 style="margin:0 0 4px">일수별 일정표</h3>
+        <p class="field-hint" style="margin-bottom:10px">프리셋을 불러온 뒤 시간·장소·비용을 고치세요. 비용은 일행 전체 금액이며 경비 통화로 표시됩니다.</p>
+        <h4 class="mini-h" style="margin-top:6px">일정 프리셋 (6종)</h4>
+        <div class="preset-grid" id="itinerary-presets"></div>
+        <p class="field-hint" style="margin-top:8px">무료: 8행과 무료 프리셋 2종(하노이·서울). Pro: 행 수 무제한, 프리셋 6종 전체(하노이·다낭–호이안·호찌민·서울·부산·제주).</p>
+        <div class="items-wrap" style="margin-top:10px">
+          <table class="items-table itin-table">
+            <thead><tr><th>일차</th><th>시간</th><th>장소 / 활동</th><th>예상 비용</th><th>메모</th><th></th></tr></thead>
+            <tbody id="itin-body"></tbody>
+          </table>
+        </div>
+        <div class="out-actions" style="margin-top:10px;align-items:center;gap:10px">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-add-itin">+ 행 추가</button>
+          <span class="pill pill-light" id="itin-rows">0 / 8</span>
+          <span class="muted" id="itin-total"></span>
+          <span class="muted" id="itin-perday"></span>
+        </div>
+        <p class="field-hint" style="margin-top:6px" id="itin-locked-note">변경 내용은 이 브라우저에 자동 저장됩니다.</p>
+      </div>
+
+      <!-- ================= CHECKLIST ================= -->
+      <div class="pane" data-pane="checklist">
+        <h3 style="margin:0 0 4px">준비물·출국 체크리스트</h3>
+        <p class="field-hint" style="margin-bottom:10px">목적지·계절·여행 유형에 맞게 자동으로 만들어집니다. 챙기면서 체크하세요.</p>
+        <div class="form-grid cols-4">
+          <div class="field"><label for="ck-region">목적지</label><select id="ck-region">
+            <option value="vn" selected>베트남</option><option value="kr">한국</option><option value="other">기타</option></select></div>
+          <div class="field"><label for="ck-season">계절</label><select id="ck-season">
+            <option value="winter" selected>겨울 (12~2월)</option><option value="mild">봄·가을</option><option value="rainy">우기 (5~10월)</option><option value="tet">뗏·설 연휴</option></select></div>
+          <div class="field"><label for="ck-type">여행 유형</label><select id="ck-type">
+            <option value="couple" selected>커플</option><option value="family">아이 동반 가족</option><option value="friends">친구</option><option value="solo">혼자</option></select></div>
+          <div class="field"><label for="ck-days">여행 일수</label><input id="ck-days" type="number" min="1" max="60" value="4"></div>
+        </div>
+        <div class="ck-bar">
+          <div class="ck-progress"><div class="ck-progress-fill" id="ck-progress-fill" style="width:0%"></div></div>
+          <strong id="ck-progress">0 / 0</strong>
+          <button type="button" class="btn btn-ghost btn-sm" id="ck-reset">체크 초기화</button>
+        </div>
+        <div id="ck-list" class="ck-list"></div>
+        <div id="ck-locked" class="lock-box" hidden>
+          <h3>나머지 5개 분류는 Pro</h3>
+          <p>의류, 세면, 건강·상비약, 전자기기, 현지 팁(베트남·한국) — 체크할 항목이 40개 넘습니다. Pro에서 전체 분류와 무제한 행, 엑셀, 워터마크 없는 PDF가 열립니다.</p>
+          <button type="button" class="btn btn-accent btn-sm" data-open-pro>Pro 보기</button>
+        </div>
+      </div>
+
+      <!-- ================= FX ================= -->
+      <div class="pane" data-pane="fx">
+        <h3 style="margin:0 0 4px">환율 계산기 (원 · 동 · 달러)</h3>
+        <p class="field-hint" style="margin-bottom:10px">2026-12-22 기준 환율입니다. 실제 적용받는 환율로 고쳐서 쓰세요.</p>
+        <div class="pane-grid">
+          <div>
+            <h4 class="mini-h" style="margin-top:0">환율</h4>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="fx-krwvnd">1원 → 동</label><input id="fx-krwvnd" type="number" min="0" step="any" value="19.52"></div>
+              <div class="field"><label for="fx-usdvnd">1달러 → 동</label><input id="fx-usdvnd" type="number" min="0" step="any" value="26120"></div>
+              <div class="field"><label for="fx-usdkrw">1달러 → 원</label><input id="fx-usdkrw" type="number" min="0" step="any" value="1338"></div>
+            </div>
+            <p class="field-hint" style="margin:-2px 0 8px">2026-12-22 기준: 1원 = 19.52동, 1달러 = 26,120동, 1달러 = 1,338원. 공항 환전소와 카드는 마진이 붙으니 아래 수수료 칸에 넣으세요.</p>
+            <div class="out-actions" style="margin-top:0">
+              <button type="button" class="btn btn-ghost btn-sm" id="fx-reset-rates">12-22 기준 환율로 되돌리기</button>
+            </div>
+
+            <h4 class="mini-h">환산</h4>
+            <div class="form-grid cols-4">
+              <div class="field"><label for="fx-amount">금액</label><input id="fx-amount" type="number" min="0" step="any" value="1000000"></div>
+              <div class="field"><label for="fx-from">에서</label><select id="fx-from"><option value="VND" selected>VND</option><option value="KRW">KRW</option><option value="USD">USD</option></select></div>
+              <div class="field"><label for="fx-to">으로</label><select id="fx-to"><option value="VND">VND</option><option value="KRW" selected>KRW</option><option value="USD">USD</option></select></div>
+              <div class="field" style="justify-content:flex-end;display:flex;align-items:flex-end"><button type="button" class="btn btn-ghost btn-sm" id="fx-swap">⇄ 바꾸기</button></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="fx-fee">카드·환전 수수료 %</label><input id="fx-fee" type="number" min="0" max="50" step="any" value="1.5"></div>
+            </div>
+            <div class="result-hero">
+              <div class="result-hero-item accent"><span class="res-label">받는 금액</span><span class="res-big" id="fx-result">—</span></div>
+              <div class="result-hero-item"><span class="res-label">수수료 반영 후</span><span class="res-big" id="fx-result-fee">—</span></div>
+            </div>
+            <p class="calc-note">1,000,000동에 수수료 1.5%면 약 15,000동입니다. 카드 단말기에서 &#x27;원화로 결제(DCC)&#x27;는 거절하세요 — 3~7%가 더 붙습니다.</p>
+          </div>
+
+          <div>
+            <h4 class="mini-h" style="margin-top:0">빠른 환산표</h4>
+            <p class="field-hint" style="margin-bottom:6px">시장·택시·팁 계산에 바로 쓰는 숫자.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="fx-rate-info">1 KRW → VND</label><input id="fx-rate-info-kv" type="text" readonly value="19.52"></div>
+              <div class="field"><label for="fx-rate-info">1 USD → VND</label><input id="fx-rate-info-uv" type="text" readonly value="26,120"></div>
+            </div>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>환산</th><th style="text-align:right">금액</th></tr></thead>
+                <tbody id="fx-quick"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>이렇게 씁니다</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>목적지·스타일 선택</h3><p>베트남 또는 한국, 알뜰·보통·여유 — 2026~27년 기준값으로 모든 항목이 채워집니다.</p></div><div class="card step-card"><div class="step-num">2</div><h3>인원·일수·출발일 입력</h3><p>1인당·1일당 합계가 바로 바뀌고, 새해·뗏 성수기면 미리 경고해 줍니다.</p></div><div class="card step-card"><div class="step-num">3</div><h3>일정·준비물 추가</h3><p>4일 프리셋을 불러와 고치고, 계절에 맞는 준비물·서류를 체크하세요.</p></div><div class="card step-card"><div class="step-num">4</div><h3>저장·인쇄·내보내기</h3><p>Pro: 워터마크 없는 PDF, 엑셀(.xls), 무제한 행, 6개 일정 전체, 전체 체크리스트, 여행 저장.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">TripBudgetGen Pro — $12 1회 결제</h2>
+        <p>베트남·한국 2027 여행 준비 키트 전체: 엑셀 경비·환율 워크북, 일정 6종, 준비물 64항목, 한–베 회화 80문장, AI 여행 프롬프트 30개, 그리고 이 웹앱의 Pro 잠금 해제.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>01_Trip_Budget_Planner_2027.xlsx — Summary, Budget(VND·KRW), Itinerary, Packing, FX, Season_2027 시트와 자동 수식</li><li>02_Itinerary_Templates_KR_EN_VI.md — 하노이, 다낭–호이안, 호찌민, 서울, 부산, 제주 일정(시간·예상 비용)</li><li>03_Packing_Checklist_KR_EN_VI.md — 분류·계절·목적지별 준비물 64항목</li><li>04_Phrasebook_KR_EN_VI.md — 한국어–베트남어 여행 회화 80문장(발음 포함)</li><li>05_AI_Trip_Planner_Prompts.md — 일정·경비 절감·맛집 동선·우천 플랜·짐 싸기 프롬프트 30개</li><li>이 웹앱 Pro 라이선스: 워터마크 없는 PDF, 엑셀, 무제한 행, 일정 6종, 전체 체크리스트, 여행 저장</li></ul>
+        <p class="field-hint">1회 $12 · 즉시 다운로드 · English · 한국어 · Tiếng Việt · 무료 업데이트</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/tripbudgetgen-pro" target="_blank" rel="noopener">Pro 키트 받기 — $12</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>자주 묻는 질문</h2></div>
+    <div class="faq"><details><summary>무료인가요?</summary><p>네. 경비 계산기, 환율 계산기, 일정 빌더(8행), 준비물 3개 분류는 가입 없이 무료입니다. Pro($12 1회)는 무제한 행, 일정 6종 전체, 전체 체크리스트, 엑셀, 워터마크 없는 PDF, 여행 저장을 엽니다.</p></details><details><summary>어떤 환율을 쓰나요?</summary><p>2026년 12월 22일 기준 환율입니다: 1원 = 19.52동, 1달러 = 26,120동, 1달러 = 1,338원. 세 환율 모두 직접 고치고 카드·환전 수수료를 넣을 수 있습니다.</p></details><details><summary>프리셋 가격은 실제 2027년 가격인가요?</summary><p>2026~27년 시즌 자료(Trip.com, 베트남 항공국, Thanh Niên, 베트남 관광청)를 바탕으로 반올림한 계획용 범위입니다. 항공·숙소는 매일 바뀌니 실제 견적으로 고쳐 쓰세요.</p></details><details><summary>한국 여행에도 쓸 수 있나요?</summary><p>네. 서울·부산·제주를 고르면 원화 프리셋과 한국 준비물 목록이 나옵니다.</p></details><details><summary>입력한 내용은 어디에 저장되나요?</summary><p>이 브라우저(localStorage)에만 저장되고 서버로 보내지 않습니다. 엑셀이나 PDF로 내보내 보관하세요.</p></details><details><summary>뗏 2027에도 쓸 수 있나요?</summary><p>네. 출발일이 2027년 2월 4~10일 근처면 뗏 경고가 뜨고, 가이드에 2027년 가격 패턴이 정리돼 있습니다.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>TripBudgetGen</strong><p>2027 여행 경비·환율·일정 플래너</p></div>
+      </div>
+      <div>
+        <h4>도구</h4>
+        <ul>
+          <li><a href="index.html">경비 계산기</a></li>
+          <li><a href="guide.html">2027 가이드</a></li>
+          <li><a href="https://halka2.gumroad.com/l/tripbudgetgen-pro" target="_blank" rel="noopener">TripBudgetGen Pro ($12)</a></li>
+          <li><a href="../../">VietTradeCalc ↗</a></li><li><a href="../../tradedocgen/ko/">TradeDocGen ↗</a></li><li><a href="../../vietpayrollcalc/ko/">VietPayrollCalc ↗</a></li><li><a href="../../2027reset/ko/">2027 Reset Planner ↗</a></li><li><a href="../../multiviralgen/ko/">MultiViralGen ↗</a></li><li><a href="../../vietquotegen/ko/">VietQuoteGen ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>더 보기</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/tripbudgetgen-pro" target="_blank" rel="noopener">TripBudgetGen Pro ($12)</a></li>
+          <li><a href="guide.html">2027 여행 가이드</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Gumroad 전체 도구</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">가격·환율·시즌 정보는 계획용 참고치이며 항공사·호텔·은행의 견적이 아닙니다. 결제 전 비자·항공·숙소 조건은 공식 안내에서 확인하세요.</p>
+    <p class="disclaimer">여행 경비표 맞춤 제작, 회사 출장 예산, 자동화 문의: Threads @urihalka · X @seominsu33 DM.</p>
+    <p class="copyright">© 2026 TripBudgetGen · 하노이에서 제작 · 2026년 12월 22일 자료 확인</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">TripBudgetGen Pro</span>
+    <h2 id="pro-modal-title">여행 플래너 전체 열기</h2>
+    <p class="modal-lead">라이선스 키 하나로 이 앱의 Pro가 어느 브라우저에서나 열리고, $12 TripBudgetGen Pro 키트(PDF·엑셀·일정·회화·프롬프트)가 함께 제공됩니다.</p>
+    <ul class="pro-feature-list"><li>일정 행 무제한(무료 8행) + 일정 프리셋 6종 전체</li><li>준비물 체크리스트 8개 분류 전체(무료 3개)</li><li>엑셀(.xls) 내보내기: Summary, Budget, Itinerary, Packing, FX</li><li>워터마크 없는 인쇄 / PDF</li><li>이 브라우저에 여행 무제한 저장·불러오기·삭제</li><li>Gumroad Pro 키트 포함: 엑셀 플래너, 일정 6종, 준비물 64항목, 회화 80문장, AI 프롬프트 30개</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>이 브라우저에서 Pro가 활성화되어 있습니다.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">비활성화</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">/ 1회 결제</small></div>
+        <div class="price-note">즉시 다운로드 · 평생 라이선스 · EN · 한국어 · Tiếng Việt</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/tripbudgetgen-pro?wanted=true" target="_blank" rel="noopener">Gumroad에서 구매 — $12</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>이미 구매하셨나요? 라이선스 키 입력</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="이미 구매하셨나요? 라이선스 키 입력">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">확인</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">라이선스 키는 Gumroad 영수증(다운로드 메일)에 있습니다.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">라이선스 키는 api.gumroad.com에서 검증하며, 키는 이 브라우저에만 저장됩니다.</p>
+    <p class="field-hint" style="margin-top:6px">회사·단체용 여행 경비표가 필요하신가요? @urihalka DM.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">저장한 여행 (Pro)</h2>
+    <p class="modal-lead">현재 경비와 일정을 이름을 붙여 저장하고, 이 브라우저에서 언제든 불러오세요.</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="여행 이름 — 예: 하노이 뗏 2027, 2인" aria-label="여행 이름 — 예: 하노이 뗏 2027, 2인">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">현재 여행 저장</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">저장한 여행이 없습니다.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="../assets/js/app.js?v=20261222a"></script>
+</body>
+</html>
