@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-page="index" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MenuCostCalc — 메뉴 원가·가격·배달앱 수수료·손익분기 계산기 (VND · KRW · USD)</title>
+<meta name="description" content="카페·식당·배달 소상공인을 위한 무료 메뉴 가격 계산기: 1인분 원가, 식재료비율, 배달앱 수수료(배민·쿠팡이츠·요기요·GrabFood·ShopeeFood), 하루 손익분기 주문 수, 메뉴판 진단까지. 3개 통화, 가입 없이 바로.">
+<meta name="keywords" content="메뉴 원가 계산기, 식재료비율, 메뉴 가격 계산, 배달앱 수수료 계산기, 배민 수수료, 쿠팡이츠 수수료, 요기요 수수료, 손익분기 주문수, 카페 마진, 음식점 원가표, 베트남 배달 수수료, GrabFood 수수료">
+<meta name="author" content="MenuCostCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#b45309">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/menucostcalc/ko/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/menucostcalc/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/menucostcalc/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/menucostcalc/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/menucostcalc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MenuCostCalc">
+<meta property="og:title" content="MenuCostCalc — 메뉴 원가·가격·배달앱 수수료·손익분기 계산기 (VND · KRW · USD)">
+<meta property="og:description" content="카페·식당·배달 소상공인을 위한 무료 메뉴 가격 계산기: 1인분 원가, 식재료비율, 배달앱 수수료(배민·쿠팡이츠·요기요·GrabFood·ShopeeFood), 하루 손익분기 주문 수, 메뉴판 진단까지. 3개 통화, 가입 없이 바로.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/menucostcalc/ko/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/menucostcalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MenuCostCalc — 메뉴 원가·가격·배달앱 수수료·손익분기 계산기 (VND · KRW · USD)">
+<meta name="twitter:description" content="카페·식당·배달 소상공인을 위한 무료 메뉴 가격 계산기: 1인분 원가, 식재료비율, 배달앱 수수료(배민·쿠팡이츠·요기요·GrabFood·ShopeeFood), 하루 손익분기 주문 수, 메뉴판 진단까지. 3개 통화, 가입 없이 바로.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/menucostcalc/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261222a">
+<script>(function(){try{var t=localStorage.getItem("mcc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "MenuCostCalc", "url": "https://urihalka-cmyk.github.io/-1/menucostcalc/ko/", "description": "카페·식당·배달 소상공인을 위한 무료 메뉴 가격 계산기: 1인분 원가, 식재료비율, 배달앱 수수료(배민·쿠팡이츠·요기요·GrabFood·ShopeeFood), 하루 손익분기 주문 수, 메뉴판 진단까지. 3개 통화, 가입 없이 바로.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "MenuCostCalc", "url": "https://urihalka-cmyk.github.io/-1/menucostcalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네 — 계산기, 예시 레시피 3개, 재료 5줄, 메뉴 5개, 배달 채널 4곳은 가입 없이 무료입니다. Pro($12 1회)는 제한을 없애고 엑셀 내보내기, 워터마크 없는 PDF, 메뉴 저장을 추가합니다."}}, {"@type": "Question", "name": "배달 수수료 요율은 어떤 값을 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "베트남: GrabFood 25%(계약별 15~25%), ShopeeFood 25%, BeFood 20%, 플랫폼 대납 세금 4.5%(부가세 3% + 소득세 1.5%). 한국: 배민배달·쿠팡이츠 7.8%(매출 구간 2.0~7.8%), 가게배달·포장 6.8%, 요기요 9.7%, 카드 수수료 3%, 사장님 부담 배달비 1,900~3,400원, 수수료 부가세 10%. 모두 직접 수정할 수 있습니다."}}, {"@type": "Question", "name": "베트남 부가세는 2027년에 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "음식점·요식업 8% 부가세 감면은 2026년 12월 31일까지만(의정 174/2025/NĐ-CP) 적용됩니다. 2027년 1월 1일부터 대부분 음식·음료가 10%로 돌아가니, 지금 메뉴 가격으로 원하는 마진이 나오는지 확인하세요."}}, {"@type": "Question", "name": "입력한 데이터가 어디로 가나요?", "acceptedAnswer": {"@type": "Answer", "text": "어디로도 가지 않습니다. 모든 계산과 자동 저장은 브라우저 localStorage에서만 이뤄지고, 네트워크 요청은 Pro 활성화 때 Gumroad 라이선스 확인 한 번뿐입니다."}}, {"@type": "Question", "name": "식재료비율은 몇 %가 적당한가요?", "acceptedAnswer": {"@type": "Answer", "text": "카페·식당은 보통 25~35%, 길거리 음식·반미는 40~55%를 목표로 합니다. 계산한 가격이 시장 가격보다 지나치게 높게 나오면 먼저 양을 줄이거나 거래처를 바꾸고, 가격 인상은 조금씩 단계적으로 하세요."}}, {"@type": "Question", "name": "베트남에서 한국식 식당을 운영하는데 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네 — 위에서 VND/KRW를 고르고 두 나라 프리셋을 모두 쓸 수 있습니다. 직접 입력을 고르면 계약서의 정확한 요율을 넣을 수 있습니다."}}]}</script>
+<script src="../assets/js/config.js?v=20261222a"></script>
+<script src="../assets/js/i18n.js?v=20261222a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">2027년 1월 1일부터 베트남 음식·음료 부가세(VAT)가 다시 10%로 — 메뉴 가격부터 확인하세요. <a href="guide.html">가격 조정 방법 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">MenuCostCalc</span>
+      <small>레시피 원가 · 배달 수수료 · 손익분기</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">계산기</a><a href="guide.html">2027 가격 가이드</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="index.html" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="../vi/index.html" hreflang="vi" lang="vi">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>저장한 메뉴</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">VND · KRW · USD</span><span class="pill">배민 · 쿠팡이츠 · 요기요 · GrabFood</span><span class="pill">무료 · 가입 없음</span></div>
+    <h1>배달앱 수수료 떼고 나면, 그 메뉴 <span class="accent">정말 남을까요?</span></h1>
+    <p class="lead">레시피와 메뉴 가격만 넣으면 1인분 진짜 원가, 받아야 할 메뉴 가격, 배달앱 한 건당 실제로 떼가는 돈, 하루에 몇 건 팔아야 본전인지까지 한 화면에 — 베트남·한국의 카페·식당·홈베이킹용.</p>
+    <div class="hero-stats"><span>배민·쿠팡이츠 7.8% + 배달비 3,400원</span><span>GrabFood·ShopeeFood 보통 25%</span><span>베트남 VAT 2027.1.1부터 10%</span><span>1 USD = 26,120동 · 1원 = 19.52동</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">계산기 열기</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">2027 가격 가이드 읽기</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>메뉴 가격·수익 계산기</h2><p>레시피 원가 → 배달 수수료 → 손익분기 → 메뉴판 진단. 입력값은 브라우저에만 저장되고 서버로 보내지 않습니다.</p></div>
+        <div class="cur-pick">
+          <label for="cur-select" class="sr-only">가격 반올림</label>
+          <select id="cur-select" aria-label="Currency"><option value="VND" selected>VND ₫</option><option value="KRW">KRW ₩</option><option value="USD">USD $</option></select>
+        </div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="recipe" role="tab" aria-selected="true">① 레시피 원가</button>
+        <button type="button" class="out-tab" data-tab="delivery" role="tab" aria-selected="false">② 배달 수수료</button>
+        <button type="button" class="out-tab" data-tab="breakeven" role="tab" aria-selected="false">③ 손익분기</button>
+        <button type="button" class="out-tab" data-tab="menu" role="tab" aria-selected="false">④ 메뉴판 진단</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">요약 복사</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">인쇄·PDF (현재 탭)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">전체 탭 인쇄</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">엑셀(.xls)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">메뉴 저장</button>
+      </div>
+
+      <!-- ================= ① RECIPE ================= -->
+      <div class="pane active" data-pane="recipe">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">예시 레시피로 시작</h3>
+            <div class="preset-grid" id="preset-grid"></div>
+
+            <h3 class="form-h">재료 — 1인분 기준</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">포장 가격 × (사용량 ÷ 포장량) = 1인분 원가. 예: 커피 원두 500g 110,000동, 한 잔에 18g → 3,960동.</p>
+            <div class="items-wrap">
+              <table class="items-table ing-table">
+                <thead><tr><th>재료</th><th>포장 가격</th><th>포장량</th><th>1인분 사용량</th><th>단위</th><th style="text-align:right">원가</th><th></th></tr></thead>
+                <tbody id="ing-body"></tbody>
+              </table>
+            </div>
+            <div class="out-actions" style="margin-top:8px;align-items:center;gap:10px">
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-add-ing">+ 재료 추가</button>
+              <span class="pill pill-light" id="ing-count">0 / 5</span>
+            </div>
+
+            <h3 class="form-h">인건비·공과금·로스</h3>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="r-labormin">1인분 작업 시간(분)</label><input id="r-labormin" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-wage">시급</label><input id="r-wage" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-waste">로스·쏟김 %</label><input id="r-waste" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-util">가스·전기·물 / 1인분</label><input id="r-util" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-other">기타(포장재·소스 등)</label><input id="r-other" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-target">목표 식재료비율 %</label><input id="r-target" type="number" min="1" max="95" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-vat">부가세(VAT) %</label><select id="r-vat"><option value="10">10%</option><option value="8" selected>8%</option><option value="5">5%</option><option value="0">0%</option></select></div>
+              <div class="field"><label>가격 반올림</label><div class="style-chips" id="round-chips">
+                <button type="button" class="style-chip active" data-round="0">그대로</button>
+                <button type="button" class="style-chip" data-round="1">올림</button>
+              </div></div>
+              <div class="field"><label for="r-curprice">지금 받는 메뉴 가격(부가세 포함)</label><input id="r-curprice" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="summary-card">
+              <h3>1인분 원가</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">1인분 원가</span><span class="res-big" id="res-plate">—</span></div>
+                <div class="result-hero-item"><span class="res-label">권장 메뉴 가격</span><span class="res-big" id="res-price">—</span></div>
+              </div>
+              <table class="breakdown summary-table" style="margin-top:10px">
+                <tbody>
+                  <tr><td>재료비</td><td class="num" id="res-ing">—</td></tr>
+                  <tr><td>로스</td><td class="num" id="res-waste">—</td></tr>
+                  <tr><td>인건비</td><td class="num" id="res-labor">—</td></tr>
+                  <tr><td>공과금</td><td class="num" id="res-util">—</td></tr>
+                  <tr><td>기타</td><td class="num" id="res-other">—</td></tr>
+                  <tr><td><strong>1인분 원가</strong></td><td class="num"><strong id="res-plate2">—</strong></td></tr>
+                  <tr><td>부가세 포함</td><td class="num" id="res-vat">—</td></tr>
+                  <tr><td>주문 1건당 순이익</td><td class="num" id="res-profit">—</td></tr>
+                  <tr><td>식재료비율</td><td class="num" id="res-fc">—</td></tr>
+                  <tr><td>매출총이익률</td><td class="num" id="res-margin">—</td></tr>
+                </tbody>
+              </table>
+              <h4 class="mini-h">1인분 원가</h4>
+              <div id="recipe-bars" class="budget-bars"></div>
+              <div class="callout warn-callout" id="chk-note" hidden></div>
+
+              <h4 class="mini-h">식재료비율별 가격</h4>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>목표 식재료비율</th><th style="text-align:right">메뉴 가격(부가세 포함)</th><th style="text-align:right">1인분 이익</th></tr></thead>
+                  <tbody id="scen-body"></tbody>
+                </table>
+              </div>
+              <p class="calc-note" style="margin-top:8px">가격 = 1인분 원가 ÷ 목표 식재료비율 + 부가세. 카페·식당은 보통 25~35%, 길거리 음식은 40~55%를 목표로 합니다.</p>
+              <p class="calc-note">무료: 재료 5줄 · 메뉴 5개 · 채널 4곳 · 워터마크 PDF. Pro($12 1회)는 제한을 없앱니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② DELIVERY ================= -->
+      <div class="pane" data-pane="delivery">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">배달앱 수수료 계산기</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">플랫폼 프리셋을 고른 뒤 계약서·정산서의 실제 요율로 고쳐 쓰세요.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="d-platform">배달 플랫폼 프리셋</label><select id="d-platform"></select></div>
+              <div class="field"><label for="d-appprice">배달앱 메뉴 가격(부가세 포함)</label><input id="d-appprice" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+            <p class="field-hint" style="margin:-2px 0 8px">요율은 2026년 공개 자료 기준의 수정 가능한 기본값입니다. 가게마다 계약이 다르니 내 정산서를 확인하세요.</p>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="d-comm">중개 수수료 %</label><input id="d-comm" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-ads">광고·프로모션 %</label><input id="d-ads" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-pay">결제·카드 수수료 %</label><input id="d-pay" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-del">사장님 부담 배달비 / 건</label><input id="d-del" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-feevat">수수료에 붙는 부가세 %</label><input id="d-feevat" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-withhold">플랫폼 원천·대납 세금 %</label><input id="d-withhold" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+            </div>
+            <div class="form-grid cols-2" style="margin-top:4px">
+              <div class="field"><label for="d-instore">같은 메뉴의 매장 가격</label><input id="d-instore" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+
+            <h4 class="mini-h">같은 앱 가격으로 채널 비교</h4>
+            <div class="items-wrap">
+              <table class="items-table ch-table">
+                <thead><tr><th>채널</th><th style="text-align:right">총 차감</th><th style="text-align:right">정산 입금</th><th style="text-align:right">건당 이익</th></tr></thead>
+                <tbody id="ch-body"></tbody>
+              </table>
+            </div>
+            <p class="field-hint" style="margin-top:6px" id="ch-locked"></p>
+            <p class="calc-note">같은 메뉴 가격·같은 원가에서 채널만 바꿔 비교합니다. 고정 배달비는 1 USD = 26,120동으로 환산.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>배달앱 수수료 계산기</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">통장에 입금되는 돈</span><span class="res-big" id="del-net">—</span></div>
+                <div class="result-hero-item"><span class="res-label">주문 1건당 순이익</span><span class="res-big" id="del-profit">—</span></div>
+              </div>
+              <h4 class="mini-h">주문 1건당 차감 내역</h4>
+              <table class="breakdown summary-table">
+                <tbody>
+                  <tr><td>중개 수수료</td><td class="num" id="del-comm">—</td></tr>
+                  <tr><td>광고·프로모션</td><td class="num" id="del-ads">—</td></tr>
+                  <tr><td>결제 수수료</td><td class="num" id="del-pay">—</td></tr>
+                  <tr><td>배달비(사장님 부담)</td><td class="num" id="del-del">—</td></tr>
+                  <tr><td>수수료 부가세</td><td class="num" id="del-feevat">—</td></tr>
+                  <tr><td>플랫폼 대납 세금</td><td class="num" id="del-withhold">—</td></tr>
+                  <tr><td><strong>총 차감액</strong></td><td class="num"><strong id="del-fees">—</strong></td></tr>
+                  <tr><td>실효 수수료율</td><td class="num" id="del-eff">—</td></tr>
+                  <tr><td>매장 이익과 같아지는 앱 가격</td><td class="num" id="del-needed">—</td></tr>
+                  <tr><td>필요 인상률</td><td class="num" id="del-gap">—</td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note" style="margin-top:10px">베트남: 플랫폼이 음식 주문에 부가세 3% + 소득세 1.5%(합 4.5%)를 대납(의정 117/2025, 2026.7.1부터 252/2026). 한국: 중개·결제·배달비는 부가세 별도라 수수료 부가세 10%를 더합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ③ BREAK-EVEN ================= -->
+      <div class="pane" data-pane="breakeven">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">손익분기 계산기</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">월 고정비 ÷ 주문 1건당 이익 = 1원이라도 남으려면 하루에 몇 건을 팔아야 하는지.</p>
+            <h4 class="mini-h">월 고정비</h4>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="be-rent">임대료</label><input id="be-rent" data-be="rent" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-staff">급여·알바</label><input id="be-staff" data-be="staff" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-util">전기·수도·가스</label><input id="be-util" data-be="util" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-soft">인터넷·POS·소프트웨어</label><input id="be-soft" data-be="soft" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-marketing">마케팅·광고·플랫폼 패키지</label><input id="be-marketing" data-be="marketing" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-loan">대출·이자</label><input id="be-loan" data-be="loan" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-other">기타(면허·보험 등)</label><input id="be-other" data-be="other" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+            <h4 class="mini-h">주문 1건당 이익(공헌이익)</h4>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="be-contrib">주문 1건당 이익(공헌이익)</label><input id="be-contrib" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-days">월 영업일</label><input id="be-days" type="number" min="1" max="31" step="1" value="30"></div>
+              <div class="field"><label for="be-orders">현재 하루 주문 수</label><input id="be-orders" type="number" min="0" step="1" value="150"></div>
+              <div class="field"><label for="be-target">목표 월 이익</label><input id="be-target" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+            <div class="out-actions" style="margin-top:0;align-items:center;gap:10px">
+              <button type="button" class="btn btn-ghost btn-sm" id="be-use-delivery">↺ 배달 이익 사용</button>
+              <span class="muted" id="be-contrib-note"></span>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>손익분기 계산기</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">손익분기 주문 수 / 일</span><span class="res-big" id="be-beorders">—</span></div>
+                <div class="result-hero-item"><span class="res-label">현재 주문량의 월 이익</span><span class="res-big" id="be-monthprofit">—</span></div>
+              </div>
+              <table class="breakdown summary-table" style="margin-top:10px">
+                <tbody>
+                  <tr><td>월 고정비</td><td class="num" id="be-fixed">—</td></tr>
+                  <tr><td>손익분기 매출 / 일</td><td class="num" id="be-berev">—</td></tr>
+                  <tr><td>손익분기 대비 가동률</td><td class="num" id="be-utilpct">—</td></tr>
+                  <tr><td>목표 달성 필요 주문 / 일</td><td class="num" id="be-targetorders">—</td></tr>
+                  <tr><td>안전여유율</td><td class="num" id="be-mos">—</td></tr>
+                </tbody>
+              </table>
+              <h4 class="mini-h">주문량이 ±20% 움직이면?</h4>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>하루 주문</th><th style="text-align:right">월 이익</th></tr></thead>
+                  <tbody id="be-scen-body"></tbody>
+                </table>
+              </div>
+              <p class="calc-note" style="margin-top:8px">한 달 30일 기준. 고정비에 임대료·급여를 넣고, 1인분 원가와 수수료는 ①·② 탭에서 가져옵니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ MENU AUDIT ================= -->
+      <div class="pane" data-pane="menu">
+        <h3 style="margin:0 0 4px">메뉴판 가격 진단</h3>
+        <p class="field-hint" style="margin-bottom:10px">메뉴별 원가와 판매가를 넣으면 어떤 메뉴가 효자이고 어떤 메뉴가 돈을 잃는지 한눈에 보입니다.</p>
+        <div class="items-wrap">
+          <table class="items-table ml-table">
+            <thead><tr><th>메뉴</th><th>1인분 원가</th><th>메뉴 가격(부가세 포함)</th><th style="text-align:right">식재료비율</th><th style="text-align:right">이익</th><th style="text-align:right">마진율</th><th>상태</th><th></th></tr></thead>
+            <tbody id="ml-body"></tbody>
+          </table>
+        </div>
+        <div class="out-actions" style="margin-top:8px;align-items:center;gap:10px">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-add-menu">+ 메뉴 추가</button>
+          <span class="pill pill-light" id="ml-count">0 / 5</span>
+        </div>
+        <div class="grid-4" style="margin-top:14px">
+          <div class="card stat-card"><span class="stat-label">메뉴 수</span><strong id="ml-sum-items">—</strong></div>
+          <div class="card stat-card"><span class="stat-label">평균 식재료비율</span><strong id="ml-sum-avgfc">—</strong></div>
+          <div class="card stat-card"><span class="stat-label">평균 마진율</span><strong id="ml-sum-avgmargin">—</strong></div>
+          <div class="card stat-card"><span class="stat-label">가격 조정 필요(원가 35% 초과)</span><strong id="ml-sum-reprice">—</strong></div>
+        </div>
+        <div id="ml-locked" class="lock-box" hidden>
+          <h3>메뉴가 5개보다 많나요?</h3>
+          <p>Pro에서 메뉴·재료 무제한, 모든 채널 프리셋, 엑셀 내보내기, 워터마크 없는 PDF, 메뉴 저장이 열립니다.</p>
+          <button type="button" class="btn btn-accent btn-sm" data-open-pro>Pro 보기 — $12</button>
+        </div>
+        <p class="calc-note" style="margin-top:8px">식재료비율 = 원가 ÷ 부가세 제외 가격. 효자 ≤30% · 양호 30~35% · 조정 &gt;35% (길거리 음식은 40~55%도 정상).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>이렇게 씁니다</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>레시피 원가 계산</h3><p>포장 단위로 재료를 넣고 인건비·공과금·포장재·로스까지 — 어림이 아닌 진짜 1인분 원가.</p></div><div class="card step-card"><div class="step-num">2</div><h3>메뉴 가격 정하기</h3><p>목표 식재료비율로 부가세 전후 메뉴 가격을 계산하고 1,000동·100원·$0.50 단위로 올림.</p></div><div class="card step-card"><div class="step-num">3</div><h3>배달앱 정산 확인</h3><p>배민·쿠팡이츠·GrabFood·ShopeeFood가 한 건당 실제로 남기는 돈과, 같은 이익을 내는 앱 가격을 계산.</p></div><div class="card step-card"><div class="step-num">4</div><h3>손익분기 찾기</h3><p>월 고정비와 건당 이익으로 하루에 팔아야 할 주문 수와 안전여유율을 확인.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">MenuCostCalc Pro — $12 1회 결제</h2>
+        <p>카페·식당 메뉴 가격 책정 키트 전체: 6시트 엑셀 원가 워크북, 55가지 레시피 원가표, 베트남·한국 배달 수수료 참조표, 3개 언어 가격 조정 체크리스트, AI 프롬프트 30개, 그리고 이 웹앱 Pro 잠금 해제.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>엑셀 워크북: Recipe_Cost · Delivery_Fees · BreakEven · Menu_Audit · Fee_Reference_VN · Fee_Reference_KR (수식 자동)</li><li>55가지 레시피 원가표 — 베트남·한국·세계 요리 (포장 가격만 내 가게 값으로 수정)</li><li>배달 수수료 빠른 참조표: GrabFood · ShopeeFood · 배민 · 쿠팡이츠 · 요기요 (2026 요율)</li><li>2027 가격 조정 체크리스트 + AI 프롬프트 30개 (메뉴 엔지니어링·인상 공지·프로모션 가드레일)</li><li>이 앱 Pro 잠금 해제: 재료·메뉴 무제한, 전체 채널, 엑셀(.xls), 워터마크 없는 PDF, 메뉴 저장</li><li>English · 한국어 · Tiếng Việt · 평생 업데이트</li></ul>
+        <p class="field-hint">1회 $12 · 즉시 다운로드 · 라이선스 키는 영수증에</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/menucostcalc-pro" target="_blank" rel="noopener">Pro 키트 받기 — $12</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>자주 묻는 질문</h2></div>
+    <div class="faq"><details><summary>무료인가요?</summary><p>네 — 계산기, 예시 레시피 3개, 재료 5줄, 메뉴 5개, 배달 채널 4곳은 가입 없이 무료입니다. Pro($12 1회)는 제한을 없애고 엑셀 내보내기, 워터마크 없는 PDF, 메뉴 저장을 추가합니다.</p></details><details><summary>배달 수수료 요율은 어떤 값을 쓰나요?</summary><p>베트남: GrabFood 25%(계약별 15~25%), ShopeeFood 25%, BeFood 20%, 플랫폼 대납 세금 4.5%(부가세 3% + 소득세 1.5%). 한국: 배민배달·쿠팡이츠 7.8%(매출 구간 2.0~7.8%), 가게배달·포장 6.8%, 요기요 9.7%, 카드 수수료 3%, 사장님 부담 배달비 1,900~3,400원, 수수료 부가세 10%. 모두 직접 수정할 수 있습니다.</p></details><details><summary>베트남 부가세는 2027년에 어떻게 되나요?</summary><p>음식점·요식업 8% 부가세 감면은 2026년 12월 31일까지만(의정 174/2025/NĐ-CP) 적용됩니다. 2027년 1월 1일부터 대부분 음식·음료가 10%로 돌아가니, 지금 메뉴 가격으로 원하는 마진이 나오는지 확인하세요.</p></details><details><summary>입력한 데이터가 어디로 가나요?</summary><p>어디로도 가지 않습니다. 모든 계산과 자동 저장은 브라우저 localStorage에서만 이뤄지고, 네트워크 요청은 Pro 활성화 때 Gumroad 라이선스 확인 한 번뿐입니다.</p></details><details><summary>식재료비율은 몇 %가 적당한가요?</summary><p>카페·식당은 보통 25~35%, 길거리 음식·반미는 40~55%를 목표로 합니다. 계산한 가격이 시장 가격보다 지나치게 높게 나오면 먼저 양을 줄이거나 거래처를 바꾸고, 가격 인상은 조금씩 단계적으로 하세요.</p></details><details><summary>베트남에서 한국식 식당을 운영하는데 쓸 수 있나요?</summary><p>네 — 위에서 VND/KRW를 고르고 두 나라 프리셋을 모두 쓸 수 있습니다. 직접 입력을 고르면 계약서의 정확한 요율을 넣을 수 있습니다.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>MenuCostCalc</strong><p>메뉴 가격·레시피 원가·배달 수수료 계산기</p></div>
+      </div>
+      <div>
+        <h4>도구</h4>
+        <ul>
+          <li><a href="index.html">계산기</a></li>
+          <li><a href="guide.html">2027 가격 가이드</a></li>
+          <li><a href="https://halka2.gumroad.com/l/menucostcalc-pro" target="_blank" rel="noopener">MenuCostCalc Pro ($12)</a></li>
+          <li><a href="../../">VietTradeCalc ↗</a></li><li><a href="../../tradedocgen/ko/">TradeDocGen ↗</a></li><li><a href="../../vietpayrollcalc/ko/">VietPayrollCalc ↗</a></li><li><a href="../../2027reset/ko/">2027 Reset Planner ↗</a></li><li><a href="../../multiviralgen/ko/">MultiViralGen ↗</a></li><li><a href="../../vietquotegen/ko/">VietQuoteGen ↗</a></li><li><a href="../../tripbudgetgen/ko/">TripBudgetGen ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>더 보기</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/menucostcalc-pro" target="_blank" rel="noopener">MenuCostCalc Pro ($12)</a></li>
+          <li><a href="guide.html">2027 가격 가이드</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Gumroad 전체 도구</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">플랫폼 요율·세금·벤치마크는 2026년 12월 공개 자료 기반의 참고치이며 Grab·Shopee·배민·쿠팡의 견적이나 세무 자문이 아닙니다. 가격 변경 전 내 계약서와 정산서를 확인하고 회계사와 상의하세요.</p>
+    <p class="disclaimer">메뉴 원가표 맞춤 제작, 배달 손익표, 메뉴 QR 자동화 문의: Threads @urihalka · X @seominsu33 DM.</p>
+    <p class="copyright">© 2026 MenuCostCalc · 하노이에서 제작 · 2026년 12월 22일 자료 확인</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">MenuCostCalc Pro</span>
+    <h2 id="pro-modal-title">메뉴 가격 도구 전체 열기</h2>
+    <p class="modal-lead">라이선스 키 하나로 이 앱의 Pro가 어느 브라우저에서나 열리고, $12 MenuCostCalc Pro 키트(엑셀 워크북·55레시피 원가표·수수료 참조표·체크리스트·프롬프트)가 함께 제공됩니다.</p>
+    <ul class="pro-feature-list"><li>레시피 재료 무제한 (무료: 5줄)</li><li>메뉴판 진단 메뉴 무제한 (무료: 5개)</li><li>예시 레시피 6개 전체 (무료: 3개)</li><li>두 시장의 전체 배달 채널 (무료: 내 통화 4곳)</li><li>엑셀(.xls) 내보내기 — 내 수치로 4시트</li><li>워터마크 없는 인쇄·PDF (현재 탭 또는 전체 탭)</li><li>메뉴 저장·불러오기</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>이 브라우저에서 Pro가 활성화되어 있습니다.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">비활성화</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">/ 1회 결제</small></div>
+        <div class="price-note">즉시 다운로드 · 평생 라이선스 · EN · 한국어 · Tiếng Việt</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/menucostcalc-pro?wanted=true" target="_blank" rel="noopener">Gumroad에서 구매 — $12</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>이미 구매하셨나요? 라이선스 키 입력</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="이미 구매하셨나요? 라이선스 키 입력">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">확인</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">라이선스 키는 Gumroad 영수증(다운로드 메일)에 있습니다.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">라이선스 키는 api.gumroad.com에서 검증하며, 이 브라우저에만 저장됩니다.</p>
+    <p class="field-hint" style="margin-top:6px">가게 전체 메뉴 원가표나 체인용 손익표가 필요하신가요? @urihalka DM.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">저장한 메뉴 (Pro)</h2>
+    <p class="modal-lead">현재 레시피·배달 요율·손익분기·메뉴 진단을 이름을 붙여 저장하고 이 브라우저에서 언제든 불러옵니다.</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="메뉴 이름 — 예: 연유 아이스커피 2027, A호점" aria-label="메뉴 이름 — 예: 연유 아이스커피 2027, A호점">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">현재 메뉴 저장</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">저장한 메뉴가 없습니다.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="../assets/js/app.js?v=20261222a"></script>
+</body>
+</html>
