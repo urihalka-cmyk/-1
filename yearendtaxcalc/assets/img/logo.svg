@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="YearEndTaxCalc">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4338ca"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#g)"/>
+  <rect x="16" y="13" width="26" height="34" rx="4" fill="#ffffff"/>
+  <path d="M21 22h16M21 28h16M21 34h10" stroke="#4338ca" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="44" cy="42" r="11" fill="#fbbf24"/>
+  <path d="M39 42.5l3.4 3.4 6.2-6.8" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

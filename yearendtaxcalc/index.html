@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-page="index" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MenuCostCalc — Menu Price, Recipe Cost, Delivery Fee &amp; Break-even Calculator (VND · KRW · USD)</title>
+<meta name="description" content="Free menu pricing calculator for cafés, restaurants and delivery sellers in Vietnam &amp; Korea: recipe cost per serving, food cost %, delivery app commission (GrabFood, ShopeeFood, Baemin, Coupang Eats), break-even orders per day, and a menu price audit. 3 currencies, no sign-up.">
+<meta name="keywords" content="menu pricing calculator, recipe cost calculator, food cost percentage, delivery fee calculator, GrabFood commission, ShopeeFood fee, Baemin fee, break-even restaurant, restaurant profit calculator, café pricing, tinh gia von mon an, gia ban app, menu cost spreadsheet">
+<meta name="author" content="MenuCostCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#b45309">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/menucostcalc/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/menucostcalc/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/menucostcalc/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/menucostcalc/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/menucostcalc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MenuCostCalc">
+<meta property="og:title" content="MenuCostCalc — Menu Price, Recipe Cost, Delivery Fee &amp; Break-even Calculator (VND · KRW · USD)">
+<meta property="og:description" content="Free menu pricing calculator for cafés, restaurants and delivery sellers in Vietnam &amp; Korea: recipe cost per serving, food cost %, delivery app commission (GrabFood, ShopeeFood, Baemin, Coupang Eats), break-even orders per day, and a menu price audit. 3 currencies, no sign-up.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/menucostcalc/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/menucostcalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MenuCostCalc — Menu Price, Recipe Cost, Delivery Fee &amp; Break-even Calculator (VND · KRW · USD)">
+<meta name="twitter:description" content="Free menu pricing calculator for cafés, restaurants and delivery sellers in Vietnam &amp; Korea: recipe cost per serving, food cost %, delivery app commission (GrabFood, ShopeeFood, Baemin, Coupang Eats), break-even orders per day, and a menu price audit. 3 currencies, no sign-up.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/menucostcalc/assets/img/og-cover.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=20261222e">
+<script>(function(){try{var t=localStorage.getItem("mcc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "MenuCostCalc", "url": "https://urihalka-cmyk.github.io/-1/menucostcalc/", "description": "Free menu pricing calculator for cafés, restaurants and delivery sellers in Vietnam & Korea: recipe cost per serving, food cost %, delivery app commission (GrabFood, ShopeeFood, Baemin, Coupang Eats), break-even orders per day, and a menu price audit. 3 currencies, no sign-up.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "MenuCostCalc", "url": "https://urihalka-cmyk.github.io/-1/menucostcalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — the calculator, the 3 sample recipes, 5 ingredients, 5 menu items and 4 delivery channels are free and need no sign-up. Pro ($12 one-time) removes the limits and adds Excel export, watermark-free PDF and saved menus."}}, {"@type": "Question", "name": "Which delivery fee rates are built in?", "acceptedAnswer": {"@type": "Answer", "text": "Vietnam: GrabFood 25% (typical 15–25% by contract), ShopeeFood 25% on food value, BeFood 20%, plus a 4.5% platform tax withholding (3% VAT + 1.5% PIT). Korea: Baemin Delivery and Coupang Eats 7.8% (2.0–7.8% by revenue tier), store delivery and pickup 6.8%, Yogiyo 9.7%, card fee 3%, owner-borne delivery fee 1,900–3,400 ₩, fee VAT 10%. All editable."}}, {"@type": "Question", "name": "What happens to VAT in 2027 in Vietnam?", "acceptedAnswer": {"@type": "Answer", "text": "The 8% VAT reduction for restaurants and food services runs only to 31 December 2026 (Nghị định 174/2025/NĐ-CP). From 1 January 2027 most food & beverage businesses go back to 10% — check whether your menu price still gives the margin you want."}}, {"@type": "Question", "name": "Is the data sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything is calculated and saved (auto-save) in your browser's localStorage. The only network call is the Gumroad license check when you activate Pro."}}, {"@type": "Question", "name": "Which food cost % should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Cafés and restaurants usually target 25–35% food cost. Street food and bánh mì 40–55%. If the 2D menu price calculation shows a number higher than the market, raise the price in small steps, shrink the portion or renegotiate the supplier first."}}, {"@type": "Question", "name": "Can I use it for a Korean restaurant in Vietnam?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — pick VND or KRW at the top, and the presets for both countries are available. Custom rates let you enter the exact percentages from your contract."}}]}</script>
+<script src="assets/js/config.js?v=20261222e"></script>
+<script src="assets/js/i18n.js?v=20261222e"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">VAT on F&amp;B returns to 10% on 1 Jan 2027 in Vietnam — check your menu prices before the new year. <a href="guide.html">How to reprice →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">MenuCostCalc</span>
+      <small>Recipe cost · delivery fees · break-even</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">Calculator</a><a href="guide.html">2027 pricing guide</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="index.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="vi/index.html" hreflang="vi" lang="vi">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>Saved menus</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">VND · KRW · USD</span><span class="pill">GrabFood · ShopeeFood · Baemin · Coupang</span><span class="pill">Free, no sign-up</span></div>
+    <h1>Does your menu actually make money <span class="accent">after delivery fees?</span></h1>
+    <p class="lead">Type in your recipe and menu price: see the real cost per serving, the price you should charge, what a delivery app really takes per order, and how many orders a day you need to break even — for a café, quán ăn or home kitchen in Vietnam or Korea.</p>
+    <div class="hero-stats"><span>GrabFood / ShopeeFood · 25% typical</span><span>Baemin / Coupang Eats · 7.8% + 3,400 ₩</span><span>VN VAT 10% from 1 Jan 2027</span><span>1 USD = 26,120 VND · 1 KRW = 19.52 VND</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">Open the calculator</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">Read the 2027 pricing guide</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>Menu Pricing &amp; Profit Calculator</h2><p>Recipe → delivery fee → break-even → menu audit. Everything is saved in your browser; nothing is sent to a server.</p></div>
+        <div class="cur-pick">
+          <label for="cur-select" class="sr-only">Rounding</label>
+          <select id="cur-select" aria-label="Currency"><option value="VND" selected>VND ₫</option><option value="KRW">KRW ₩</option><option value="USD">USD $</option></select>
+        </div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="recipe" role="tab" aria-selected="true">① Recipe cost</button>
+        <button type="button" class="out-tab" data-tab="delivery" role="tab" aria-selected="false">② Delivery fees</button>
+        <button type="button" class="out-tab" data-tab="breakeven" role="tab" aria-selected="false">③ Break-even</button>
+        <button type="button" class="out-tab" data-tab="menu" role="tab" aria-selected="false">④ Menu audit</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">Copy summary</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">Print / PDF (this tab)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">Print all tabs</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Excel (.xls)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">Save menu</button>
+      </div>
+
+      <!-- ================= ① RECIPE ================= -->
+      <div class="pane active" data-pane="recipe">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">Start from a sample recipe</h3>
+            <div class="preset-grid" id="preset-grid"></div>
+
+            <h3 class="form-h">Ingredients — per serving</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Pack price × (used ÷ pack size) = cost per serving. E.g. a 500 g bag of coffee at 110,000 ₫, 18 g per cup → 3,960 ₫.</p>
+            <div class="items-wrap">
+              <table class="items-table ing-table">
+                <thead><tr><th>Ingredient</th><th>Pack price</th><th>Pack size</th><th>Used / serving</th><th>Unit</th><th style="text-align:right">Cost</th><th></th></tr></thead>
+                <tbody id="ing-body"></tbody>
+              </table>
+            </div>
+            <div class="out-actions" style="margin-top:8px;align-items:center;gap:10px">
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-add-ing">+ Add ingredient</button>
+              <span class="pill pill-light" id="ing-count">0 / 5</span>
+            </div>
+
+            <h3 class="form-h">Labor, utilities &amp; waste</h3>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="r-labormin">Labor minutes / serving</label><input id="r-labormin" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-wage">Hourly wage</label><input id="r-wage" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-waste">Waste &amp; spillage %</label><input id="r-waste" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-util">Gas · electricity · water / serving</label><input id="r-util" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-other">Other (packaging, sauce…)</label><input id="r-other" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-target">Target food cost %</label><input id="r-target" type="number" min="1" max="95" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="r-vat">VAT %</label><select id="r-vat"><option value="10">10%</option><option value="8" selected>8%</option><option value="5">5%</option><option value="0">0%</option></select></div>
+              <div class="field"><label>Rounding</label><div class="style-chips" id="round-chips">
+                <button type="button" class="style-chip active" data-round="0">Exact</button>
+                <button type="button" class="style-chip" data-round="1">Round up</button>
+              </div></div>
+              <div class="field"><label for="r-curprice">Your current menu price (incl. VAT)</label><input id="r-curprice" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="summary-card">
+              <h3>Cost per serving</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Cost per serving</span><span class="res-big" id="res-plate">—</span></div>
+                <div class="result-hero-item"><span class="res-label">Suggested menu price</span><span class="res-big" id="res-price">—</span></div>
+              </div>
+              <table class="breakdown summary-table" style="margin-top:10px">
+                <tbody>
+                  <tr><td>Ingredients</td><td class="num" id="res-ing">—</td></tr>
+                  <tr><td>Waste</td><td class="num" id="res-waste">—</td></tr>
+                  <tr><td>Labor</td><td class="num" id="res-labor">—</td></tr>
+                  <tr><td>Utilities</td><td class="num" id="res-util">—</td></tr>
+                  <tr><td>Other</td><td class="num" id="res-other">—</td></tr>
+                  <tr><td><strong>Cost per serving</strong></td><td class="num"><strong id="res-plate2">—</strong></td></tr>
+                  <tr><td>incl. VAT</td><td class="num" id="res-vat">—</td></tr>
+                  <tr><td>Profit per serving</td><td class="num" id="res-profit">—</td></tr>
+                  <tr><td>Food cost</td><td class="num" id="res-fc">—</td></tr>
+                  <tr><td>Gross margin</td><td class="num" id="res-margin">—</td></tr>
+                </tbody>
+              </table>
+              <h4 class="mini-h">Cost per serving</h4>
+              <div id="recipe-bars" class="budget-bars"></div>
+              <div class="callout warn-callout" id="chk-note" hidden></div>
+
+              <h4 class="mini-h">Price at different food-cost targets</h4>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>Food cost target</th><th style="text-align:right">Menu price (incl. VAT)</th><th style="text-align:right">Profit / serving</th></tr></thead>
+                  <tbody id="scen-body"></tbody>
+                </table>
+              </div>
+              <p class="calc-note" style="margin-top:8px">Price = cost per serving ÷ target food cost, plus VAT. Most cafés and quán ăn aim for 25–35% (street food 40–55%).</p>
+              <p class="calc-note">Free version: 5 ingredients, 5 menu items, 4 channels, PDF with watermark. Pro ($12, one-time) removes the limits.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② DELIVERY ================= -->
+      <div class="pane" data-pane="delivery">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">Delivery app fee calculator</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Pick a platform preset, then edit any rate to match your own contract or monthly statement.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="d-platform">Delivery platform preset</label><select id="d-platform"></select></div>
+              <div class="field"><label for="d-appprice">Menu price on the app (incl. VAT)</label><input id="d-appprice" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+            <p class="field-hint" style="margin:-2px 0 8px">Rates are editable defaults from public 2026 sources — every shop&#x27;s contract differs. Check your own statement.</p>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="d-comm">Commission %</label><input id="d-comm" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-ads">Ads / promotion %</label><input id="d-ads" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-pay">Payment / card fee %</label><input id="d-pay" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-del">Owner-borne delivery fee / order</label><input id="d-del" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-feevat">VAT on fees %</label><input id="d-feevat" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="d-withhold">Platform tax withheld %</label><input id="d-withhold" type="number" min="0" max="100" step="any" inputmode="decimal"></div>
+            </div>
+            <div class="form-grid cols-2" style="margin-top:4px">
+              <div class="field"><label for="d-instore">In-store price of the same dish</label><input id="d-instore" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+
+            <h4 class="mini-h">Channel comparison at this app price</h4>
+            <div class="items-wrap">
+              <table class="items-table ch-table">
+                <thead><tr><th>Channel</th><th style="text-align:right">Total fees</th><th style="text-align:right">Net payout</th><th style="text-align:right">Profit / order</th></tr></thead>
+                <tbody id="ch-body"></tbody>
+              </table>
+            </div>
+            <p class="field-hint" style="margin-top:6px" id="ch-locked"></p>
+            <p class="calc-note">Same menu price, same cost per serving — only the channel changes. Fixed delivery fees are converted at 1 USD = 26,120 VND.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>Delivery app fee calculator</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Net payout to your bank</span><span class="res-big" id="del-net">—</span></div>
+                <div class="result-hero-item"><span class="res-label">Profit per order</span><span class="res-big" id="del-profit">—</span></div>
+              </div>
+              <h4 class="mini-h">Fee breakdown per order</h4>
+              <table class="breakdown summary-table">
+                <tbody>
+                  <tr><td>Commission</td><td class="num" id="del-comm">—</td></tr>
+                  <tr><td>Ads &amp; promotions</td><td class="num" id="del-ads">—</td></tr>
+                  <tr><td>Payment fee</td><td class="num" id="del-pay">—</td></tr>
+                  <tr><td>Delivery fee (yours)</td><td class="num" id="del-del">—</td></tr>
+                  <tr><td>VAT on fees</td><td class="num" id="del-feevat">—</td></tr>
+                  <tr><td>Tax withheld by platform</td><td class="num" id="del-withhold">—</td></tr>
+                  <tr><td><strong>Total fees</strong></td><td class="num"><strong id="del-fees">—</strong></td></tr>
+                  <tr><td>Effective fee rate</td><td class="num" id="del-eff">—</td></tr>
+                  <tr><td>App price to match in-store profit</td><td class="num" id="del-needed">—</td></tr>
+                  <tr><td>Price increase needed</td><td class="num" id="del-gap">—</td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note" style="margin-top:10px">Vietnam: platforms withhold 3% VAT + 1.5% PIT (4.5% total) on food orders (Nghị định 117/2025, replaced by 252/2026). Korea: commission, card fee and delivery fee are quoted VAT-exclusive, so fee VAT 10% is added.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ③ BREAK-EVEN ================= -->
+      <div class="pane" data-pane="breakeven">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">Break-even calculator</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Fixed costs ÷ profit per order = how many orders a day you need before you earn a single đồng / won.</p>
+            <h4 class="mini-h">Monthly fixed costs</h4>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="be-rent">Rent</label><input id="be-rent" data-be="rent" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-staff">Salaries &amp; part-time staff</label><input id="be-staff" data-be="staff" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-util">Electricity · water · gas</label><input id="be-util" data-be="util" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-soft">Internet · POS · software</label><input id="be-soft" data-be="soft" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-marketing">Marketing · ads · platform packages</label><input id="be-marketing" data-be="marketing" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-loan">Loan / interest</label><input id="be-loan" data-be="loan" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-other">Other (licenses, insurance…)</label><input id="be-other" data-be="other" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+            <h4 class="mini-h">Profit per order (contribution)</h4>
+            <div class="form-grid cols-3">
+              <div class="field"><label for="be-contrib">Profit per order (contribution)</label><input id="be-contrib" type="number" min="0" step="any" inputmode="decimal"></div>
+              <div class="field"><label for="be-days">Open days / month</label><input id="be-days" type="number" min="1" max="31" step="1" value="30"></div>
+              <div class="field"><label for="be-orders">Current orders / day</label><input id="be-orders" type="number" min="0" step="1" value="150"></div>
+              <div class="field"><label for="be-target">Target monthly profit</label><input id="be-target" type="number" min="0" step="any" inputmode="decimal"></div>
+            </div>
+            <div class="out-actions" style="margin-top:0;align-items:center;gap:10px">
+              <button type="button" class="btn btn-ghost btn-sm" id="be-use-delivery">↺ Use delivery profit</button>
+              <span class="muted" id="be-contrib-note"></span>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>Break-even calculator</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Break-even orders / day</span><span class="res-big" id="be-beorders">—</span></div>
+                <div class="result-hero-item"><span class="res-label">Monthly profit at current volume</span><span class="res-big" id="be-monthprofit">—</span></div>
+              </div>
+              <table class="breakdown summary-table" style="margin-top:10px">
+                <tbody>
+                  <tr><td>Monthly fixed costs</td><td class="num" id="be-fixed">—</td></tr>
+                  <tr><td>Break-even revenue / day</td><td class="num" id="be-berev">—</td></tr>
+                  <tr><td>Break-even utilisation</td><td class="num" id="be-utilpct">—</td></tr>
+                  <tr><td>Orders / day for your target</td><td class="num" id="be-targetorders">—</td></tr>
+                  <tr><td>Margin of safety</td><td class="num" id="be-mos">—</td></tr>
+                </tbody>
+              </table>
+              <h4 class="mini-h">What if order volume moves ±20%?</h4>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>Orders / day</th><th style="text-align:right">Monthly profit</th></tr></thead>
+                  <tbody id="be-scen-body"></tbody>
+                </table>
+              </div>
+              <p class="calc-note" style="margin-top:8px">A 30-day month is used. Fixed costs include rent and salaries; cost per serving and fees come from tabs ① and ②.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ MENU AUDIT ================= -->
+      <div class="pane" data-pane="menu">
+        <h3 style="margin:0 0 4px">Menu price audit</h3>
+        <p class="field-hint" style="margin-bottom:10px">List your dishes with cost per serving and menu price — see which items are stars and which lose money.</p>
+        <div class="items-wrap">
+          <table class="items-table ml-table">
+            <thead><tr><th>Menu item</th><th>Cost / serving</th><th>Menu price (incl. VAT)</th><th style="text-align:right">Food cost %</th><th style="text-align:right">Profit</th><th style="text-align:right">Margin %</th><th>Status</th><th></th></tr></thead>
+            <tbody id="ml-body"></tbody>
+          </table>
+        </div>
+        <div class="out-actions" style="margin-top:8px;align-items:center;gap:10px">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-add-menu">+ Add menu item</button>
+          <span class="pill pill-light" id="ml-count">0 / 5</span>
+        </div>
+        <div class="grid-4" style="margin-top:14px">
+          <div class="card stat-card"><span class="stat-label">Items on the menu</span><strong id="ml-sum-items">—</strong></div>
+          <div class="card stat-card"><span class="stat-label">Average food cost</span><strong id="ml-sum-avgfc">—</strong></div>
+          <div class="card stat-card"><span class="stat-label">Average margin</span><strong id="ml-sum-avgmargin">—</strong></div>
+          <div class="card stat-card"><span class="stat-label">To reprice (&gt;35% cost)</span><strong id="ml-sum-reprice">—</strong></div>
+        </div>
+        <div id="ml-locked" class="lock-box" hidden>
+          <h3>More than 5 menu items?</h3>
+          <p>Pro unlocks unlimited menu items, unlimited ingredients, every channel preset, Excel export, watermark-free PDF and saved menus.</p>
+          <button type="button" class="btn btn-accent btn-sm" data-open-pro>See Pro — $12</button>
+        </div>
+        <p class="calc-note" style="margin-top:8px">Food cost % = cost ÷ price before VAT. Star ≤30% · OK 30–35% · Reprice &gt;35% (for street food, 40–55% can be normal).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>How it works</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>Cost the recipe</h3><p>Ingredients by pack size, plus labor, utilities, packaging and waste — the real cost per serving, not a guess.</p></div><div class="card step-card"><div class="step-num">2</div><h3>Price the dish</h3><p>A target food cost % gives you the menu price before and after VAT, with round-up to 1,000 ₫ / 100 ₩ / $0.50.</p></div><div class="card step-card"><div class="step-num">3</div><h3>Check delivery apps</h3><p>See what GrabFood, ShopeeFood, Baemin or Coupang Eats really leaves you per order, and the price you need to keep the same profit.</p></div><div class="card step-card"><div class="step-num">4</div><h3>Find break-even</h3><p>Fixed monthly costs and profit per order → orders per day you must sell, and your margin of safety.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">MenuCostCalc Pro — $12 one-time</h2>
+        <p>The full menu-pricing kit for your café or restaurant: a 6-sheet Excel costing workbook, a 55-recipe menu cost sheet, platform fee reference tables for Vietnam &amp; Korea, a re-pricing checklist in 3 languages, 30 AI prompts and the Pro unlock for this web app.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>Excel workbook: Recipe_Cost, Delivery_Fees, BreakEven, Menu_Audit, Fee_Reference_VN &amp; Fee_Reference_KR (live formulas)</li><li>55-recipe cost sheet with Vietnamese, Korean and international dishes (fill your pack prices)</li><li>Delivery fee quick reference: GrabFood · ShopeeFood · Baemin · Coupang Eats · Yogiyo (2026 rates)</li><li>2027 re-pricing checklist + 30 AI prompts (menu engineering, price increase notice, promo guardrails)</li><li>Pro unlock in this app: unlimited ingredients &amp; menu items, all channels, Excel (.xls), watermark-free PDF, saved menus</li><li>English · 한국어 · Tiếng Việt · lifetime updates</li></ul>
+        <p class="field-hint">One-time $12 · instant download · license key on your receipt</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/yearendtaxcalc-pro" target="_blank" rel="noopener">Get the Pro kit — $12</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>FAQ</h2></div>
+    <div class="faq"><details><summary>Is it free?</summary><p>Yes — the calculator, the 3 sample recipes, 5 ingredients, 5 menu items and 4 delivery channels are free and need no sign-up. Pro ($12 one-time) removes the limits and adds Excel export, watermark-free PDF and saved menus.</p></details><details><summary>Which delivery fee rates are built in?</summary><p>Vietnam: GrabFood 25% (typical 15–25% by contract), ShopeeFood 25% on food value, BeFood 20%, plus a 4.5% platform tax withholding (3% VAT + 1.5% PIT). Korea: Baemin Delivery and Coupang Eats 7.8% (2.0–7.8% by revenue tier), store delivery and pickup 6.8%, Yogiyo 9.7%, card fee 3%, owner-borne delivery fee 1,900–3,400 ₩, fee VAT 10%. All editable.</p></details><details><summary>What happens to VAT in 2027 in Vietnam?</summary><p>The 8% VAT reduction for restaurants and food services runs only to 31 December 2026 (Nghị định 174/2025/NĐ-CP). From 1 January 2027 most food &amp; beverage businesses go back to 10% — check whether your menu price still gives the margin you want.</p></details><details><summary>Is the data sent anywhere?</summary><p>No. Everything is calculated and saved (auto-save) in your browser&#x27;s localStorage. The only network call is the Gumroad license check when you activate Pro.</p></details><details><summary>Which food cost % should I use?</summary><p>Cafés and restaurants usually target 25–35% food cost. Street food and bánh mì 40–55%. If the 2D menu price calculation shows a number higher than the market, raise the price in small steps, shrink the portion or renegotiate the supplier first.</p></details><details><summary>Can I use it for a Korean restaurant in Vietnam?</summary><p>Yes — pick VND or KRW at the top, and the presets for both countries are available. Custom rates let you enter the exact percentages from your contract.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>MenuCostCalc</strong><p>Menu price, recipe cost &amp; delivery fee calculator</p></div>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="index.html">Calculator</a></li>
+          <li><a href="guide.html">2027 pricing guide</a></li>
+          <li><a href="https://halka2.gumroad.com/l/yearendtaxcalc-pro" target="_blank" rel="noopener">MenuCostCalc Pro ($12)</a></li>
+          <li><a href="../">VietTradeCalc ↗</a></li><li><a href="../tradedocgen/">TradeDocGen ↗</a></li><li><a href="../vietpayrollcalc/">VietPayrollCalc ↗</a></li><li><a href="../2027reset/">2027 Reset Planner ↗</a></li><li><a href="../multiviralgen/">MultiViralGen ↗</a></li><li><a href="../vietquotegen/">VietQuoteGen ↗</a></li><li><a href="../tripbudgetgen/">TripBudgetGen ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/yearendtaxcalc-pro" target="_blank" rel="noopener">MenuCostCalc Pro ($12)</a></li>
+          <li><a href="guide.html">2027 pricing guide</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">All tools on Gumroad</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">Platform rates, tax rules and benchmarks are planning references from public sources (Dec 2026), not a quote from Grab, Shopee, Baemin, Coupang or a tax adviser. Confirm your own contract and ask your accountant before changing prices.</p>
+    <p class="disclaimer">Custom costing sheets, delivery P&amp;L spreadsheets or menu QR automation: DM on Threads @urihalka · X @seominsu33.</p>
+    <p class="copyright">© 2026 MenuCostCalc · Built in Hanoi · data checked 22 Dec 2026</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">MenuCostCalc Pro</span>
+    <h2 id="pro-modal-title">Unlock the full menu pricing toolkit</h2>
+    <p class="modal-lead">One license key unlocks Pro on any browser for this app and comes with the $12 MenuCostCalc Pro kit (Excel workbooks, 55-recipe cost sheet, fee reference, checklist, prompts).</p>
+    <ul class="pro-feature-list"><li>Unlimited ingredients per recipe (free: 5)</li><li>Unlimited menu items in the audit (free: 5)</li><li>All 6 sample recipes (free: 3)</li><li>All delivery channels in both markets (free: 4 in your currency)</li><li>Excel (.xls) export — 4 sheets with your numbers</li><li>Watermark-free Print / PDF (this tab or all tabs)</li><li>Save menus and load them any time</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro is active on this browser.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Deactivate</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">/ one-time</small></div>
+        <div class="price-note">Instant download · lifetime license · EN · 한국어 · Tiếng Việt</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/yearendtaxcalc-pro?wanted=true" target="_blank" rel="noopener">Buy on Gumroad — $12</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>Already bought? Paste your license key</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="Already bought? Paste your license key">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Verify</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">The license key is on your Gumroad receipt (also in the download e-mail).</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">License keys are verified against api.gumroad.com. The key is stored only in this browser.</p>
+    <p class="field-hint" style="margin-top:6px">Need a custom menu costing sheet for your whole menu or your chain? DM @urihalka.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">Saved menus (Pro)</h2>
+    <p class="modal-lead">Save the current recipe, delivery rates, break-even numbers and menu audit under a name, and load it any time in this browser.</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="Menu name — e.g. Cà phê sữa đá 2027, Shop A" aria-label="Menu name — e.g. Cà phê sữa đá 2027, Shop A">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">Save current menu</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">No saved menus yet.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="assets/js/app.js?v=20261222e"></script>
+</body>
+</html>
