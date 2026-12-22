@@ -50,6 +50,7 @@
     if (v < 0) s = "-" + s;
     return LANG === "ko" ? s + "원" : (LANG === "vi" ? s + " ₩" : "₩" + s);
   }
+  function negW(n) { var v = Math.round(n); return v > 0 ? "-" + fmtW(v) : fmtW(0); }
   function fmtSigned(n) {
     if (n === null || n === undefined || !isFinite(n)) return "—";
     var v = Math.round(n);
@@ -356,14 +357,14 @@
     setTxt("t-income-total", fmtW(b.incDed));
     setTxt("t-taxable", fmtW(b.taxable));
     setTxt("t-calc-tax", fmtW(b.calcTax));
-    setTxt("t-work-credit", "-" + fmtW(b.work));
-    setTxt("t-child-credit", "-" + fmtW(b.child));
-    setTxt("t-birth-credit", "-" + fmtW(b.birth));
-    setTxt("t-pension-credit", "-" + fmtW(b.pen));
-    setTxt("t-special-credit", "-" + fmtW(b.special));
-    setTxt("t-rent-credit", "-" + fmtW(b.rent));
-    setTxt("t-standard", "-" + fmtW(b.standard));
-    setTxt("t-credit-total", "-" + fmtW(b.creditSum));
+    setTxt("t-work-credit", negW(b.work));
+    setTxt("t-child-credit", negW(b.child));
+    setTxt("t-birth-credit", negW(b.birth));
+    setTxt("t-pension-credit", negW(b.pen));
+    setTxt("t-special-credit", negW(b.special));
+    setTxt("t-rent-credit", negW(b.rent));
+    setTxt("t-standard", negW(b.standard));
+    setTxt("t-credit-total", negW(b.creditSum));
     setTxt("t-final-tax", fmtW(b.finalTax));
     setTxt("t-withheld", fmtW(wh.value) + (wh.estimated ? " *" : ""));
     setTxt("t-diff", fmtSigned(Math.round(diff)));
@@ -377,7 +378,7 @@
     $("#res-notes").innerHTML = notes;
 
     var mr = marginalRate(b.taxable);
-    $("#res-marginal").textContent = tf("r_marginal", { rate: pct(mr, 0), rate2: pct(mr * 1.1, 1), save: Math.round(mr * 1.1 * 10000).toLocaleString("en-US") });
+    $("#res-marginal").textContent = tf("r_marginal", { rate: String(Math.round(mr * 100)), rate2: String(Math.round(mr * 1100) / 10), save: Math.round(mr * 1.1 * 10000).toLocaleString("en-US") });
   }
 
   function renderCard() {
@@ -433,7 +434,8 @@
       var cc = { credit: state.credit + (s.credit || 0), debit: state.debit + (s.debit || 0), market: state.market + (s.market || 0), transit: state.transit, culture: state.culture };
       var r2 = cardCalc(state.gross, cc, state.children, "2026");
       var inc = r2.deduction - cd.deduction;
-      simHtml += "<tr><td>" + esc(rows[i] || "") + '</td><td class="num">' + esc(fmtW(r2.deduction) + " (" + (inc > 0 ? "+" : "") + fmtW(inc).replace("₩", LANG === "en" ? "₩" : "")) + '</td><td class="num">' + esc(fmtW(inc * mr * 1.1)) + "</td></tr>";
+      var incTxt = (inc > 0 ? "+ " : (inc < 0 ? "− " : "± ")) + Math.abs(Math.round(inc)).toLocaleString("en-US");
+      simHtml += "<tr><td>" + esc(rows[i] || "") + '</td><td class="num">' + esc(fmtW(r2.deduction) + " (" + incTxt + ")") + '</td><td class="num">' + esc(fmtW(inc * mr * 1.1)) + "</td></tr>";
     });
     $("#k-sim-body").innerHTML = simHtml;
   }
@@ -889,6 +891,7 @@
   /* ================= boot ================= */
   if (!loadState()) { saveState(); }
   bindEvents();
+  syncInputs();
   renderAll();
   try {
     var savedKey = localStorage.getItem(PKEY);
