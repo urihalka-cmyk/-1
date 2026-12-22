@@ -417,9 +417,10 @@
 
     /* advice */
     var adv;
-    if (cd.total <= cd.thr) adv = tf("c2_advice_empty", { need: fmtW(cd.thr - cd.total) });
+    var num0 = function (v) { return Math.round(v).toLocaleString("en-US"); };
+    if (cd.total <= cd.thr) adv = tf("c2_advice_empty", { need: num0(cd.thr - cd.total) });
     else if (cd.extra >= cd.extraCap || cd.raw >= cd.basicCap + cd.extraCap) adv = t("c2_advice_full");
-    else adv = tf("c2_advice_base", { used: fmtW(cd.base), cap: fmtW(cd.basicCap) });
+    else adv = tf("c2_advice_base", { used: num0(cd.base), cap: num0(cd.basicCap) });
     var advEl = $("#k-advice");
     advEl.textContent = adv;
     advEl.className = "callout " + (cd.total <= cd.thr ? "warn-callout" : (cd.raw >= cd.basicCap + cd.extraCap ? "good" : ""));
@@ -460,7 +461,7 @@
     var room = Math.max(0, 9000000 - A26.pension.eligible);
     var extraEl = $("#s-pen-extra");
     if (room <= 0) extraEl.textContent = t("pen_full");
-    else extraEl.textContent = tf("pen_extra", { amt: fmtW(Math.min(room, 1000000)), save: fmtW(Math.min(room, 1000000) * A26.lowRate) });
+    else extraEl.textContent = tf("pen_extra", { amt: Math.round(Math.min(room, 1000000)).toLocaleString("en-US"), save: Math.round(Math.min(room, 1000000) * A26.lowRate).toLocaleString("en-US") });
 
     setTxt("s-total", fmtW(A26.rentCredit + A26.penCredit));
   }
