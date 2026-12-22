@@ -716,7 +716,7 @@
       var plat = platformById(state.platformId);
       out += '<div class="p-sheet">' + head + "<h1>" + esc(t("pr_delivery")) + " — " + esc(plat.name) + "</h1>" +
         '<div class="p-totals"><div class="p-box"><span>' + esc(t("res_net")) + "</span><b>" + esc(fmt(L.net)) + "</b></div>" +
-        '<div class="p-box"><span>' + esc(t("res_profit")) + "</span><b>" + esc(fmt(L.profit)) + "</b></div>" +
+        '<div class="p-box"><span>' + esc(t("res_order_profit")) + "</span><b>" + esc(fmt(L.profit)) + "</b></div>" +
         '<div class="p-box"><span>' + esc(t("res_eff")) + "</span><b>" + esc(fmtNum(L.eff, 1)) + "%</b></div>" +
         '<div class="p-box"><span>' + esc(t("res_needed")) + "</span><b>" + esc(fmt(L.needed)) + "</b></div></div>" +
         "<table class='p-table'><tbody>" +
@@ -821,7 +821,7 @@
     ing.push([t("res_profit"), "", "", "", "", [R.profit, "n"]]);
 
     var del = [["Channel", platformById(state.platformId).name], [t("f_commission") + " %", [state.commission, "n"]], [t("f_ads") + " %", [state.ads, "n"]], [t("f_payment") + " %", [state.payment, "n"]], [t("f_delivery"), [state.delivery, "n"]], [t("f_feevat") + " %", [state.feeVat, "n"]], [t("f_withhold") + " %", [state.withhold, "n"]], [t("f_appprice"), [L.P, "n"]], [],
-      [t("d_commission"), [L.comm, "n"]], [t("d_ads"), [L.ads, "n"]], [t("d_payment"), [L.pay, "n"]], [t("d_delivery"), [L.del, "n"]], [t("d_feevat"), [L.feeVat, "n"]], [t("d_withhold"), [L.withhold, "n"]], [t("res_fees"), [L.total, "n"]], [t("res_net"), [L.net, "n"]], [t("res_profit"), [L.profit, "n"]], [],
+      [t("d_commission"), [L.comm, "n"]], [t("d_ads"), [L.ads, "n"]], [t("d_payment"), [L.pay, "n"]], [t("d_delivery"), [L.del, "n"]], [t("d_feevat"), [L.feeVat, "n"]], [t("d_withhold"), [L.withhold, "n"]], [t("res_fees"), [L.total, "n"]], [t("res_net"), [L.net, "n"]], [t("res_order_profit"), [L.profit, "n"]], [],
       [t("ch_title")], ["", t("ch_col_fee"), t("ch_col_net"), t("ch_col_profit")]];
     D.platforms.forEach(function (p) {
       if (p.id === "custom") return;
@@ -878,7 +878,7 @@
     } else if (activeTab === "delivery") {
       lines.push(t("f_appprice") + ": " + fmt(L.P) + " · " + platformById(state.platformId).name);
       lines.push(t("res_fees") + ": " + fmt(L.total) + " (" + fmtNum(L.eff, 1) + "%) · " + t("res_net") + " " + fmt(L.net));
-      lines.push(t("res_profit") + ": " + fmt(L.profit));
+      lines.push(t("res_order_profit") + ": " + fmt(L.profit));
       lines.push(t("res_needed") + ": " + fmt(L.needed) + " (" + (L.gap >= 0 ? "+" : "") + fmtNum(L.gap, 1) + "%)");
     } else if (activeTab === "breakeven") {
       lines.push(t("be_fixed_title") + ": " + fmt(B.fixed) + " · " + t("f_contrib") + " " + fmt(B.contrib));
