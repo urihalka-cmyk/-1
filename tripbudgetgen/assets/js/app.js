@@ -263,7 +263,7 @@
       html += '<button type="button" class="preset-chip' + (locked ? " locked" : "") + '" data-itin="' + it.id + '">' +
         '<span class="pc-name">' + esc(it.name) + "</span>" +
         '<span class="pc-meta">' + esc(it.rows.length + " · " + (it.cur === "VND" ? "VND" : "KRW")) + "</span>" +
-        '<span class="pill ' + (locked ? "pill-pro" : "pill-free") + '">' + (locked ? "★ " + esc(t("it_preset_pro")) : esc(t("it_preset_free"))) + "</span></button>";
+        '<span class="pill ' + (it.free ? "pill-free" : "pill-pro") + '">' + (it.free ? esc(t("it_preset_free")) : "★ " + esc(t("it_preset_pro"))) + "</span></button>";
     });
     $("#itinerary-presets").innerHTML = html;
     $$("#itinerary-presets .preset-chip").forEach(function (btn) {
@@ -727,6 +727,13 @@
 
     // pro modal
     $$("[data-open-pro]").forEach(function (b) { b.addEventListener("click", openPro); });
+    $$("[data-open-templates]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (!pro) { openPro(); return; }
+        renderTrips();
+        $("#tpl-modal").hidden = false;
+      });
+    });
     $$("[data-close-modal]").forEach(function (b) {
       b.addEventListener("click", function () { var m = b.closest(".modal-backdrop"); if (m) m.hidden = true; });
     });
