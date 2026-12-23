@@ -43,22 +43,24 @@
   var activeTab = "profit";
 
   /* ================= formatting helpers ================= */
+  function loc() { return LANG === "vi" ? "vi-VN" : "en-US"; }
   function fmtV(n) {
     if (n === null || n === undefined || !isFinite(n)) return "—";
     var v = Math.round(n);
-    var s = Math.abs(v).toLocaleString("en-US");
+    var s = Math.abs(v).toLocaleString(loc());
     if (v < 0) s = "-" + s;
     return LANG === "ko" ? s + "동" : s + " ₫";
   }
   function numFmt(n) {
     if (n === null || n === undefined || !isFinite(n)) return "—";
-    return Math.round(n).toLocaleString("en-US");
+    return Math.round(n).toLocaleString(loc());
   }
   function pct(r, d) {
     if (r === null || r === undefined || !isFinite(r)) return "—";
     var v = (r * 100).toFixed(d === undefined ? 2 : d);
     v = v.replace(/\.?0+$/, "");
-    return v.replace(".", ",") + "%";
+    if (LANG === "vi") v = v.replace(".", ",");
+    return v + "%";
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]; }); }
   function parseNum(v) {
