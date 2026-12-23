@@ -1,0 +1,1 @@
+window.VSC_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/vietsellercalc/", "proProductUrl": "https://halka2.gumroad.com/l/vietsellercalc-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/vietsellercalc-pro?wanted=true", "licenseProductId": "", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};
