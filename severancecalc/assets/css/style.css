@@ -2706,3 +2706,6 @@ html[data-theme="dark"] .warn-callout { background: #3a2c07; color: #fde68a; }
   .p-note { font-size: 10px; color: #334155; }
   .p-wm { margin-top: 10px; color: #b45309; font-weight: 700; font-size: 9.5px; }
 }
+
+/* SeveranceCalc: keep the accent phrase of the hero headline on its own line */
+.hero h1 .accent { display: inline-block; }
