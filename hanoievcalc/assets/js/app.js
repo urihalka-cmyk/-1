@@ -37,7 +37,7 @@
 
   var pro = false;
   var activeTab = "fuel";
-  var STATE_VER = 3;
+  var STATE_VER = 4;
 
   /* ================= formatting ================= */
   function fmtV(n) {
