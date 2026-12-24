@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://urihalka-cmyk.github.io/-1/hanoievcalc/sitemap.xml
