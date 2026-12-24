@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-page="index" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VATCalcKR — 2026년 2기 부가가치세 확정신고 계산기 (2027-01-25 마감)</title>
+<meta name="description" content="2027년 1월 25일(월) 마감인 2026년 2기 부가가치세 확정신고 무료 계산기: 일반과세(10%), 간이과세(업종별 부가가치율 15~40%), 매입세액 공제, 신용카드 발행세액공제 1.3%(연 1,000만원 한도, 법률 제22149호로 2027-12-31까지 연장), 전자세금계산서 발급세액공제, 10월 예정고지 차감, 가산세 계산기와 D-day. 가입 없이 브라우저에서 바로 계산.">
+<meta name="keywords" content="부가가치세 확정신고, 2027년 1월 25일, 부가세 계산기, 간이과세, 일반과세, 신용카드 발행세액공제, 예정고지, 매입세액, 전자세금계산서, 부가세 신고 기한, VATCalcKR, Korea VAT calculator">
+<meta name="author" content="VATCalcKR">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/vatcalckr/ko/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/vatcalckr/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/vatcalckr/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/vatcalckr/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/vatcalckr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VATCalcKR">
+<meta property="og:title" content="VATCalcKR — 2026년 2기 부가가치세 확정신고 계산기 (2027-01-25 마감)">
+<meta property="og:description" content="2027년 1월 25일(월) 마감인 2026년 2기 부가가치세 확정신고 무료 계산기: 일반과세(10%), 간이과세(업종별 부가가치율 15~40%), 매입세액 공제, 신용카드 발행세액공제 1.3%(연 1,000만원 한도, 법률 제22149호로 2027-12-31까지 연장), 전자세금계산서 발급세액공제, 10월 예정고지 차감, 가산세 계산기와 D-day. 가입 없이 브라우저에서 바로 계산.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/vatcalckr/ko/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/vatcalckr/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VATCalcKR — 2026년 2기 부가가치세 확정신고 계산기 (2027-01-25 마감)">
+<meta name="twitter:description" content="2027년 1월 25일(월) 마감인 2026년 2기 부가가치세 확정신고 무료 계산기: 일반과세(10%), 간이과세(업종별 부가가치율 15~40%), 매입세액 공제, 신용카드 발행세액공제 1.3%(연 1,000만원 한도, 법률 제22149호로 2027-12-31까지 연장), 전자세금계산서 발급세액공제, 10월 예정고지 차감, 가산세 계산기와 D-day. 가입 없이 브라우저에서 바로 계산.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/vatcalckr/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261224a">
+<script>(function(){try{var t=localStorage.getItem("vc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "VATCalcKR", "url": "https://urihalka-cmyk.github.io/-1/vatcalckr/ko/", "description": "2027년 1월 25일(월) 마감인 2026년 2기 부가가치세 확정신고 무료 계산기: 일반과세(10%), 간이과세(업종별 부가가치율 15~40%), 매입세액 공제, 신용카드 발행세액공제 1.3%(연 1,000만원 한도, 법률 제22149호로 2027-12-31까지 연장), 전자세금계산서 발급세액공제, 10월 예정고지 차감, 가산세 계산기와 D-day. 가입 없이 브라우저에서 바로 계산.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "VATCalcKR", "url": "https://urihalka-cmyk.github.io/-1/vatcalckr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2026년 2기 부가가치세 신고 기한은 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2027년 1월 25일(월)입니다 — 개인 일반과세(7~12월), 법인(10~12월 또는 예정고지 법인은 7~12월), 간이과세(2026년 연간) 모두 같은 날까지입니다."}}, {"@type": "Question", "name": "일반과세와 간이과세는 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "일반과세는 매출세액 10%에서 공제 가능한 매입세액을 모두 뺍니다. 간이과세는 공급대가 × 업종별 부가가치율(15~40%) × 10%에서 매입 공급대가의 0.5%만 공제합니다. 유형은 직전연도 공급대가로 정해집니다(1억 400만원 미만 → 간이, 부동산임대업은 4,800만원)."}}, {"@type": "Question", "name": "신용카드 발행세액공제는 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "카드전표·현금영수증·앱결제 금액의 1.3%, 연 1,000만원 한도입니다. 주로 소비자에게 공급하는 개인사업자(직전연도 공급가액 10억원 이하)가 대상이며, 법률 제22149호(2026-12-22 공포)로 우대율이 2027년 12월 31일까지 연장됐습니다."}}, {"@type": "Question", "name": "10월 예정고지가 1월 세금을 줄여 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 개인사업자와 소규모 법인은 직전 과세기간 납부세액의 50%를 10월에 고지받아 내고(50만원 미만은 미고지), 확정신고 때 기납부세액으로 차감합니다."}}, {"@type": "Question", "name": "기한을 넘기면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "무신고가산세 20%(부정 40%)와 납부지연가산세 1일 0.022%가 붙습니다. 기한 후 1개월 이내 자진신고하면 50%, 3개월 30%, 6개월 20% 감면됩니다."}}, {"@type": "Question", "name": "부가세도 분납할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요 — 부가가치세는 법정 분납 제도가 없습니다. 사유가 있으면 납부기한 만료 3일 전까지 납부기한 연장(최대 9개월)을 신청해야 합니다."}}, {"@type": "Question", "name": "이 계산기는 공식인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. VATCalcKR은 2026년 12월 24일 기준 부가가치세법에 맞춘 독립 도구입니다. 신고 전 홈택스나 세무사로 확인하세요."}}, {"@type": "Question", "name": "입력한 숫자가 밖으로 나가나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 계산은 브라우저에서 하고 localStorage에만 저장합니다."}}]}</script>
+<script src="../assets/js/config.js?v=20261224a"></script>
+<script src="../assets/js/i18n.js?v=20261224a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">2026년 2기 부가가치세 확정신고·납부 마감 2027년 1월 25일(월) — 개인 일반 7~12월 · 간이 2026년 연간, 10월 예정고지 차감 후. <a href="guide.html">2027 신고 가이드 보기 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">VATCalcKR</span>
+      <small>한국 부가가치세 확정신고 · 2027-01-25 마감</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">계산기</a><a href="guide.html">2027 가이드</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="index.html" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="../vi/index.html" hreflang="vi" lang="vi">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>저장함</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">마감 2027-01-25 (월)</span><span class="pill">일반 10% · 간이 부가가치율 15~40%</span><span class="pill">카드세액공제 1.3% · 연 1,000만원 (2027-12-31까지)</span><span class="pill">가입 없음 · 브라우저에서만 계산</span></div>
+    <h1>2026년 2기 부가가치세 확정신고, <span class="accent">얼마를 낼까요?</span></h1>
+    <p class="lead">7~12월 매출, 매입세금계산서, 카드·현금영수증 매출, 10월 예정고지 납부세액을 넣으면 VATCalcKR이 2026년 2기 부가가치세 신고서를 순서대로 계산합니다 — 매출세액 → 매입세액 → 신용카드 발행세액공제·전자세금계산서 발급세액공제 → 예정고지 차감 → 최종 납부(환급)세액. 간이과세자 계산과 가산세 계산기도 같은 화면에 있습니다.</p>
+    <div class="hero-stats"><span>확정신고·납부 기한 2027-01-25 (월) · 개인 일반 7~12월 · 간이 2026년 연간</span><span>일반과세 10% · 간이과세 업종별 부가가치율 15~40% · 공급대가 4,800만원 미만 납부면제</span><span>신용카드 발행세액공제 1.3% · 연 1,000만원 한도 (법률 제22149호로 2027-12-31까지 연장)</span><span>10월 예정고지 50% 차감 · 전자세금계산서 건당 200원 (연 100만원) · 납부지연 0.022%/일</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">계산기 열기</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">2027 가이드·근거</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card payroll" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>2026년 2기 부가가치세 확정신고 계산기 — 일반 · 간이 · 카드공제 · 가산세</h2><p>탭 4개, 한 페이지. 모든 계산은 브라우저에서만 실행되고 서버로 아무것도 전송하지 않습니다.</p></div>
+        <div class="cur-pick"><span class="pill pill-light">₩ · KRW</span></div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="gen" role="tab" aria-selected="true">① 일반과세</button>
+        <button type="button" class="out-tab" data-tab="sim" role="tab" aria-selected="false">② 간이과세</button>
+        <button type="button" class="out-tab" data-tab="card" role="tab" aria-selected="false">③ 카드세액공제</button>
+        <button type="button" class="out-tab" data-tab="deadline" role="tab" aria-selected="false">④ 일정·가산세</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">요약 복사</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">인쇄 / PDF</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">4탭 전체 인쇄 (Pro)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Excel .xls (Pro)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">시나리오 저장</button>
+      </div>
+
+      <!-- ================= ① GENERAL TAXPAYER ================= -->
+      <div class="pane active" data-pane="gen">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">① 일반과세 — 2026년 2기 (7.1 ~ 12.31)</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">공급가액은 부가세 별도 금액으로 넣습니다. 카드·현금영수증 매출은 결제금액(부가세 포함)을 넣으면 공급가액으로 환산(÷ 1.1)됩니다.</p>
+            <h4 class="mini-h">업종별 빠른 프리셋</h4>
+            <div class="preset-grid" id="preset-grid"></div>
+            <div class="form-grid cols-2" style="margin-top:10px">
+              <div class="field"><label for="g-salesinv">과세 매출 공급가액 — 세금계산서 발급분</label><input id="g-salesinv" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">부가세 별도. 7~12월에 발급한 (전자)세금계산서 공급가액.</p></div>
+              <div class="field"><label for="g-salescard">카드·현금영수증·앱결제 매출 (결제금액)</label><input id="g-salescard" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">부가세 포함 — 고객이 결제한 금액. 공급가액 = ÷ 1.1.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="g-saleszero">영세율 매출 (0%) 공급가액</label><input id="g-saleszero" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">수출 등. 매출세액은 0이지만 신고서에 공급가액을 적습니다.</p></div>
+              <div class="field"><label for="g-salesexempt">면세 매출 (참고)</label><input id="g-salesexempt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">부가세 과세표준에 들어가지 않습니다 — 매출 구성 참고용.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="g-purchtax">매입세금계산서 매입세액</label><input id="g-purchtax" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">7~12월에 수취한 매입세금계산서(전자세금계산서 포함)의 부가세액 합계.</p></div>
+              <div class="field"><label for="g-purchother">기타 공제 매입세액</label><input id="g-purchother" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">수입세금계산서, 부가세가 분리된 사업용 신용카드매출전표(수령명세서 제출), 의제매입세액 등.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="g-etaxcount">전자세금계산서 발급 건수</label><input id="g-etaxcount" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">건당 200원, 연 100만원 한도 · 직전연도 공급가액 3억원 미만 개인사업자.</p></div>
+              <div class="field"><label for="g-prepaid">10월 예정고지 납부세액</label><input id="g-prepaid" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">직전 과세기간 납부세액의 50% — 50만원 미만은 고지되지 않습니다.</p></div>
+            </div>
+            <div class="field"><label for="g-cardprev">2026년 1기(1~6월)에 이미 공제받은 카드세액공제</label><input id="g-cardprev" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">연간 한도(1,000만원) 잔여분 계산용.</p></div>
+            <div style="display:grid;gap:8px;margin-top:6px">
+              <label class="check-row"><input type="checkbox" id="g-eligible" ><span>소비자 상대 업종 (소매·음식점·숙박 등) — 카드 발행세액공제 대상</span></label>
+              <label class="check-row"><input type="checkbox" id="g-over1b" ><span>직전연도 공급가액 10억원 초과 — 카드세액공제 제외</span></label>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>① 일반과세</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">확정신고 납부세액 (2026년 2기)</span><span class="res-big" id="res-gen">—</span></div>
+              </div>
+              <p class="calc-note">매출세액 − 매입세액 − 공제세액 − 10월 예정고지</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>매출세액 (과세 매출 공급가액 × 10%)</td><td class="num" id="g-salestax">—</td></tr>
+                  <tr><td>매입세액 (매입세금계산서 + 기타)</td><td class="num" id="g-purch">—</td></tr>
+                  <tr><td><strong>차가감 납부세액</strong></td><td class="num"><strong id="g-diff">—</strong></td></tr>
+                  <tr><td>신용카드 발행세액공제</td><td class="num" id="g-cardcredit">—</td></tr>
+                  <tr><td>전자세금계산서 발급세액공제</td><td class="num" id="g-etaxcredit">—</td></tr>
+                  <tr><td>공제세액 합계</td><td class="num" id="g-credittotal">—</td></tr>
+                  <tr><td>공제 후 납부세액</td><td class="num" id="g-aftercredit">—</td></tr>
+                  <tr><td>10월 예정고지 납부세액 차감</td><td class="num" id="g-prepaidrow">—</td></tr>
+                  <tr><td><strong>확정신고 납부(환급)세액</strong></td><td class="num"><strong id="g-final">—</strong></td></tr>
+                  <tr><td>카드매출 공급가액 환산액</td><td class="num" id="g-cardsupply">—</td></tr>
+                  <tr><td>총 공급가액 대비 실효세율</td><td class="num" id="g-effrate">—</td></tr>
+                </tbody>
+              </table>
+              <div id="gen-advice"></div>
+              <h4 class="mini-h">일반과세 vs 간이과세 — 매출 구간별 예상세액 비교 (Pro)</h4>
+              <p class="calc-note">①·②탭의 매입세액 비율과 카드 비중을 그대로 쓴 추정치이며, 간이는 ②탭의 업종 부가가치율을 씁니다. 참고용 — 유형은 직전연도 공급대가로 법에서 정합니다.</p>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>연간 매출 공급가액</th><th style="text-align:right">일반과세</th><th style="text-align:right">간이과세</th><th style="text-align:right">차이 (간이 − 일반)</th></tr></thead>
+                  <tbody id="cmp-body"></tbody>
+                </table>
+              </div>
+              <div id="cmp-locked"></div>
+              <p class="calc-note">간이과세자는 직전연도 공급대가가 1억 400만원 미만인 개인사업자입니다(부동산임대업·과세유흥장소는 4,800만원).</p>
+              <p class="calc-note">무료 계산기는 브라우저에서 전부 실행됩니다. Pro($12, 1회)는 인쇄 워터마크 제거, Excel 6시트 내보내기, 시나리오 저장, 일반 vs 간이 비교표, 추가 프리셋을 엽니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② SIMPLIFIED TAXPAYER ================= -->
+      <div class="pane" data-pane="sim">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">② 간이과세 — 2026년 연간 (1.1 ~ 12.31)</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">공급대가는 부가세를 포함한 금액입니다. 세액 = 공급대가 × 업종 부가가치율 × 10% − 매입 공제(0.5%) − 세액공제 − 7월 예정부과.</p>
+            <div class="field"><label for="s-industry">업종 (부가가치율)</label>
+              <select id="s-industry"><option value="retail">소매업 · 재생용 재료수집·판매업 · 음식점업 · 15%</option><option value="mfg">제조업 · 농업·임업·어업 · 소화물 전문 운송업 · 20%</option><option value="lodging">숙박업 · 25%</option><option value="construct">건설업 · 운수·창고업(소화물 전문 운송업 제외) · 정보통신업 · 30%</option><option value="finance">금융·보험 관련 서비스업 · 전문·과학·기술서비스업(인물사진·행사영상 촬영업 제외) · 사업시설관리·사업지원·임대서비스업 · 부동산 관련 서비스업 · 부동산임대업 · 40%</option><option value="other">그 밖의 서비스업 · 30%</option></select>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="s-supply">연간 공급대가 합계 (부가세 포함)</label><input id="s-supply" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">2026-01-01 ~ 12-31. 세금계산서 + 영수증 + 카드 매출 모두 포함.</p></div>
+              <div class="field"><label for="s-purchase">매입 공급대가 (세금계산서·카드전표 수취분)</label><input id="s-purchase" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">부가세 포함 · × 0.5% 매입 공제 (매입처별 세금계산서합계표 제출).</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="s-card">카드·현금영수증 매출 (결제금액)</label><input id="s-card" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">부가세 포함.</p></div>
+              <div class="field"><label for="s-etaxcount">전자세금계산서 발급 건수</label><input id="s-etaxcount" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">건당 200원, 연 100만원 한도 — 세금계산서를 발급하는 간이과세자.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="s-prepaid">7월 예정부과·예정신고 기납부세액</label><input id="s-prepaid" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">직전 연도 납부세액의 50%를 7월에 고지 — 확정신고 때 차감.</p></div>
+              <div class="field"><label for="s-cardprev">1기(1~6월) 카드세액공제 기공제액</label><input id="s-cardprev" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""></div>
+            </div>
+            <label class="check-row"><input type="checkbox" id="s-eligible" ><span>소비자 상대 업종, 또는 직전연도 공급대가 4,800만원 미만·신규 — 카드세액공제 대상</span></label>
+            <h4 class="mini-h">업종별 부가가치율 (부가가치세법 시행령 제111조 ②)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>업종</th><th style="text-align:right">부가가치율</th><th style="text-align:right">공급대가 대비 실효세율</th></tr></thead>
+                <tbody id="ind-body"></tbody>
+              </table>
+            </div>
+            <p class="calc-note">간이과세 세액 = 공급대가 × 부가가치율 × 10%. 공급대가 대비 실효세율은 1.5%~4%입니다.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>② 간이과세</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">확정신고 납부세액 (간이, 2026)</span><span class="res-big" id="res-sim">—</span></div>
+              </div>
+              <p class="calc-note">공급대가 × 부가가치율 × 10% − 매입 공제(0.5%) − 세액공제 − 7월 예정부과</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>과세표준 — 연간 공급대가</td><td class="num" id="s-base">—</td></tr>
+                  <tr><td>부가가치율 (업종)</td><td class="num" id="s-rate">—</td></tr>
+                  <tr><td>공제 전 납부세액 (공급대가 × 부가가치율 × 10%)</td><td class="num" id="s-taxgross">—</td></tr>
+                  <tr><td>매입세액 공제 (× 0.5%)</td><td class="num" id="s-purchcredit">—</td></tr>
+                  <tr><td>신용카드 발행세액공제</td><td class="num" id="s-cardcredit">—</td></tr>
+                  <tr><td>전자세금계산서 발급세액공제</td><td class="num" id="s-etaxcredit">—</td></tr>
+                  <tr><td>공제세액 합계</td><td class="num" id="s-credittotal">—</td></tr>
+                  <tr><td>공제 후 납부세액</td><td class="num" id="s-aftercredit">—</td></tr>
+                  <tr><td>7월 예정부과 기납부 차감</td><td class="num" id="s-prepaidrow">—</td></tr>
+                  <tr><td><strong>확정신고 납부(환급)세액</strong></td><td class="num"><strong id="s-final">—</strong></td></tr>
+                  <tr><td>납부의무 면제 (공급대가 4,800만원 미만)</td><td class="num" id="s-exempt">—</td></tr>
+                </tbody>
+              </table>
+              <div id="sim-advice"></div>
+              <p class="calc-note">무료 계산기는 브라우저에서 전부 실행됩니다. Pro($12, 1회)는 인쇄 워터마크 제거, Excel 6시트 내보내기, 시나리오 저장, 일반 vs 간이 비교표, 추가 프리셋을 엽니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ③ CARD CREDIT ================= -->
+      <div class="pane" data-pane="card">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">③ 신용카드·현금영수증 발행세액공제</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">주로 소비자에게 파는 개인사업자가 카드·현금영수증 결제액의 1.3%를 세액공제받습니다 — 연 1,000만원 한도(법률 제22149호로 2027-12-31까지 연장).</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="c-type">사업자 유형</label><select id="c-type"><option value="general">일반과세자 (개인)</option><option value="simplified">간이과세자</option></select></div>
+              <div class="field"><label for="c-prevsales">직전연도 공급가액 합계</label><input id="c-prevsales" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">10억원 초과 → 공제 제외 (시행령 제88조 ③).</p></div>
+            </div>
+            <div class="field"><label for="c-cardsales">카드·현금영수증·앱결제 매출 (발급·결제금액)</label><input id="c-cardsales" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">부가세 포함 — 발급금액 또는 결제금액.</p></div>
+            <div class="field"><label for="c-prevcredit">1기(1~6월)에 이미 공제받은 금액</label><input id="c-prevcredit" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">연간 한도 1,000만원 − 이 금액 = 남은 한도.</p></div>
+            <label class="check-row"><input type="checkbox" id="c-eligible" ><span>소비자 상대 업종 (소매·음식점·숙박·미용·여객운송 등)</span></label>
+            <p class="field-hint">시행령 제73조 업종 — 주로 사업자가 아닌 자에게 공급.</p>
+            <h4 class="mini-h">자격 체크리스트</h4>
+            <ul class="pro-feature-list" style="margin:6px 0 10px"><li>개인사업자 (법인 아님)</li><li>주로 소비자에게 공급 (시행령 제73조 업종)</li><li>직전연도 공급가액 10억원 이하</li><li>세금계산서 발급 시기에 카드전표·현금영수증 발급</li></ul>
+            <h4 class="mini-h">카드 매출 구간별 공제액 (연간 · 1.3% · 한도 1,000만원)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>연간 카드 매출</th><th style="text-align:right">1.3% 공제 (한도 1,000만원)</th><th style="text-align:right">1% 기준 (한도 500만원)</th></tr></thead>
+                <tbody id="ct-body"></tbody>
+              </table>
+            </div>
+            <p class="calc-note">2028년 1월 1일부터는 다시 연장되지 않는 한 1%·한도 500만원이 기준입니다.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>③ 카드세액공제</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">예상 카드 발행세액공제</span><span class="res-big" id="res-card">—</span></div>
+              </div>
+              <p class="calc-note">결제금액 × 1.3%, 연간 한도 내</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>적용 공제율</td><td class="num" id="c-rate">—</td></tr>
+                  <tr><td>연간 한도</td><td class="num" id="c-cap">—</td></tr>
+                  <tr><td>한도 적용 전 공제액 (× 1.3%)</td><td class="num" id="c-gross">—</td></tr>
+                  <tr><td>남은 연간 한도</td><td class="num" id="c-remaincap">—</td></tr>
+                  <tr><td><strong>최종 공제액</strong></td><td class="num"><strong id="c-credit">—</strong></td></tr>
+                  <tr><td>한도 초과로 못 받는 금액</td><td class="num" id="c-caplost">—</td></tr>
+                  <tr><td>1.3% 우대로 더 받는 금액 (1% 대비)</td><td class="num" id="c-prefextra">—</td></tr>
+                  <tr><td>1%·한도 500만원 기준 (2027년 이후)</td><td class="num" id="c-basecredit">—</td></tr>
+                  <tr><td>자격 판정</td><td class="num" id="c-eligible-row">—</td></tr>
+                </tbody>
+              </table>
+              <div id="card-advice"></div>
+              <p class="calc-note">무료 계산기는 브라우저에서 전부 실행됩니다. Pro($12, 1회)는 인쇄 워터마크 제거, Excel 6시트 내보내기, 시나리오 저장, 일반 vs 간이 비교표, 추가 프리셋을 엽니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ DEADLINE & PENALTY ================= -->
+      <div class="pane" data-pane="deadline">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">④ 2027 일정·가산세·예정고지</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">D-day는 기기 날짜를 기준으로 계산합니다.</p>
+            <table class="breakdown summary-table">
+              <tbody>
+                <tr><td>2026년 2기 확정신고·납부</td><td class="num" id="cd-final">—</td></tr>
+                <tr><td>2027년 1기 예정신고 (법인)</td><td class="num" id="cd-p1">—</td></tr>
+                <tr><td>2027년 1기 확정신고</td><td class="num" id="cd-final1">—</td></tr>
+                <tr><td>카드 1.3%·전자세금계산서 공제 적용기한</td><td class="num" id="cd-until">—</td></tr>
+              </tbody>
+            </table>
+            <h4 class="mini-h">2027년 부가가치세 일정</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>날짜</th><th>내용</th></tr></thead>
+                <tbody id="sched-body"></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">가산세 계산기</h4>
+            <p class="field-hint" style="margin:-4px 0 8px">늦게 신고하거나 적게 신고한 경우. 지연일수는 납부기한 다음 날부터 셉니다.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-tax">미납·과소납부 세액</label><input id="p-tax" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">기한 안에 냈어야 할 세액.</p></div>
+              <div class="field"><label for="p-days">지연일수</label><input id="p-days" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">납부기한 다음 날부터 납부일(또는 신고일)까지.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-type">상황</label><select id="p-type"><option value="late">기한 내 신고, 납부만 지연</option><option value="nofile">무신고 → 기한후신고</option><option value="under">과소신고 (세액을 적게 신고)</option></select></div>
+              <div class="field"><label for="p-vol">기한후신고 자진 감면</label><select id="p-vol"><option value="none">해당 없음</option><option value="m1">1개월 이내 — 50% 감면</option><option value="m3">3개월 이내 — 30% 감면</option><option value="m6">6개월 이내 — 20% 감면</option></select></div>
+            </div>
+            <h4 class="mini-h">10월 예정고지 확인</h4>
+            <p class="field-hint" style="margin:-4px 0 8px">직전 과세기간 납부세액의 50%를 10월에 고지하고 확정신고 때 차감합니다 (50만원 미만은 미고지).</p>
+            <div class="field"><label for="a-lasttax">직전 과세기간 납부세액</label><input id="a-lasttax" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">개인사업자와 직전 과세기간 공급가액 1억 5천만원 미만 법인이 대상입니다.</p></div>
+            <div class="callout warn-callout" style="margin-top:8px">부가가치세는 법정 분납(분할납부) 제도가 없습니다. 자금이 부족하면 납부기한 만료 3일 전까지 납부기한 연장을 신청하세요 — 사유가 있으면 최대 9개월.</div><div class="callout warn-callout" style="margin-top:8px">기한후신고 감면: 1개월 이내 50% · 3개월 이내 30% · 6개월 이내 20%. 수정신고: 1개월 이내 90% · 3개월 75% · 6개월 50%.</div><div class="callout warn-callout" style="margin-top:8px">무신고 상태로 두면 세무서가 매입세액을 인정하지 않고 결정합니다. 낼 돈이 없어도 신고는 먼저 하세요.</div>
+            <h4 class="mini-h">신고 준비 체크리스트 (10단계)</h4>
+            <ol class="reset-steps" id="chkdl-list"><li>홈택스 신고도움서비스에서 7~12월 매출·매입 자료 내려받기 (간이는 1~12월).</li><li>매입세금계산서가 내 사업자번호로 발급됐는지 확인하고 매입처별 세금계산서합계표 만들기.</li><li>불공제 매입세액 빼기: 접대비(기업업무추진비), 비영업용 소형승용차, 면세사업 관련, 사업자등록 전 매입.</li><li>10월 예정고지 고지서 확인 후 기납부세액으로 넣기.</li><li>카드·현금영수증·앱결제 매출 합산 (부가세 포함 → 공급가액 환산).</li><li>카드 발행세액공제 계산 (1.3%, 연 1,000만원 한도 − 1기 공제) 후 신청서 첨부.</li><li>2026년 전자세금계산서 발급 건수 세기 (건당 200원, 연 100만원 한도) 후 공제신고서 첨부.</li><li>영세율(수출)·면세 매출은 따로 적기.</li><li>홈택스에서 신고서 검토 → 제출 → 2027-01-25 (월)까지 납부 (카드납부·계좌이체).</li><li>신고서·세금계산서합계표·증빙을 5년간 보관.</li></ol>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>④ 일정·가산세</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">예상 가산세 합계</span><span class="res-big" id="res-pen">—</span></div>
+              </div>
+              <p class="calc-note">신고불성실가산세 + 납부지연가산세</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>무신고·과소신고 가산세</td><td class="num" id="p-main">—</td></tr>
+                  <tr><td>납부지연가산세 (1일 0.022%)</td><td class="num" id="p-late">—</td></tr>
+                  <tr><td><strong>가산세 합계</strong></td><td class="num"><strong id="p-total">—</strong></td></tr>
+                </tbody>
+              </table>
+              <div id="pen-advice"></div>
+              <h4 class="mini-h">10월 예정고지 확인</h4>
+              <table class="breakdown summary-table">
+                <tbody>
+                  <tr><td>10월 예정고지액 (× 50%)</td><td class="num" id="a-prepaid">—</td></tr>
+                  <tr><td><strong>1월 확정신고 때 내는 금액 (나머지 50%)</strong></td><td class="num"><strong id="a-jan">—</strong></td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note">고지금액이 50만원 미만이면 징수하지 않습니다.</p>
+              <p class="calc-note">무료 계산기는 브라우저에서 전부 실행됩니다. Pro($12, 1회)는 인쇄 워터마크 제거, Excel 6시트 내보내기, 시나리오 저장, 일반 vs 간이 비교표, 추가 프리셋을 엽니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>사용 방법</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>7~12월(또는 연간) 숫자 입력</h3><p>매출, 매입세금계산서, 카드 매출, 10월 예정고지.</p></div><div class="card step-card"><div class="step-num">2</div><h3>신고서 순서대로 확인</h3><p>매출세액 → 매입세액 → 공제세액 → 예정고지 → 최종 납부세액.</p></div><div class="card step-card"><div class="step-num">3</div><h3>카드공제·가산세 점검</h3><p>1.3% 공제와 1,000만원 한도, 무신고·납부지연 가산세.</p></div><div class="card step-card"><div class="step-num">4</div><h3>저장·인쇄·내보내기</h3><p>Pro는 워터마크 제거, Excel 6시트, 시나리오 저장을 엽니다.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">VATCalcKR Pro — 2027년 1월 부가세 신고 키트 ($12, 1회)</h2>
+        <p>2027년 1월 25일 마감에 바로 쓰는 키트: 수식이 살아 있는 Excel 워크북, 한·영·베 가이드 PDF, 신고 체크리스트, AI 프롬프트 30개, 계산 해설.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>Excel 워크북 — Start_Here · VAT_General · VAT_Simplified · Card_Credit · Penalty_Deadline · Inputs(수식 포함)</li><li>40행 매입·카드매출 명부 (합계·공제 점검 자동)</li><li>가이드 PDF — English · 한국어 · Tiếng Việt (인쇄용)</li><li>12단계 신고 체크리스트와 2026~2027 세율·기준·일정 레퍼런스</li><li>AI 프롬프트 30개 (EN 20 · KO 5 · VI 5) — 숫자 점검·독촉 문구 작성</li><li>웹앱의 일반 vs 간이 비교표와 추가 프리셋 해제</li></ul>
+        <p class="field-hint">$12 1회 결제 — 구독 없음. 구매하면 받는 Gumroad 라이선스 키로 웹앱 Pro도 열립니다.</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">키트 받기 — $12</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>자주 묻는 질문</h2></div>
+    <div class="faq"><details><summary>2026년 2기 부가가치세 신고 기한은 언제인가요?</summary><p>2027년 1월 25일(월)입니다 — 개인 일반과세(7~12월), 법인(10~12월 또는 예정고지 법인은 7~12월), 간이과세(2026년 연간) 모두 같은 날까지입니다.</p></details><details><summary>일반과세와 간이과세는 무엇이 다른가요?</summary><p>일반과세는 매출세액 10%에서 공제 가능한 매입세액을 모두 뺍니다. 간이과세는 공급대가 × 업종별 부가가치율(15~40%) × 10%에서 매입 공급대가의 0.5%만 공제합니다. 유형은 직전연도 공급대가로 정해집니다(1억 400만원 미만 → 간이, 부동산임대업은 4,800만원).</p></details><details><summary>신용카드 발행세액공제는 얼마인가요?</summary><p>카드전표·현금영수증·앱결제 금액의 1.3%, 연 1,000만원 한도입니다. 주로 소비자에게 공급하는 개인사업자(직전연도 공급가액 10억원 이하)가 대상이며, 법률 제22149호(2026-12-22 공포)로 우대율이 2027년 12월 31일까지 연장됐습니다.</p></details><details><summary>10월 예정고지가 1월 세금을 줄여 주나요?</summary><p>네. 개인사업자와 소규모 법인은 직전 과세기간 납부세액의 50%를 10월에 고지받아 내고(50만원 미만은 미고지), 확정신고 때 기납부세액으로 차감합니다.</p></details><details><summary>기한을 넘기면 어떻게 되나요?</summary><p>무신고가산세 20%(부정 40%)와 납부지연가산세 1일 0.022%가 붙습니다. 기한 후 1개월 이내 자진신고하면 50%, 3개월 30%, 6개월 20% 감면됩니다.</p></details><details><summary>부가세도 분납할 수 있나요?</summary><p>아니요 — 부가가치세는 법정 분납 제도가 없습니다. 사유가 있으면 납부기한 만료 3일 전까지 납부기한 연장(최대 9개월)을 신청해야 합니다.</p></details><details><summary>이 계산기는 공식인가요?</summary><p>아닙니다. VATCalcKR은 2026년 12월 24일 기준 부가가치세법에 맞춘 독립 도구입니다. 신고 전 홈택스나 세무사로 확인하세요.</p></details><details><summary>입력한 숫자가 밖으로 나가나요?</summary><p>아니요. 모든 계산은 브라우저에서 하고 localStorage에만 저장합니다.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>VATCalcKR</strong><p>한국 부가가치세 신고 계산기 · 독립 도구</p></div>
+      </div>
+      <div>
+        <h4>도구</h4>
+        <ul>
+          <li><a href="index.html">계산기</a></li>
+          <li><a href="guide.html">2027 가이드</a></li>
+          <li><a href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">Gumroad에서 VATCalcKR Pro 받기</a></li>
+          <li><a href="../../index.html">VietTradeCalc ↗</a></li><li><a href="../../tradedocgen/ko/">TradeDocGen ↗</a></li><li><a href="../../vietpayrollcalc/ko/">VietPayrollCalc ↗</a></li><li><a href="../../2027reset/ko/">2027 Reset Planner ↗</a></li><li><a href="../../vietquotegen/ko/">VietQuoteGen ↗</a></li><li><a href="../../tripbudgetgen/ko/">TripBudgetGen ↗</a></li><li><a href="../../menucostcalc/ko/">MenuCostCalc ↗</a></li><li><a href="../../yearendtaxcalc/ko/">YearEndTaxCalc ↗</a></li><li><a href="../../vietsellercalc/ko/">VietSellerCalc ↗</a></li><li><a href="../../severancecalc/ko/">SeveranceCalc ↗</a></li><li><a href="../../hanoievcalc/ko/">HanoiEVCalc ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>법적 고지</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">Gumroad에서 VATCalcKR Pro 받기</a></li>
+          <li><a href="guide.html">2027 신고 가이드</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Gumroad 스토어</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">정보 제공용 도구이며 세무 자문이 아닙니다. 수치는 2026-12-24 기준 부가가치세법(법률 제21065호·제22149호)에 따랐습니다. 신고 전 홈택스 또는 세무사로 확인하세요.</p>
+    <p class="disclaimer">문의·맞춤 요청: X @seominsu33 DM.</p>
+    <p class="copyright">© 2026 VATCalcKR · 2026년 2기 부가가치세 확정신고 · 마감 2027-01-25</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">VATCalcKR Pro</span>
+    <h2 id="pro-modal-title">Pro 신고 키트 열기</h2>
+    <p class="modal-lead">2027년 1월 25일 마감에 필요한 것을 한 번에 — $12 1회.</p>
+    <ul class="pro-feature-list"><li>워터마크 없는 인쇄 / PDF (현재 탭 또는 4탭 전체)</li><li>Excel 내보내기 (.xls, 6시트) — 계산값과 입력값 포함</li><li>시나리오 40개 저장·불러오기</li><li>일반과세 vs 간이과세 비교표 (매출 4구간)</li><li>추가 프리셋: 카드 비중 높은 온라인 쇼핑몰</li><li>같은 라이선스 키로 Gumroad의 VATCalcKR Pro Kit 사용</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>이 브라우저에서 Pro가 활성화됐습니다.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">비활성화</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">1회 결제</small></div>
+        <div class="price-note">구독 없음 · 라이선스 키는 모든 기기에서 사용</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vatcalckr-pro?wanted=true" target="_blank" rel="noopener">VATCalcKR Pro 받기 — $12</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>라이선스 키가 있나요?</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="Gumroad 라이선스 키 붙여넣기" aria-label="라이선스 키가 있나요?">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">확인</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">키는 Gumroad 영수증과 상품의 라이선스 블록에 있습니다. 확인은 브라우저에서 api.gumroad.com으로 요청합니다.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">이 도구는 참고용이며 세무 자문이 아닙니다.</p>
+    <p class="field-hint" style="margin-top:6px">구매 후 맞춤 시트가 필요하면 X @seominsu33 DM.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">저장한 시나리오 (Pro)</h2>
+    <p class="modal-lead">현재 입력값을 이름 붙여 저장하세요 — 최대 40개.</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="시나리오 이름 (예: 2026 2기 — 소매 매장)" aria-label="시나리오 이름 (예: 2026 2기 — 소매 매장)">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">저장</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">아직 저장한 시나리오가 없습니다.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="../assets/js/app.js?v=20261224a"></script>
+</body>
+</html>
