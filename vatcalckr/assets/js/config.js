@@ -1,0 +1,1 @@
+window.VC_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/vatcalckr/", "proProductUrl": "https://halka2.gumroad.com/l/vatcalckr-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/vatcalckr-pro?wanted=true", "licenseProductId": "", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};

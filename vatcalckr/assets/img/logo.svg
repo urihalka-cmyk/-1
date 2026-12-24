@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="VATCalcKR">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c1d95"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#g)"/>
+  <path d="M20 14h24v31l-4-3-4 3-4-3-4 3-4-3-4 3z" fill="#ffffff"/>
+  <path d="M25 24h14M25 30h10" stroke="#4c1d95" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="45" cy="45" r="10" fill="#fbbf24"/>
+  <path d="M40.2 45l3.4 3.4L50 42" fill="none" stroke="#4c1d95" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

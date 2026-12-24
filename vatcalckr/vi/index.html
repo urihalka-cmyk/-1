@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="vi" data-lang="vi" data-page="index" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VATCalcKR — Máy tính quyết toán thuế GTGT Hàn Quốc kỳ 2/2026 (hạn 25/01/2027)</title>
+<meta name="description" content="Máy tính thuế GTGT Hàn Quốc miễn phí cho kỳ quyết toán 2/2026 (hạn thứ Hai 25/01/2027): người nộp thuế phương pháp khấu trừ (10%), phương pháp trực tiếp (tỷ lệ GTGT 15–40%), khấu trừ thuế đầu vào, khấu trừ phát hành hóa đơn thẻ 1.3% (tối đa 10 triệu won, gia hạn đến 31/12/2027), khấu trừ hóa đơn điện tử, trừ tiền tạm nộp tháng 10, tính phạt nộp muộn và đếm ngược hạn. Không cần đăng ký.">
+<meta name="keywords" content="부가가치세 확정신고, 2027년 1월 25일, 부가세 계산기, 간이과세, 일반과세, Hàn Quốc VAT 2026, thuế GTGT Hàn Quốc, quyết toán thuế GTGT 2026, máy tính thuế Hàn Quốc, VATCalcKR">
+<meta name="author" content="VATCalcKR">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/vatcalckr/vi/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/vatcalckr/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/vatcalckr/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/vatcalckr/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/vatcalckr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VATCalcKR">
+<meta property="og:title" content="VATCalcKR — Máy tính quyết toán thuế GTGT Hàn Quốc kỳ 2/2026 (hạn 25/01/2027)">
+<meta property="og:description" content="Máy tính thuế GTGT Hàn Quốc miễn phí cho kỳ quyết toán 2/2026 (hạn thứ Hai 25/01/2027): người nộp thuế phương pháp khấu trừ (10%), phương pháp trực tiếp (tỷ lệ GTGT 15–40%), khấu trừ thuế đầu vào, khấu trừ phát hành hóa đơn thẻ 1.3% (tối đa 10 triệu won, gia hạn đến 31/12/2027), khấu trừ hóa đơn điện tử, trừ tiền tạm nộp tháng 10, tính phạt nộp muộn và đếm ngược hạn. Không cần đăng ký.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/vatcalckr/vi/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/vatcalckr/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VATCalcKR — Máy tính quyết toán thuế GTGT Hàn Quốc kỳ 2/2026 (hạn 25/01/2027)">
+<meta name="twitter:description" content="Máy tính thuế GTGT Hàn Quốc miễn phí cho kỳ quyết toán 2/2026 (hạn thứ Hai 25/01/2027): người nộp thuế phương pháp khấu trừ (10%), phương pháp trực tiếp (tỷ lệ GTGT 15–40%), khấu trừ thuế đầu vào, khấu trừ phát hành hóa đơn thẻ 1.3% (tối đa 10 triệu won, gia hạn đến 31/12/2027), khấu trừ hóa đơn điện tử, trừ tiền tạm nộp tháng 10, tính phạt nộp muộn và đếm ngược hạn. Không cần đăng ký.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/vatcalckr/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261224a">
+<script>(function(){try{var t=localStorage.getItem("vc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "VATCalcKR", "url": "https://urihalka-cmyk.github.io/-1/vatcalckr/vi/", "description": "Máy tính thuế GTGT Hàn Quốc miễn phí cho kỳ quyết toán 2/2026 (hạn thứ Hai 25/01/2027): người nộp thuế phương pháp khấu trừ (10%), phương pháp trực tiếp (tỷ lệ GTGT 15–40%), khấu trừ thuế đầu vào, khấu trừ phát hành hóa đơn thẻ 1.3% (tối đa 10 triệu won, gia hạn đến 31/12/2027), khấu trừ hóa đơn điện tử, trừ tiền tạm nộp tháng 10, tính phạt nộp muộn và đếm ngược hạn. Không cần đăng ký.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "vi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "VATCalcKR", "url": "https://urihalka-cmyk.github.io/-1/vatcalckr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hạn quyết toán thuế GTGT kỳ 2/2026 là khi nào?", "acceptedAnswer": {"@type": "Answer", "text": "Thứ Hai 25/01/2027 cho tất cả — cá nhân khấu trừ (7–12), pháp nhân (10–12, hoặc 7–12 nếu tạm nộp), hộ trực tiếp (cả năm 2026)."}}, {"@type": "Question", "name": "Khấu trừ và trực tiếp khác nhau thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Khấu trừ nộp 10% thuế đầu ra trừ thuế đầu vào hợp lệ. Trực tiếp nộp doanh thu × tỷ lệ GTGT (15–40%) × 10% và chỉ khấu trừ 0,5% doanh thu mua vào. Loại hình do doanh thu năm trước quyết định (dưới 104 triệu won → trực tiếp; cho thuê bất động sản dưới 48 triệu won)."}}, {"@type": "Question", "name": "Khấu trừ phát hành hóa đơn thẻ là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "1,3% số tiền thanh toán (thẻ, biên lai tiền mặt, ví điện tử), tối đa 10 triệu won/năm, cho cá nhân chủ yếu bán cho người tiêu dùng có doanh thu năm trước ≤ 1 tỷ won. Luật 22149 gia hạn ưu đãi đến 31/12/2027."}}, {"@type": "Question", "name": "Tiền tạm nộp tháng 10 có trừ vào thuế tháng 1 không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Cá nhân và pháp nhân nhỏ được ra thông báo 50% thuế kỳ trước vào tháng 10 (dưới 500.000 won thì không), và được trừ khi quyết toán."}}, {"@type": "Question", "name": "Nộp muộn thì sao?", "acceptedAnswer": {"@type": "Answer", "text": "Phạt không kê khai 20% (gian lận 40%) cộng phạt nộp chậm 0,022%/ngày. Kê khai muộn tự nguyện được giảm 50% trong 1 tháng, 30% trong 3 tháng, 20% trong 6 tháng."}}, {"@type": "Question", "name": "Thuế GTGT có được trả góp không?", "acceptedAnswer": {"@type": "Answer", "text": "Không — thuế GTGT không có chế độ trả góp theo luật. Nếu có lý do, xin gia hạn nộp thuế (tối đa 9 tháng) ít nhất 3 ngày trước hạn."}}, {"@type": "Question", "name": "Máy tính này có phải công cụ chính thức không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. VATCalcKR là công cụ độc lập dựa trên Luật thuế GTGT tính đến 24/12/2026. Hãy đối chiếu trên Hometax hoặc với kế toán thuế trước khi nộp."}}, {"@type": "Question", "name": "Dữ liệu của tôi có bị gửi đi không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Mọi phép tính chạy trên trình duyệt và chỉ lưu trong localStorage."}}]}</script>
+<script src="../assets/js/config.js?v=20261224a"></script>
+<script src="../assets/js/i18n.js?v=20261224a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">Quyết toán thuế GTGT kỳ 2/2026 đến hạn thứ Hai 25/01/2027 — hộ cá thể phương pháp khấu trừ (7–12) và phương pháp trực tiếp (cả năm 2026); tiền tạm nộp tháng 10 được trừ. <a href="guide.html">Xem hướng dẫn 2027 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">VATCalcKR</span>
+      <small>Quyết toán thuế GTGT Hàn Quốc · hạn 25/01/2027</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">Máy tính</a><a href="guide.html">Hướng dẫn 2027</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="index.html" hreflang="vi" lang="vi" aria-current="true">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>Đã lưu</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">Hạn 25/01/2027 (thứ Hai)</span><span class="pill">Khấu trừ 10% · Trực tiếp 15–40%</span><span class="pill">Khấu trừ thẻ 1.3% · tối đa 10 triệu won đến 31/12/2027</span><span class="pill">Không đăng ký · chỉ trên trình duyệt</span></div>
+    <h1>Quyết toán thuế GTGT Hàn Quốc (kỳ 2/2026): <span class="accent">bạn phải nộp bao nhiêu?</span></h1>
+    <p class="lead">Nhập doanh số 6 tháng, hóa đơn đầu vào, doanh số thẻ và tiền tạm nộp tháng 10: VATCalcKR tính tờ khai GTGT kỳ 2/2026 theo từng dòng — thuế đầu ra, thuế đầu vào, khấu trừ phát hành hóa đơn thẻ, khấu trừ hóa đơn điện tử, trừ tiền tạm nộp và số cuối cùng phải nộp hoặc được hoàn. Có thẻ riêng cho hộ phương pháp trực tiếp và máy tính phạt nộp muộn.</p>
+    <div class="hero-stats"><span>Hạn quyết toán &amp; nộp thuế: 25/01/2027 (thứ Hai) · khấu trừ cá nhân 7–12 · trực tiếp cả năm 2026</span><span>Khấu trừ 10% · trực tiếp tỷ lệ GTGT 15–40% · doanh thu dưới 48 triệu won được miễn nộp</span><span>Khấu trừ phát hành hóa đơn thẻ 1.3% · tối đa 10 triệu won/năm (Luật 22149 gia hạn đến 31/12/2027)</span><span>Trừ tạm nộp tháng 10 (50%) · hóa đơn điện tử 200 won/cái (tối đa 1 triệu) · phạt chậm 0,022%/ngày</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">Mở máy tính</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">Hướng dẫn 2027 &amp; căn cứ</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card payroll" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>Máy tính quyết toán thuế GTGT kỳ 2/2026 — khấu trừ · trực tiếp · khấu trừ thẻ · phạt</h2><p>Bốn thẻ, một trang. Mọi thứ chạy trên trình duyệt của bạn — không gửi gì lên máy chủ.</p></div>
+        <div class="cur-pick"><span class="pill pill-light">₩ · KRW</span></div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="gen" role="tab" aria-selected="true">① Phương pháp khấu trừ</button>
+        <button type="button" class="out-tab" data-tab="sim" role="tab" aria-selected="false">② Phương pháp trực tiếp</button>
+        <button type="button" class="out-tab" data-tab="card" role="tab" aria-selected="false">③ Khấu trừ thẻ</button>
+        <button type="button" class="out-tab" data-tab="deadline" role="tab" aria-selected="false">④ Hạn &amp; tiền phạt</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">Sao chép tóm tắt</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">In / PDF</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">In cả 4 thẻ (Pro)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Excel .xls (Pro)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">Lưu kịch bản</button>
+      </div>
+
+      <!-- ================= ① GENERAL TAXPAYER ================= -->
+      <div class="pane active" data-pane="gen">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">① Phương pháp khấu trừ — kỳ 2/2026 (01/07 – 31/12)</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Nhập giá trị chưa VAT. Doanh số thẻ · tiền mặt nhập số tiền khách đã trả (gồm VAT) và tự quy đổi giá trị chưa thuế (÷ 1,1).</p>
+            <h4 class="mini-h">Mẫu ngành nhanh</h4>
+            <div class="preset-grid" id="preset-grid"></div>
+            <div class="form-grid cols-2" style="margin-top:10px">
+              <div class="field"><label for="g-salesinv">Doanh số chịu thuế — hóa đơn GTGT (giá chưa thuế)</label><input id="g-salesinv" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Chưa gồm VAT. Hóa đơn bạn xuất trong tháng 7–12.</p></div>
+              <div class="field"><label for="g-salescard">Doanh số thẻ · tiền mặt · ví điện tử (số tiền thanh toán)</label><input id="g-salescard" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Đã gồm VAT — số tiền khách trả. Giá chưa thuế = ÷ 1,1.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="g-saleszero">Doanh số thuế suất 0% — giá chưa thuế</label><input id="g-saleszero" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Hàng xuất khẩu… Thuế đầu ra 0 — vẫn kê giá trị trên tờ khai.</p></div>
+              <div class="field"><label for="g-salesexempt">Doanh số miễn thuế (tham khảo)</label><input id="g-salesexempt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Không tính vào cơ sở tính thuế — chỉ để tham khảo cơ cấu doanh thu.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="g-purchtax">Thuế GTGT đầu vào của hóa đơn mua hàng</label><input id="g-purchtax" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Tổng tiền VAT trên hóa đơn mua hàng tháng 7–12 (gồm hóa đơn điện tử).</p></div>
+              <div class="field"><label for="g-purchother">Thuế đầu vào được khấu trừ khác</label><input id="g-purchother" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Hóa đơn nhập khẩu, phiếu thẻ doanh nghiệp có VAT riêng (nộp bảng kê), thuế đầu vào ước tính…</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="g-etaxcount">Số hóa đơn điện tử đã phát hành</label><input id="g-etaxcount" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">200 won/hóa đơn, tối đa 1.000.000 won/năm · cá nhân có doanh thu năm trước dưới 300 triệu won.</p></div>
+              <div class="field"><label for="g-prepaid">Tiền tạm nộp tháng 10 (예정고지)</label><input id="g-prepaid" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">50% thuế kỳ trước — dưới 500.000 won thì không ra thông báo.</p></div>
+            </div>
+            <div class="field"><label for="g-cardprev">Khấu trừ thẻ đã nhận ở kỳ 1/2026 (tháng 1–6)</label><input id="g-cardprev" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Dùng để tính hạn mức năm còn lại (10.000.000 won).</p></div>
+            <div style="display:grid;gap:8px;margin-top:6px">
+              <label class="check-row"><input type="checkbox" id="g-eligible" ><span>Ngành bán cho người tiêu dùng cuối (bán lẻ, nhà hàng, khách sạn…) — đủ điều kiện khấu trừ thẻ</span></label>
+              <label class="check-row"><input type="checkbox" id="g-over1b" ><span>Doanh thu năm trước trên 1.000.000.000 won — không được khấu trừ thẻ</span></label>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>① Phương pháp khấu trừ</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Thuế GTGT phải nộp (kỳ 2/2026)</span><span class="res-big" id="res-gen">—</span></div>
+              </div>
+              <p class="calc-note">Thuế đầu ra − thuế đầu vào − khấu trừ − tạm nộp tháng 10</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Thuế đầu ra (doanh số chịu thuế × 10%)</td><td class="num" id="g-salestax">—</td></tr>
+                  <tr><td>Thuế đầu vào (hóa đơn mua + khác)</td><td class="num" id="g-purch">—</td></tr>
+                  <tr><td><strong>Thuế còn phải tính trước khấu trừ</strong></td><td class="num"><strong id="g-diff">—</strong></td></tr>
+                  <tr><td>Khấu trừ phát hành hóa đơn thẻ</td><td class="num" id="g-cardcredit">—</td></tr>
+                  <tr><td>Khấu trừ phát hành hóa đơn điện tử</td><td class="num" id="g-etaxcredit">—</td></tr>
+                  <tr><td>Tổng khấu trừ</td><td class="num" id="g-credittotal">—</td></tr>
+                  <tr><td>Thuế sau khấu trừ</td><td class="num" id="g-aftercredit">—</td></tr>
+                  <tr><td>Trừ tiền tạm nộp tháng 10</td><td class="num" id="g-prepaidrow">—</td></tr>
+                  <tr><td><strong>Thuế GTGT cuối cùng phải nộp (hoặc hoàn)</strong></td><td class="num"><strong id="g-final">—</strong></td></tr>
+                  <tr><td>Doanh số thẻ quy đổi giá chưa thuế</td><td class="num" id="g-cardsupply">—</td></tr>
+                  <tr><td>Tỷ lệ thuế hiệu dụng trên tổng doanh số</td><td class="num" id="g-effrate">—</td></tr>
+                </tbody>
+              </table>
+              <div id="gen-advice"></div>
+              <h4 class="mini-h">Khấu trừ vs trực tiếp — thuế ước tính theo mức doanh thu (Pro)</h4>
+              <p class="calc-note">Dùng cùng tỷ lệ thuế đầu vào và tỷ trọng thẻ của thẻ ① và ②; phương pháp trực tiếp dùng tỷ lệ ngành ở thẻ ②. Chỉ tham khảo — loại hình do luật quy định theo doanh thu năm trước.</p>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>Doanh số năm (chưa thuế)</th><th style="text-align:right">Phương pháp khấu trừ</th><th style="text-align:right">Phương pháp trực tiếp</th><th style="text-align:right">Chênh lệch (trực tiếp − khấu trừ)</th></tr></thead>
+                  <tbody id="cmp-body"></tbody>
+                </table>
+              </div>
+              <div id="cmp-locked"></div>
+              <p class="calc-note">Hộ phương pháp trực tiếp là cá nhân có doanh thu năm trước dưới 104.000.000 won (48.000.000 won với cho thuê bất động sản và giải trí chịu thuế).</p>
+              <p class="calc-note">Máy tính miễn phí chạy hoàn toàn trên trình duyệt. Pro (12 USD, trả một lần) bỏ chữ ký khi in, xuất Excel 6 sheet, lưu kịch bản, bảng so sánh khấu trừ và trực tiếp, thêm mẫu nhanh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② SIMPLIFIED TAXPAYER ================= -->
+      <div class="pane" data-pane="sim">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">② Phương pháp trực tiếp — cả năm 2026 (01/01 – 31/12)</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Doanh thu (공급대가) đã gồm VAT. Thuế = doanh thu × tỷ lệ GTGT × 10% − khấu trừ đầu vào (0,5%) − khấu trừ − tạm nộp tháng 7.</p>
+            <div class="field"><label for="s-industry">Ngành nghề (tỷ lệ GTGT)</label>
+              <select id="s-industry"><option value="retail">Bán lẻ · thu gom bán phế liệu · nhà hàng · 15%</option><option value="mfg">Sản xuất · nông lâm ngư nghiệp · chuyển phát bưu kiện · 20%</option><option value="lodging">Lưu trú (khách sạn, nhà nghỉ) · 25%</option><option value="construct">Xây dựng · vận tải kho bãi (trừ chuyển phát) · công nghệ thông tin · 30%</option><option value="finance">Tài chính bảo hiểm · dịch vụ chuyên môn khoa học kỹ thuật · quản lý cơ sở hạ tầng &amp; cho thuê · dịch vụ bất động sản &amp; cho thuê bất động sản · 40%</option><option value="other">Dịch vụ khác · 30%</option></select>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="s-supply">Tổng doanh thu năm (đã gồm VAT)</label><input id="s-supply" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">01/01 – 31/12/2026. Gồm hóa đơn + biên lai + doanh số thẻ.</p></div>
+              <div class="field"><label for="s-purchase">Doanh thu mua vào (hóa đơn · phiếu thẻ nhận được)</label><input id="s-purchase" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Đã gồm VAT · × 0,5% khấu trừ (nộp bảng kê hóa đơn mua hàng).</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="s-card">Doanh số thẻ · tiền mặt (số tiền thanh toán)</label><input id="s-card" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Đã gồm VAT.</p></div>
+              <div class="field"><label for="s-etaxcount">Số hóa đơn điện tử đã phát hành</label><input id="s-etaxcount" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">200 won/cái, tối đa 1.000.000 won — hộ trực tiếp có phát hành hóa đơn.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="s-prepaid">Tiền tạm nộp/tờ khai tháng 7 đã nộp</label><input id="s-prepaid" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">50% thuế năm trước ra thông báo tháng 7 — trừ khi quyết toán.</p></div>
+              <div class="field"><label for="s-cardprev">Khấu trừ thẻ đã nhận ở kỳ 1 (tháng 1–6)</label><input id="s-cardprev" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""></div>
+            </div>
+            <label class="check-row"><input type="checkbox" id="s-eligible" ><span>Ngành bán cho người tiêu dùng, hoặc doanh thu năm trước dưới 48 triệu won / mới đăng ký — đủ điều kiện khấu trừ thẻ</span></label>
+            <h4 class="mini-h">Tỷ lệ GTGT theo ngành (Nghị định §111 ②)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Ngành nghề</th><th style="text-align:right">Tỷ lệ GTGT</th><th style="text-align:right">Tỷ lệ hiệu dụng trên doanh thu</th></tr></thead>
+                <tbody id="ind-body"></tbody>
+              </table>
+            </div>
+            <p class="calc-note">Thuế trực tiếp = doanh thu × tỷ lệ GTGT × 10%. Tỷ lệ hiệu dụng trên doanh thu: 1,5%–4%.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>② Phương pháp trực tiếp</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Thuế GTGT phải nộp (trực tiếp, 2026)</span><span class="res-big" id="res-sim">—</span></div>
+              </div>
+              <p class="calc-note">Doanh thu × tỷ lệ GTGT × 10% − khấu trừ đầu vào (0,5%) − khấu trừ − tạm nộp tháng 7</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Cơ sở tính thuế — doanh thu năm</td><td class="num" id="s-base">—</td></tr>
+                  <tr><td>Tỷ lệ GTGT (ngành)</td><td class="num" id="s-rate">—</td></tr>
+                  <tr><td>Thuế trước khấu trừ (doanh thu × tỷ lệ × 10%)</td><td class="num" id="s-taxgross">—</td></tr>
+                  <tr><td>Khấu trừ thuế đầu vào (× 0,5%)</td><td class="num" id="s-purchcredit">—</td></tr>
+                  <tr><td>Khấu trừ phát hành hóa đơn thẻ</td><td class="num" id="s-cardcredit">—</td></tr>
+                  <tr><td>Khấu trừ phát hành hóa đơn điện tử</td><td class="num" id="s-etaxcredit">—</td></tr>
+                  <tr><td>Tổng khấu trừ</td><td class="num" id="s-credittotal">—</td></tr>
+                  <tr><td>Thuế sau khấu trừ</td><td class="num" id="s-aftercredit">—</td></tr>
+                  <tr><td>Trừ tiền tạm nộp tháng 7</td><td class="num" id="s-prepaidrow">—</td></tr>
+                  <tr><td><strong>Thuế GTGT cuối cùng phải nộp (hoặc hoàn)</strong></td><td class="num"><strong id="s-final">—</strong></td></tr>
+                  <tr><td>Miễn nghĩa vụ nộp thuế (doanh thu dưới 48 triệu won)</td><td class="num" id="s-exempt">—</td></tr>
+                </tbody>
+              </table>
+              <div id="sim-advice"></div>
+              <p class="calc-note">Máy tính miễn phí chạy hoàn toàn trên trình duyệt. Pro (12 USD, trả một lần) bỏ chữ ký khi in, xuất Excel 6 sheet, lưu kịch bản, bảng so sánh khấu trừ và trực tiếp, thêm mẫu nhanh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ③ CARD CREDIT ================= -->
+      <div class="pane" data-pane="card">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">③ Khấu trừ phát hành hóa đơn thẻ · tiền mặt</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Cá nhân chủ yếu bán cho người tiêu dùng được khấu trừ 1,3% doanh số thẻ và tiền mặt — tối đa 10 triệu won/năm (Luật 22149 gia hạn đến 31/12/2027).</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="c-type">Loại người nộp thuế</label><select id="c-type"><option value="general">Khấu trừ (cá nhân)</option><option value="simplified">Phương pháp trực tiếp</option></select></div>
+              <div class="field"><label for="c-prevsales">Tổng doanh thu năm trước</label><input id="c-prevsales" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Trên 1.000.000.000 won → không được khấu trừ (Nghị định §88 ③).</p></div>
+            </div>
+            <div class="field"><label for="c-cardsales">Doanh số thẻ · tiền mặt · ví điện tử (số tiền thanh toán)</label><input id="c-cardsales" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Đã gồm VAT — số tiền đã phát hành hoặc thanh toán.</p></div>
+            <div class="field"><label for="c-prevcredit">Đã khấu trừ ở kỳ 1 (tháng 1–6)</label><input id="c-prevcredit" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Hạn mức năm 10.000.000 won − khoản này = hạn mức còn lại.</p></div>
+            <label class="check-row"><input type="checkbox" id="c-eligible" ><span>Ngành bán cho người tiêu dùng (bán lẻ · nhà hàng · khách sạn · làm đẹp · vận tải hành khách…)</span></label>
+            <p class="field-hint">Ngành theo Nghị định §73 — chủ yếu cung cấp cho cá nhân không phải doanh nghiệp.</p>
+            <h4 class="mini-h">Danh sách điều kiện</h4>
+            <ul class="pro-feature-list" style="margin:6px 0 10px"><li>Cá nhân kinh doanh (không phải pháp nhân)</li><li>Chủ yếu bán cho người tiêu dùng (ngành Nghị định §73)</li><li>Doanh thu năm trước từ 1.000.000.000 won trở xuống</li><li>Phát hành phiếu thẻ hoặc biên lai tiền mặt đúng thời hạn hóa đơn</li></ul>
+            <h4 class="mini-h">Khấu trừ theo mức doanh số thẻ (năm · 1,3% · hạn mức 10 triệu won)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Doanh số thẻ (năm)</th><th style="text-align:right">Khấu trừ 1,3% (hạn mức 10 triệu)</th><th style="text-align:right">Theo 1% (hạn mức 5 triệu)</th></tr></thead>
+                <tbody id="ct-body"></tbody>
+              </table>
+            </div>
+            <p class="calc-note">Từ 01/01/2028, nếu không gia hạn tiếp, mức chuẩn là 1% với hạn mức 5 triệu won.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>③ Khấu trừ thẻ</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Khấu trừ thẻ ước tính</span><span class="res-big" id="res-card">—</span></div>
+              </div>
+              <p class="calc-note">Số tiền thanh toán × 1,3%, trong hạn mức năm</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Tỷ lệ áp dụng</td><td class="num" id="c-rate">—</td></tr>
+                  <tr><td>Hạn mức năm</td><td class="num" id="c-cap">—</td></tr>
+                  <tr><td>Khấu trừ trước hạn mức (× 1,3%)</td><td class="num" id="c-gross">—</td></tr>
+                  <tr><td>Hạn mức năm còn lại</td><td class="num" id="c-remaincap">—</td></tr>
+                  <tr><td><strong>Khấu trừ cuối cùng</strong></td><td class="num"><strong id="c-credit">—</strong></td></tr>
+                  <tr><td>Không được khấu trừ do vượt hạn mức</td><td class="num" id="c-caplost">—</td></tr>
+                  <tr><td>Phần ưu đãi 1,3% so với 1%</td><td class="num" id="c-prefextra">—</td></tr>
+                  <tr><td>Theo 1% và hạn mức 5 triệu won (sau 2027)</td><td class="num" id="c-basecredit">—</td></tr>
+                  <tr><td>Điều kiện</td><td class="num" id="c-eligible-row">—</td></tr>
+                </tbody>
+              </table>
+              <div id="card-advice"></div>
+              <p class="calc-note">Máy tính miễn phí chạy hoàn toàn trên trình duyệt. Pro (12 USD, trả một lần) bỏ chữ ký khi in, xuất Excel 6 sheet, lưu kịch bản, bảng so sánh khấu trừ và trực tiếp, thêm mẫu nhanh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ DEADLINE & PENALTY ================= -->
+      <div class="pane" data-pane="deadline">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">④ Hạn 2027, tiền phạt &amp; tạm nộp</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Số ngày đếm ngược tính theo ngày trên thiết bị của bạn.</p>
+            <table class="breakdown summary-table">
+              <tbody>
+                <tr><td>Quyết toán kỳ 2/2026 &amp; nộp thuế</td><td class="num" id="cd-final">—</td></tr>
+                <tr><td>Tờ khai tạm tính kỳ 1/2027 (pháp nhân)</td><td class="num" id="cd-p1">—</td></tr>
+                <tr><td>Quyết toán kỳ 1/2027</td><td class="num" id="cd-final1">—</td></tr>
+                <tr><td>Hạn ưu đãi thẻ 1,3% · hóa đơn điện tử</td><td class="num" id="cd-until">—</td></tr>
+              </tbody>
+            </table>
+            <h4 class="mini-h">Lịch thuế GTGT 2027</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Ngày</th><th>Nội dung</th></tr></thead>
+                <tbody id="sched-body"></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">Máy tính tiền phạt</h4>
+            <p class="field-hint" style="margin:-4px 0 8px">Cho trường hợp nộp muộn hoặc kê khai thiếu. Số ngày tính từ ngày sau hạn.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-tax">Thuế chưa nộp / nộp thiếu</label><input id="p-tax" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Số thuế lẽ ra phải nộp đúng hạn.</p></div>
+              <div class="field"><label for="p-days">Số ngày chậm</label><input id="p-days" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Từ ngày sau hạn đến ngày nộp (hoặc kê khai).</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-type">Tình huống</label><select id="p-type"><option value="late">Kê khai đúng hạn, nộp muộn</option><option value="nofile">Không kê khai → kê khai muộn (기한후신고)</option><option value="under">Kê khai thiếu (thiếu thuế)</option></select></div>
+              <div class="field"><label for="p-vol">Giảm phạt kê khai muộn tự nguyện</label><select id="p-vol"><option value="none">Không</option><option value="m1">Trong 1 tháng — giảm 50%</option><option value="m3">Trong 3 tháng — giảm 30%</option><option value="m6">Trong 6 tháng — giảm 20%</option></select></div>
+            </div>
+            <h4 class="mini-h">Kiểm tra tạm nộp tháng 10 (예정고지)</h4>
+            <p class="field-hint" style="margin:-4px 0 8px">50% thuế kỳ trước được ra thông báo tháng 10 và trừ khi quyết toán (dưới 500.000 won thì không thu).</p>
+            <div class="field"><label for="a-lasttax">Thuế GTGT kỳ trước đã nộp</label><input id="a-lasttax" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Cá nhân và pháp nhân có doanh thu kỳ trước dưới 150 triệu won thuộc diện tạm nộp.</p></div>
+            <div class="callout warn-callout" style="margin-top:8px">Thuế GTGT không có chế độ trả góp theo luật (분납). Nếu thiếu tiền, hãy xin gia hạn nộp thuế ít nhất 3 ngày trước hạn — tối đa 9 tháng nếu có lý do.</div><div class="callout warn-callout" style="margin-top:8px">Kê khai muộn tự nguyện: giảm 50% trong 1 tháng, 30% trong 3 tháng, 20% trong 6 tháng. Kê khai bổ sung: 90% trong 1 tháng, 75% trong 3 tháng, 50% trong 6 tháng.</div><div class="callout warn-callout" style="margin-top:8px">Không kê khai → cơ quan thuế ấn định thuế đầu ra mà không tính hóa đơn đầu vào. Không có tiền vẫn phải kê khai trước.</div>
+            <h4 class="mini-h">Danh sách chuẩn bị kê khai (10 bước)</h4>
+            <ol class="reset-steps" id="chkdl-list"><li>Tải dữ liệu bán hàng và mua hàng tháng 7–12 từ Hometax (신고도움서비스) — trực tiếp: tháng 1–12.</li><li>Kiểm tra hóa đơn mua mang đúng mã số thuế của bạn và lập bảng kê theo nhà cung cấp.</li><li>Loại thuế đầu vào không được khấu trừ: tiếp khách, xe con không kinh doanh, mua cho ngành miễn thuế, mua trước khi đăng ký.</li><li>Kiểm tra thông báo tạm nộp tháng 10 (예정고지) và ghi vào phần đã nộp.</li><li>Cộng doanh số thẻ, tiền mặt, ví điện tử (gồm VAT → quy đổi giá chưa thuế).</li><li>Tính khấu trừ thẻ (1,3%, hạn mức 10 triệu trừ kỳ 1) và nộp đơn kèm theo.</li><li>Đếm hóa đơn điện tử đã phát hành năm 2026 (200 won/cái, tối đa 1 triệu) và nộp tờ khai khấu trừ.</li><li>Kê riêng doanh số thuế suất 0% (xuất khẩu) và miễn thuế.</li><li>Xem lại tờ khai trên Hometax, nộp và thanh toán trước 25/01/2027 (thứ Hai) — bằng thẻ hoặc chuyển khoản.</li><li>Lưu tờ khai, bảng kê hóa đơn và chứng từ 5 năm.</li></ol>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>④ Hạn &amp; tiền phạt</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Tổng tiền phạt ước tính</span><span class="res-big" id="res-pen">—</span></div>
+              </div>
+              <p class="calc-note">Phạt kê khai + phạt nộp chậm theo ngày</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Phạt không kê khai / kê khai thiếu</td><td class="num" id="p-main">—</td></tr>
+                  <tr><td>Phạt nộp chậm (0,022%/ngày)</td><td class="num" id="p-late">—</td></tr>
+                  <tr><td><strong>Tổng tiền phạt</strong></td><td class="num"><strong id="p-total">—</strong></td></tr>
+                </tbody>
+              </table>
+              <div id="pen-advice"></div>
+              <h4 class="mini-h">Kiểm tra tạm nộp tháng 10 (예정고지)</h4>
+              <table class="breakdown summary-table">
+                <tbody>
+                  <tr><td>Tạm nộp tháng 10 (× 50%)</td><td class="num" id="a-prepaid">—</td></tr>
+                  <tr><td><strong>Còn lại phải nộp khi quyết toán tháng 1 (50%)</strong></td><td class="num"><strong id="a-jan">—</strong></td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note">Nếu số tiền dưới 500.000 won thì không thu.</p>
+              <p class="calc-note">Máy tính miễn phí chạy hoàn toàn trên trình duyệt. Pro (12 USD, trả một lần) bỏ chữ ký khi in, xuất Excel 6 sheet, lưu kịch bản, bảng so sánh khấu trừ và trực tiếp, thêm mẫu nhanh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Cách dùng</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>Nhập số liệu 7–12 (hoặc cả năm)</h3><p>Doanh số, hóa đơn mua, doanh số thẻ và tạm nộp tháng 10.</p></div><div class="card step-card"><div class="step-num">2</div><h3>Xem từng dòng tờ khai</h3><p>Thuế đầu ra → đầu vào → khấu trừ → tạm nộp → số cuối cùng.</p></div><div class="card step-card"><div class="step-num">3</div><h3>Kiểm tra khấu trừ thẻ &amp; tiền phạt</h3><p>Khấu trừ 1,3% với hạn mức 10 triệu won, phạt kê khai và nộp chậm.</p></div><div class="card step-card"><div class="step-num">4</div><h3>Lưu, in hoặc xuất file</h3><p>Pro bỏ chữ ký, xuất Excel 6 sheet và lưu kịch bản.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">VATCalcKR Pro — Bộ kit quyết toán thuế GTGT tháng 1/2027 (12 USD, một lần)</h2>
+        <p>Bộ công cụ dùng ngay cho hạn 25/01/2027: workbook Excel có công thức sống, hướng dẫn EN · KO · VI, danh sách kiểm tra, 30 prompt AI và ghi chú cách tính.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>Workbook Excel — Start_Here, VAT_General, VAT_Simplified, Card_Credit, Penalty_Deadline và Inputs có công thức</li><li>Bảng kê hóa đơn &amp; doanh số thẻ 40 dòng với tổng và kiểm tra khấu trừ tự động</li><li>PDF hướng dẫn tiếng Anh · 한국어 · Tiếng Việt (bản in)</li><li>Danh sách kiểm tra 12 bước và bảng tham chiếu thuế suất, ngưỡng, hạn 2026–2027</li><li>30 prompt AI (EN 20 · KO 5 · VI 5) để rà số liệu và soạn nhắc việc</li><li>Mở bảng so sánh khấu trừ vs trực tiếp và thêm mẫu nhanh trên web</li></ul>
+        <p class="field-hint">12 USD một lần — không đăng ký định kỳ. Sau khi mua, mã giấy phép Gumroad mở luôn bản Pro trên web.</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">Mua bộ kit — 12 USD</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>Câu hỏi thường gặp</h2></div>
+    <div class="faq"><details><summary>Hạn quyết toán thuế GTGT kỳ 2/2026 là khi nào?</summary><p>Thứ Hai 25/01/2027 cho tất cả — cá nhân khấu trừ (7–12), pháp nhân (10–12, hoặc 7–12 nếu tạm nộp), hộ trực tiếp (cả năm 2026).</p></details><details><summary>Khấu trừ và trực tiếp khác nhau thế nào?</summary><p>Khấu trừ nộp 10% thuế đầu ra trừ thuế đầu vào hợp lệ. Trực tiếp nộp doanh thu × tỷ lệ GTGT (15–40%) × 10% và chỉ khấu trừ 0,5% doanh thu mua vào. Loại hình do doanh thu năm trước quyết định (dưới 104 triệu won → trực tiếp; cho thuê bất động sản dưới 48 triệu won).</p></details><details><summary>Khấu trừ phát hành hóa đơn thẻ là bao nhiêu?</summary><p>1,3% số tiền thanh toán (thẻ, biên lai tiền mặt, ví điện tử), tối đa 10 triệu won/năm, cho cá nhân chủ yếu bán cho người tiêu dùng có doanh thu năm trước ≤ 1 tỷ won. Luật 22149 gia hạn ưu đãi đến 31/12/2027.</p></details><details><summary>Tiền tạm nộp tháng 10 có trừ vào thuế tháng 1 không?</summary><p>Có. Cá nhân và pháp nhân nhỏ được ra thông báo 50% thuế kỳ trước vào tháng 10 (dưới 500.000 won thì không), và được trừ khi quyết toán.</p></details><details><summary>Nộp muộn thì sao?</summary><p>Phạt không kê khai 20% (gian lận 40%) cộng phạt nộp chậm 0,022%/ngày. Kê khai muộn tự nguyện được giảm 50% trong 1 tháng, 30% trong 3 tháng, 20% trong 6 tháng.</p></details><details><summary>Thuế GTGT có được trả góp không?</summary><p>Không — thuế GTGT không có chế độ trả góp theo luật. Nếu có lý do, xin gia hạn nộp thuế (tối đa 9 tháng) ít nhất 3 ngày trước hạn.</p></details><details><summary>Máy tính này có phải công cụ chính thức không?</summary><p>Không. VATCalcKR là công cụ độc lập dựa trên Luật thuế GTGT tính đến 24/12/2026. Hãy đối chiếu trên Hometax hoặc với kế toán thuế trước khi nộp.</p></details><details><summary>Dữ liệu của tôi có bị gửi đi không?</summary><p>Không. Mọi phép tính chạy trên trình duyệt và chỉ lưu trong localStorage.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>VATCalcKR</strong><p>Máy tính thuế GTGT Hàn Quốc · công cụ độc lập</p></div>
+      </div>
+      <div>
+        <h4>Công cụ</h4>
+        <ul>
+          <li><a href="index.html">Máy tính</a></li>
+          <li><a href="guide.html">Hướng dẫn 2027</a></li>
+          <li><a href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">VATCalcKR Pro trên Gumroad</a></li>
+          <li><a href="../../index.html">VietTradeCalc ↗</a></li><li><a href="../../tradedocgen/vi/">TradeDocGen ↗</a></li><li><a href="../../vietpayrollcalc/vi/">VietPayrollCalc ↗</a></li><li><a href="../../2027reset/vi/">2027 Reset Planner ↗</a></li><li><a href="../../vietquotegen/vi/">VietQuoteGen ↗</a></li><li><a href="../../tripbudgetgen/vi/">TripBudgetGen ↗</a></li><li><a href="../../menucostcalc/vi/">MenuCostCalc ↗</a></li><li><a href="../../yearendtaxcalc/vi/">YearEndTaxCalc ↗</a></li><li><a href="../../vietsellercalc/vi/">VietSellerCalc ↗</a></li><li><a href="../../severancecalc/vi/">SeveranceCalc ↗</a></li><li><a href="../../hanoievcalc/vi/">HanoiEVCalc ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pháp lý</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">VATCalcKR Pro trên Gumroad</a></li>
+          <li><a href="guide.html">Hướng dẫn kê khai 2027</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Cửa hàng Gumroad</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">Công cụ tham khảo — không phải tư vấn thuế. Số liệu theo Luật thuế GTGT Hàn Quốc (Luật 21065; Luật 22149) tính đến 24/12/2026. Hãy đối chiếu trên Hometax hoặc với kế toán thuế trước khi nộp.</p>
+    <p class="disclaimer">Câu hỏi hoặc yêu cầu riêng: DM @seominsu33 trên X.</p>
+    <p class="copyright">© 2026 VATCalcKR · Quyết toán thuế GTGT kỳ 2/2026 · hạn 25/01/2027</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">VATCalcKR Pro</span>
+    <h2 id="pro-modal-title">Mở bộ kit quyết toán Pro</h2>
+    <p class="modal-lead">Mọi thứ hộ kinh doanh nhỏ cần cho hạn 25/01/2027 — 12 USD một lần.</p>
+    <ul class="pro-feature-list"><li>In / PDF không chữ ký (thẻ hiện tại hoặc cả 4 thẻ)</li><li>Xuất Excel (.xls, 6 sheet) gồm số liệu và đầu vào</li><li>Lưu tối đa 40 kịch bản và mở lại sau</li><li>Bảng so sánh khấu trừ vs trực tiếp (4 mức doanh thu)</li><li>Thêm mẫu nhanh: cửa hàng online nhiều thanh toán thẻ</li><li>Cùng mã giấy phép dùng cho bộ VATCalcKR Pro Kit trên Gumroad</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro đang bật trên trình duyệt này.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Tắt Pro</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">một lần</small></div>
+        <div class="price-note">Không định kỳ · mã giấy phép dùng trên mọi thiết bị</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vatcalckr-pro?wanted=true" target="_blank" rel="noopener">Mua VATCalcKR Pro — 12 USD</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>Đã có mã giấy phép?</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="Dán mã giấy phép Gumroad" aria-label="Đã có mã giấy phép?">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Kiểm tra</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">Mã nằm trong biên nhận Gumroad và khối license của sản phẩm. Việc kiểm tra gọi api.gumroad.com từ trình duyệt.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">Công cụ này chỉ để tham khảo — không phải tư vấn thuế.</p>
+    <p class="field-hint" style="margin-top:6px">Sau khi mua, DM @seominsu33 trên X nếu cần bảng riêng.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">Kịch bản đã lưu (Pro)</h2>
+    <p class="modal-lead">Lưu số liệu hiện tại thành kịch bản có tên — tối đa 40.</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="Tên kịch bản (vd: Kỳ 2/2026 — cửa hàng bán lẻ)" aria-label="Tên kịch bản (vd: Kỳ 2/2026 — cửa hàng bán lẻ)">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">Lưu</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">Chưa có kịch bản nào.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="../assets/js/app.js?v=20261224a"></script>
+</body>
+</html>
