@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="HanoiEVCalc">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#166534"/>
+      <stop offset="1" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#g)"/>
+  <path d="M36 12l-14 22h10l-4 18 15-24h-10z" fill="#ffffff"/>
+  <circle cx="47" cy="17" r="8" fill="#fbbf24"/>
+  <path d="M44 17h6M47 14v6" stroke="#166534" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

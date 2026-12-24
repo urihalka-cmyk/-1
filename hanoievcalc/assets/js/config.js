@@ -1,0 +1,1 @@
+window.HEV_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/hanoievcalc/", "proProductUrl": "https://halka2.gumroad.com/l/hanoievcalc-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/hanoievcalc-pro?wanted=true", "licenseProductId": "", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};

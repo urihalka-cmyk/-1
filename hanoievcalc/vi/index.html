@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="vi" data-lang="vi" data-page="index" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HanoiEVCalc — Vùng phát thải thấp Hà Nội 2027 &amp; Máy tính chi phí xe máy xăng → xe điện</title>
+<meta name="description" content="Máy tính miễn phí cho Hà Nội 2027: từ 01/01/2027 Vùng phát thải thấp mở rộng ra Khu vực 3 (Hoàn Kiếm &amp; Cửa Nam, 3,6 km²). Kiểm tra xe máy của bạn có bị hạn chế không, so sánh chi phí xăng vs điện mỗi tháng, giá lăn bánh với hỗ trợ 20 triệu đồng (NQ 68/2026) và hóa đơn sạc điện 5 bậc EVN. Không cần đăng ký.">
+<meta name="keywords" content="vùng phát thải thấp Hà Nội 2027, xe máy điện, giá điện EVN 5 bậc, VinFast Evo Grand, Evo Lite, thuê pin xe máy điện, giá xăng E10 RON 95, Nghị quyết 68/2026, Nghị định 238/2026, low emission zone Hanoi 2027, electric motorbike calculator, 하노이 저배출구역">
+<meta name="author" content="HanoiEVCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#15803d">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/hanoievcalc/vi/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/hanoievcalc/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/hanoievcalc/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/hanoievcalc/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/hanoievcalc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HanoiEVCalc">
+<meta property="og:title" content="HanoiEVCalc — Vùng phát thải thấp Hà Nội 2027 &amp; Máy tính chi phí xe máy xăng → xe điện">
+<meta property="og:description" content="Máy tính miễn phí cho Hà Nội 2027: từ 01/01/2027 Vùng phát thải thấp mở rộng ra Khu vực 3 (Hoàn Kiếm &amp; Cửa Nam, 3,6 km²). Kiểm tra xe máy của bạn có bị hạn chế không, so sánh chi phí xăng vs điện mỗi tháng, giá lăn bánh với hỗ trợ 20 triệu đồng (NQ 68/2026) và hóa đơn sạc điện 5 bậc EVN. Không cần đăng ký.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/hanoievcalc/vi/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/hanoievcalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HanoiEVCalc — Vùng phát thải thấp Hà Nội 2027 &amp; Máy tính chi phí xe máy xăng → xe điện">
+<meta name="twitter:description" content="Máy tính miễn phí cho Hà Nội 2027: từ 01/01/2027 Vùng phát thải thấp mở rộng ra Khu vực 3 (Hoàn Kiếm &amp; Cửa Nam, 3,6 km²). Kiểm tra xe máy của bạn có bị hạn chế không, so sánh chi phí xăng vs điện mỗi tháng, giá lăn bánh với hỗ trợ 20 triệu đồng (NQ 68/2026) và hóa đơn sạc điện 5 bậc EVN. Không cần đăng ký.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/hanoievcalc/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261224a">
+<script>(function(){try{var t=localStorage.getItem("hev_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "HanoiEVCalc", "url": "https://urihalka-cmyk.github.io/-1/hanoievcalc/vi/", "description": "Máy tính miễn phí cho Hà Nội 2027: từ 01/01/2027 Vùng phát thải thấp mở rộng ra Khu vực 3 (Hoàn Kiếm & Cửa Nam, 3,6 km²). Kiểm tra xe máy của bạn có bị hạn chế không, so sánh chi phí xăng vs điện mỗi tháng, giá lăn bánh với hỗ trợ 20 triệu đồng (NQ 68/2026) và hóa đơn sạc điện 5 bậc EVN. Không cần đăng ký.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "vi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "HanoiEVCalc", "url": "https://urihalka-cmyk.github.io/-1/hanoievcalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Chính xác thì từ 01/01/2027 điều gì thay đổi?", "acceptedAnswer": {"@type": "Answer", "text": "Thí điểm Vùng phát thải thấp mở rộng từ Khu vực 1–2 (Hoàn Kiếm) sang Khu vực 3 — 3,6 km² tại phường Hoàn Kiếm và Cửa Nam, khoảng 137.000 dân, bao bởi 14 tuyến phố. Từ ngày đó xe máy xăng công nghệ bị cấm ở Khu vực 1, 2, 3. Xe cá nhân vẫn được đi nhưng khuyến khích hạn chế, và từ 01/01/2028 phải đạt QCVN 99 mức 3 mới được vào Vành đai 1."}}, {"@type": "Question", "name": "Mức phạt khi đi vào khu vực cấm?", "acceptedAnswer": {"@type": "Answer", "text": "Theo Nghị định 238/2026/NĐ-CP, xe máy vào khu vực cấm bị phạt 2–3 triệu đồng; ô tô 4–6 triệu đồng. Công an Hà Nội xử lý qua camera nhận diện biển số (phạt nguội)."}}, {"@type": "Question", "name": "Mua xe máy điện có được hỗ trợ không?", "acceptedAnswer": {"@type": "Answer", "text": "Chỉ hộ nghèo: Nghị quyết 68/2026/NQ-HĐND (01/7/2026 – 31/12/2027) hỗ trợ 100% giá trị xe điện mới trên hóa đơn, tối đa 20 triệu đồng, mỗi người một lần. Điều kiện: hộ nghèo Hà Nội, cư trú VNeID tại Hà Nội, sở hữu xe máy xăng đăng ký trước 01/7/2026, chuyển nhượng/đưa xe cũ ra khỏi vùng, đăng ký xe mới. Dự thảo hỗ trợ 20% / tối đa 5 triệu đồng cho mọi người đã bị rút tháng 6/2026."}}, {"@type": "Question", "name": "Tháng 12/2026 xe máy điện nào rẻ nhất?", "acceptedAnswer": {"@type": "Answer", "text": "VinFast sau ngày 05/7/2026: Evo Grand Lite 16,5 triệu ₫ (1,2 kWh, 48 km/h), Flazz Max thuê pin từ 12,5 triệu ₫, Evo Lite thuê pin 14,3 triệu ₫ (kèm pin 18,9 triệu ₫), Evo Grand kèm pin 22,5 triệu ₫, Evo thuê pin 18,8 triệu ₫ (kèm 24,1 triệu ₫), Feliz II thuê pin 23,0 triệu ₫. Thuê pin 175.000 ₫/tháng cho 1 pin. Cộng lệ phí trước bạ 2%, phí biển số và bảo hiểm 66.000 ₫."}}, {"@type": "Question", "name": "Sạc tại nhà tốn bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Biểu giá sinh hoạt 5 bậc EVN từ 01/11/2026: 1.901 / 2.289 / 2.894 / 3.456 / 3.844 ₫/kWh chưa VAT (bình quân 2.159,9 ₫). Xe dùng 3 kWh/100km đi 600 km cần 18 kWh — khoảng 52.000 ₫ + VAT ở bậc 3 (2.894 ₫/kWh)."}}, {"@type": "Question", "name": "VAT điện có tăng thật không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Điện sinh hoạt 8% đến 31/12/2026 theo NQ 204/2025; từ 01/01/2027 áp mức 10%. Máy tính cho chuyển."}}, {"@type": "Question", "name": "Xe máy điện có phải nộp lệ phí trước bạ không?", "acceptedAnswer": {"@type": "Answer", "text": "Có — xe máy điện nộp 2% lệ phí trước bạ lần đầu như xe máy xăng (chính sách 0% chỉ dành cho ô tô điện chạy pin, Nghị định 202/2026/NĐ-CP)."}}, {"@type": "Question", "name": "Khi nào kiểm định khí thải xe máy?", "acceptedAnswer": {"@type": "Answer", "text": "Hà Nội và TP.HCM bắt đầu kiểm định khí thải xe máy từ 01/7/2027 theo QĐ 13/2026/QĐ-TTg. Trong 18 tháng mọi xe máy phải kiểm định; sau thời hạn này sẽ kiểm tra, xử lý vi phạm."}}]}</script>
+<script src="../assets/js/config.js?v=20261224a"></script>
+<script src="../assets/js/i18n.js?v=20261224a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">Từ 01/01/2027: Vùng phát thải thấp mở rộng ra Khu vực 3 (Hoàn Kiếm &amp; Cửa Nam, 3,6 km²) — cấm xe máy xăng công nghệ, phạt 2–3 triệu đồng (NĐ 238/2026). <a href="guide.html">Đọc hướng dẫn 2027 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">HanoiEVCalc</span>
+      <small>Vùng phát thải thấp Hà Nội 2027 · xăng → điện</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">Máy tính</a><a href="guide.html">Hướng dẫn 2027</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="index.html" hreflang="vi" lang="vi" aria-current="true">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>Đã lưu</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">Giai đoạn 2 vùng phát thải thấp từ 01/01/2027 — Hoàn Kiếm &amp; Cửa Nam</span><span class="pill">Xăng 18.040 ₫/lít · biểu giá điện 5 bậc EVN từ 01/11/2026</span><span class="pill">Hỗ trợ 20 triệu đồng cho hộ nghèo (NQ 68/2026)</span><span class="pill">Không cần đăng ký · chỉ chạy trên trình duyệt</span></div>
+    <h1>Hà Nội 2027: xe máy xăng của bạn <span class="accent">còn được đi không?</span></h1>
+    <p class="lead">Từ 01/01/2027, Vùng phát thải thấp áp dụng cho Khu vực 1, 2 và 3 (Hoàn Kiếm, Cửa Nam). Nhập loại xe, km mỗi tháng và mẫu xe: HanoiEVCalc cho biết quy định nào áp dụng và từ khi nào, so sánh chi phí xăng với điện theo giá hôm nay, tính giá lăn bánh với hỗ trợ 20 triệu đồng và hóa đơn sạc tại nhà theo biểu giá 5 bậc EVN.</p>
+    <div class="hero-stats"><span>Khu vực 3: 3,6 km² · chu vi 8,3 km · 136.947 dân · 14 tuyến phố bao</span><span>Từ 01/01/2027 cấm xe máy xăng công nghệ trong vùng · phạt 2–3 triệu đồng</span><span>Xăng E10 RON 95-III 18.040 ₫/lít (Petrolimex 17/12/2026) · xe điện ≈ 3 kWh/100km</span><span>Điện EVN 5 bậc: 1.901 → 3.844 ₫/kWh (chưa VAT), từ 01/11/2026</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">Mở máy tính</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">Hướng dẫn &amp; nguồn 2027</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card payroll" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>Máy tính vùng phát thải thấp Hà Nội 2027 &amp; chuyển xe máy xăng → điện</h2><p>Bốn thẻ, một trang. Mọi phép tính chạy trên trình duyệt — không gửi gì lên máy chủ.</p></div>
+        <div class="cur-pick"><span class="pill pill-light">₫ · VND</span></div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="fuel" role="tab" aria-selected="true">① Xăng vs điện</button>
+        <button type="button" class="out-tab" data-tab="lez" role="tab" aria-selected="false">② Kiểm tra vùng 2027</button>
+        <button type="button" class="out-tab" data-tab="onroad" role="tab" aria-selected="false">③ Hỗ trợ &amp; giá lăn bánh</button>
+        <button type="button" class="out-tab" data-tab="charge" role="tab" aria-selected="false">④ Sạc tại nhà (EVN 5 bậc)</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">Sao chép tóm tắt</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">In / PDF</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">In cả 4 thẻ (Pro)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Excel .xls (Pro)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">Lưu tình huống</button>
+      </div>
+
+      <!-- ================= ① FUEL vs EV ================= -->
+      <div class="pane active" data-pane="fuel">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">Xăng vs điện — chi phí chạy mỗi tháng</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Nhập quãng đường và mức tiêu thụ mỗi tháng. Sạc tại nhà dùng biểu giá sinh hoạt 5 bậc EVN (QĐ 2892/QĐ-BCT, từ 01/11/2026).</p>
+            <h4 class="mini-h">Mẫu xe điện nhanh</h4>
+            <div class="preset-grid" id="preset-grid"></div>
+            <div class="form-grid cols-2" style="margin-top:10px">
+              <div class="field"><label for="f-km">Quãng đường mỗi tháng (km)</label><input id="f-km" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Xe máy ở Hà Nội trung bình 600–800 km/tháng. Trung bình cả nước 7.400 km/năm.</p></div>
+              <div class="field"><label for="f-lpp">Tiêu thụ xăng (L/100km)</label><input id="f-lpp" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Xe số/tay ga 110–125cc khoảng 1,8–2,3 L/100km (Honda Vision ≈ 2,0 · Wave ≈ 1,7 · Air Blade ≈ 2,2 · SH 160 ≈ 2,5 — số tham khảo).</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-pprice">Giá xăng (₫/lít)</label><input id="f-pprice" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">E10 RON 95-III 18.040 ₫/lít · E5 RON 92 17.340 ₫/lít — Petrolimex Vùng 1, từ 15:00 ngày 17/12/2026 (24/12/2026 không đổi).</p></div>
+              <div class="field"><label for="f-evkwh">Tiêu thụ điện (kWh/100km)</label><input id="f-evkwh" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">VinFast Evo Grand 2,4 kWh / 89 km hỗn hợp ≈ 2,7 kWh (3,0 khi tính hao hụt sạc; Thanh Niên dẫn 3,65 kWh/100km). Evo Grand Lite ≈ 2,7 · Evo Lite ≈ 3,0.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-cmode">Bạn sạc ở đâu?</label><select id="f-cmode"><option value="home">Tại nhà (biểu giá sinh hoạt EVN)</option><option value="station">Trạm sạc (giá điện sạc xe điện)</option></select></div>
+              <div class="field"><label for="f-homekwh">Điện sinh hoạt hiện tại (kWh/tháng)</label><input id="f-homekwh" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Mức dùng hằng tháng trước khi có xe. Số kWh tăng thêm được tính theo bậc tương ứng (5 bậc).</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-station">Giá sạc tại trạm (₫/kWh)</label><input id="f-station" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Giá bán lẻ điện cho sạc xe điện (hạ áp, giờ bình thường) 2.700 ₫/kWh chưa VAT → 2.970 ₫ khi VAT 10%.</p></div>
+              <div class="field"><label for="f-lease">Thuê pin (₫/tháng)</label><input id="f-lease" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">VinFast 1 pin 175.000 ₫/tháng · 2 pin 300.000 ₫/tháng · đặt cọc 500.000 ₫/pin. Điền 0 nếu mua kèm pin.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-maintp">Bảo dưỡng xe xăng (₫/năm)</label><input id="f-maintp" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Thay dầu, dây curoa, bugi, lọc gió, sửa chữa — khoảng 1,2 triệu ₫/năm cho xe tay ga.</p></div>
+              <div class="field"><label for="f-mainte">Bảo dưỡng xe điện (₫/năm)</label><input id="f-mainte" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Không dầu máy, không ống xả; chủ yếu má phanh và lốp — khoảng 500.000 ₫/năm.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-pricep">Giá xe tay ga xăng mới (₫, lăn bánh)</label><input id="f-pricep" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Chỉ dùng cho thời gian hoàn vốn và chi phí 5 năm — số tham khảo, sửa được (ví dụ Honda Vision 2026 ≈ 30 triệu ₫).</p></div>
+              <div class="field"><label for="f-pricee">Giá xe điện (₫, trước hỗ trợ)</label><input id="f-pricee" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Được điền bởi các nút mẫu xe bên dưới. Cộng thêm lệ phí trước bạ 2%, biển số và bảo hiểm ở thẻ ③ để có giá lăn bánh đầy đủ.</p></div>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>① Xăng vs điện</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label" id="res-month-lbl">Tiết kiệm mỗi tháng (điện vs xăng)</span><span class="res-big" id="res-month">—</span></div>
+              </div>
+              <p class="calc-note">Chi phí xăng − chi phí điện (sạc + thuê pin + bảo dưỡng)</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Xăng + bảo dưỡng / tháng</td><td class="num" id="t-petrol">—</td></tr>
+                  <tr><td>Tiền sạc / tháng</td><td class="num" id="t-charge">—</td></tr>
+                  <tr><td>Thuê pin / tháng</td><td class="num" id="t-lease">—</td></tr>
+                  <tr><td>Bảo dưỡng xe điện / tháng</td><td class="num" id="t-maint-e">—</td></tr>
+                  <tr><td><strong>Tổng điện / tháng</strong></td><td class="num"><strong id="t-ev-total">—</strong></td></tr>
+                  <tr><td><strong>Tiết kiệm mỗi tháng</strong></td><td class="num"><strong id="t-save-month">—</strong></td></tr>
+                  <tr><td>Tiết kiệm mỗi năm</td><td class="num" id="t-save-year">—</td></tr>
+                  <tr><td>Hoàn vốn (chênh giá ÷ tiết kiệm/tháng)</td><td class="num" id="t-payback">—</td></tr>
+                  <tr><td>CO₂ giảm mỗi năm</td><td class="num" id="t-co2">—</td></tr>
+                  <tr><td>Chi phí 5 năm — điện (gồm giá mua)</td><td class="num" id="t-tco-ev">—</td></tr>
+                  <tr><td>Chi phí 5 năm — xăng (gồm giá mua)</td><td class="num" id="t-tco-p">—</td></tr>
+                  <tr><td><strong>Chênh lệch 5 năm</strong></td><td class="num"><strong id="t-tco-diff">—</strong></td></tr>
+                </tbody>
+              </table>
+              <div id="fuel-advice"></div>
+              <p class="calc-note">CO₂: 2,37 kg mỗi lít xăng · 0,6295 kg mỗi kWh điện lưới (Thanh Niên, 10/2025).</p>
+              <h4 class="mini-h">Chi phí 5 năm theo từng năm (Pro)</h4>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>Năm</th><th style="text-align:right">Điện lũy kế</th><th style="text-align:right">Xăng lũy kế</th><th style="text-align:right">Chênh lệch</th></tr></thead>
+                  <tbody id="tco-body"></tbody>
+                </table>
+              </div>
+              <div id="tco-locked"></div>
+              <p class="calc-note">Bản miễn phí chạy hoàn toàn trên trình duyệt. Pro ($12, một lần) bỏ watermark khi in, thêm xuất Excel (6 sheet), lưu tình huống và bảng chi phí 5 năm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② LEZ CHECK ================= -->
+      <div class="pane" data-pane="lez">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">Vùng phát thải thấp 2027 — xe của tôi có bị hạn chế?</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Nghị quyết 57/2025/NQ-HĐND · Quyết định 3273/QĐ-UBND (29/6/2026) · Giai đoạn 2 từ 01/01/2027.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-vehfuel">Nhiên liệu</label><select id="f-vehfuel"><option value="fossil">Xăng / nhiên liệu hóa thạch</option><option value="electric">Điện / năng lượng sạch</option></select></div>
+              <div class="field"><label for="f-vehkind">Loại xe</label><select id="f-vehkind"><option value="moto">Xe mô tô (bằng A1)</option><option value="scooter">Xe gắn máy (xe tay ga, xe số)</option></select></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-vehyear">Năm sản xuất / nhập khẩu</label><select id="f-vehyear"><option value="pre2008">Trước 2008 (QCVN mức 1)</option><option value="0816">2008 – 2016 (QCVN mức 2)</option><option value="1726">2017 – 30/6/2026 (QCVN mức 3)</option><option value="ge26">Từ 01/7/2026 (QCVN mức 4)</option></select></div>
+              <div class="field"><label for="f-vehuse">Mục đích sử dụng</label><select id="f-vehuse"><option value="personal">Cá nhân</option><option value="app">Chạy ứng dụng (xe công nghệ)</option></select></div>
+            </div>
+            <h4 class="mini-h">Ba khu vực giai đoạn 2 (01/01 – 31/12/2027)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Khu vực</th><th style="text-align:right">Diện tích (km²)</th><th style="text-align:right">Dân số</th><th>Ghi chú</th></tr></thead>
+                <tbody id="zone-body"></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">14 tuyến phố bao Khu vực 3</h4>
+            <p class="calc-note" id="streets-list"></p>
+            <h4 class="mini-h">Lộ trình đầy đủ 2026 → 2030</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Giai đoạn</th><th>Phạm vi</th><th>Xe máy xăng công nghệ</th><th>Xe máy xăng cá nhân</th></tr></thead>
+                <tbody id="timeline-body"></tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>Vùng phát thải thấp 2027 — xe của tôi có bị hạn chế?</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Tình trạng trong Vùng phát thải thấp</span><span class="res-big" id="res-verdict">—</span></div>
+              </div>
+              <div id="lez-verdict"></div>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Hiện tại — Giai đoạn 1 (đến 31/12/2026)</td><td class="num" id="v-now">—</td></tr>
+                  <tr><td>Giai đoạn 2 — 01/01/2027 đến 31/12/2027</td><td class="num" id="v-p2">—</td></tr>
+                  <tr><td>Giai đoạn 3 — 01/01/2028 đến 31/12/2029</td><td class="num" id="v-p3">—</td></tr>
+                  <tr><td>Từ 01/01/2030</td><td class="num" id="v-2030">—</td></tr>
+                </tbody>
+              </table>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Còn ngày đến 01/01/2027 (giai đoạn 2)</td><td class="num" id="cd-p2">—</td></tr>
+                  <tr><td>Còn ngày đến 01/7/2027 (kiểm định)</td><td class="num" id="cd-inspect">—</td></tr>
+                  <tr><td>Còn ngày đến 01/01/2028 (Vành đai 1)</td><td class="num" id="cd-p3">—</td></tr>
+                  <tr><td>Còn ngày đến 01/01/2030</td><td class="num" id="cd-stable">—</td></tr>
+                </tbody>
+              </table>
+              <div class="callout warn-callout" style="margin-top:10px">Phạt xe vào khu vực cấm: xe máy 2–3 triệu đồng · ô tô 4–6 triệu đồng (NĐ 238/2026/NĐ-CP), xử lý qua camera (phạt nguội)</div>
+              <p class="calc-note">Hà Nội bắt đầu kiểm định khí thải xe máy: 01/7/2027 (QĐ 13/2026/QĐ-TTg); trong 18 tháng mọi xe máy phải kiểm định</p>
+              <p class="calc-note">Khu vực 1 (phố đi bộ): cấm toàn bộ phương tiện đường bộ 19:00–24:00 thứ Sáu, Bảy, Chủ nhật hằng tuần</p>
+              <h4 class="mini-h">Mức khí thải QCVN 99:2025/BNNMT</h4>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>Mức khí thải QCVN 99:2025/BNNMT</th><th style="text-align:right">CO</th><th style="text-align:right">HC 4T</th><th style="text-align:right">HC 2T</th></tr></thead>
+                  <tbody id="qcvn-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ③ ON-ROAD & SUPPORT ================= -->
+      <div class="pane" data-pane="onroad">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">Hỗ trợ &amp; giá lăn bánh</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Nghị quyết 68/2026/NQ-HĐND (15/6/2026, hiệu lực đến 31/12/2027): hộ nghèo được hỗ trợ 100% giá trị xe điện mới ghi trên hóa đơn, tối đa 20 triệu đồng, mỗi người một lần.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="o-model">Mẫu xe điện</label><select id="o-model"></select></div>
+              <div class="field"><label for="o-mode">Pin</label><select id="o-mode"><option value="with">Mua kèm pin</option><option value="lease">Thuê pin (trả hằng tháng)</option></select></div>
+            </div>
+            <p class="calc-note" id="o-model-note"></p>
+            <div class="field"><label for="o-price">Giá xe điện gồm VAT (₫)</label><input id="o-price" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""></div>
+            <div class="field"><label for="o-oldbike">Giá trị xe xăng cũ — thu đổi / bán (₫)</label><input id="o-oldbike" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""></div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="o-plate">Lệ phí cấp biển số (₫)</label><input id="o-plate" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Xe máy Hà Nội / TP.HCM 1.400.000 ₫ (tỉnh khác 105.000 ₫). Sửa được.</p></div>
+              <div class="field"><label for="o-ins">Bảo hiểm TNDS bắt buộc (₫)</label><input id="o-ins" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Bảo hiểm TNDS bắt buộc xe máy: 66.000 ₫/năm (dưới 50cc 55.000 ₫).</p></div>
+            </div>
+            <label class="check-row"><input type="checkbox" id="o-poor" ><span>Tôi thuộc hộ nghèo theo chuẩn Hà Nội 2026–2027</span></label>
+            <p class="field-hint">Điều kiện: hộ nghèo theo danh sách Hà Nội, nơi cư trú trên VNeID tại Hà Nội, sở hữu xe máy xăng đăng ký trước 01/7/2026, đã chuyển nhượng/đưa xe cũ ra khỏi vùng và đăng ký xe mới trước 31/12/2027.</p>
+            <div class="callout ok-callout" style="margin-top:10px">Tính đến 24/12/2026 chưa có hỗ trợ chung cho các hộ khác: dự thảo tháng 5/2026 (20%, tối đa 5 triệu đồng) đã bị rút. Giữ hóa đơn (gồm VAT), giấy tờ chuyển nhượng xe cũ và đăng ký xe mới để làm VNeID.</div>
+            <h4 class="mini-h">Kèm pin vs thuê pin — mẫu này</h4>
+            <table class="breakdown summary-table">
+              <tbody>
+                <tr><td>Chênh lệch giá (kèm pin − thuê pin)</td><td class="num" id="cmp-diff">—</td></tr>
+                <tr><td>Số tháng thuê pin bằng chênh lệch đó</td><td class="num" id="cmp-months">—</td></tr>
+              </tbody>
+            </table>
+            <div id="cmp-note"></div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>Hỗ trợ &amp; giá lăn bánh</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Bạn phải trả (sau hỗ trợ &amp; thu đổi)</span><span class="res-big" id="res-net">—</span></div>
+              </div>
+              <p class="calc-note">Giá lăn bánh = giá xe + lệ phí trước bạ 2% + biển số + bảo hiểm − hỗ trợ − giá xe cũ</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Giá xe điện (gồm VAT)</td><td class="num" id="r-price">—</td></tr>
+                  <tr><td>Lệ phí trước bạ (2%)</td><td class="num" id="r-regfee">—</td></tr>
+                  <tr><td>Lệ phí cấp biển số</td><td class="num" id="r-plate">—</td></tr>
+                  <tr><td>Bảo hiểm TNDS bắt buộc</td><td class="num" id="r-ins">—</td></tr>
+                  <tr><td><strong>Giá lăn bánh</strong></td><td class="num"><strong id="r-road-total">—</strong></td></tr>
+                  <tr><td>Hỗ trợ — NQ 68/2026 (tối đa 20.000.000 ₫)</td><td class="num" id="r-support">—</td></tr>
+                  <tr><td>Thu đổi xe cũ</td><td class="num" id="r-oldbike">—</td></tr>
+                  <tr><td><strong>Tiền bạn tự trả</strong></td><td class="num"><strong id="r-net">—</strong></td></tr>
+                  <tr><td>Thuê pin mỗi tháng</td><td class="num" id="r-lease-month">—</td></tr>
+                  <tr><td>Đặt cọc thuê pin (500.000 ₫/pin)</td><td class="num" id="r-deposit">—</td></tr>
+                  <tr><td>Tổng năm đầu khi thuê pin</td><td class="num" id="r-lease-year1">—</td></tr>
+                </tbody>
+              </table>
+              <div id="road-note"></div>
+              <p class="calc-note">Bản miễn phí chạy hoàn toàn trên trình duyệt. Pro ($12, một lần) bỏ watermark khi in, thêm xuất Excel (6 sheet), lưu tình huống và bảng chi phí 5 năm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ HOME CHARGING ================= -->
+      <div class="pane" data-pane="charge">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">Sạc tại nhà theo biểu giá 5 bậc EVN</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">QĐ 2892/QĐ-BCT (31/10/2026, từ 01/11/2026): điện sinh hoạt từ 6 bậc còn 5 bậc — 1.901 / 2.289 / 2.894 / 3.456 / 3.844 ₫/kWh (chưa VAT).</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-chkwh">Điện sinh hoạt trước khi có xe (kWh/tháng)</label><input id="f-chkwh" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Lấy số kWh trên hóa đơn EVN (hoặc app EVN). Ví dụ 300 kWh = 708.400 ₫ chưa VAT.</p></div>
+              <div class="field"><label for="f-vat">VAT điện</label><select id="f-vat"><option value="10">10% (từ 01/01/2027)</option><option value="8">8% (đến 31/12/2026)</option></select></div>
+            </div>
+            <p class="calc-note" id="ch-evkwh-note"></p>
+            <h4 class="mini-h">Biểu giá điện sinh hoạt EVN 5 bậc (từ 01/11/2026)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Biểu giá điện sinh hoạt EVN 5 bậc (từ 01/11/2026)</th><th style="text-align:right">kWh</th><th style="text-align:right">₫/kWh</th></tr></thead>
+                <tbody id="tier-body"></tbody>
+              </table>
+            </div>
+            <p class="calc-note">VAT điện sinh hoạt 8% đến 31/12/2026 (NQ 204/2025) và trở về 10% từ 01/01/2027. Điện sạc xe điện (kinh doanh, hạ áp, giờ bình thường) 2.700 ₫/kWh chưa VAT.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>④ Sạc tại nhà (EVN 5 bậc)</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Tiền điện tăng thêm mỗi tháng</span><span class="res-big" id="res-bill">—</span></div>
+              </div>
+              <p class="calc-note">Hóa đơn mới − hóa đơn hiện tại, kWh của xe tính theo bậc tương ứng</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>kWh hiện tại / tháng</td><td class="num" id="c-cur-kwh">—</td></tr>
+                  <tr><td>Điện cho xe / tháng</td><td class="num" id="c-ev-kwh">—</td></tr>
+                  <tr><td>kWh mới / tháng</td><td class="num" id="c-new-kwh">—</td></tr>
+                  <tr><td>Hóa đơn hiện tại</td><td class="num" id="c-cur-bill">—</td></tr>
+                  <tr><td>Hóa đơn mới có xe điện</td><td class="num" id="c-new-bill">—</td></tr>
+                  <tr><td>Tăng thêm (chưa VAT)</td><td class="num" id="c-inc">—</td></tr>
+                  <tr><td><strong>Tăng thêm (gồm VAT)</strong></td><td class="num"><strong id="c-inc-vat">—</strong></td></tr>
+                  <tr><td>Giá bậc của kWh cuối (chưa VAT)</td><td class="num" id="c-marginal">—</td></tr>
+                  <tr><td>Giá bình quân mỗi kWh (gồm VAT)</td><td class="num" id="c-avg">—</td></tr>
+                  <tr><td>Cùng số kWh đó tại trạm sạc (2.700 ₫ + VAT)</td><td class="num" id="c-station">—</td></tr>
+                  <tr><td>Sạc + thuê pin / tháng (từ thẻ ①)</td><td class="num" id="c-ev-total">—</td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note">Bản miễn phí chạy hoàn toàn trên trình duyệt. Pro ($12, một lần) bỏ watermark khi in, thêm xuất Excel (6 sheet), lưu tình huống và bảng chi phí 5 năm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Cách dùng</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>1. Kiểm tra xe</h3><p>Chọn nhiên liệu, loại xe, năm sản xuất, mục đích — thẻ ② cho biết quy định 2026, 2027, 2028 và từ 2030.</p></div><div class="card step-card"><div class="step-num">2</div><h3>2. So sánh chi phí chạy</h3><p>Km/tháng, L/100km, kWh/100km và bậc EVN cho chi phí xăng vs điện thực tế.</p></div><div class="card step-card"><div class="step-num">3</div><h3>3. Giá lăn bánh</h3><p>Lệ phí trước bạ 2%, biển số, bảo hiểm, hỗ trợ hộ nghèo 20 triệu đồng và thu đổi xe cũ.</p></div><div class="card step-card"><div class="step-num">4</div><h3>4. Hóa đơn sạc</h3><p>Xem tiền điện sinh hoạt tăng bao nhiêu với biểu giá 5 bậc EVN.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">HanoiEVCalc Pro — Bộ chuyển đổi 2027 ($12)</h2>
+        <p>Bản tải một lần đi kèm máy tính: sổ Excel có công thức sống, sổ theo dõi 40 dòng, checklist, 30 prompt AI và hướng dẫn bằng tiếng Việt, Anh, Hàn.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>Sổ Excel: Xăng vs điện · Kiểm tra vùng · Lăn bánh &amp; hỗ trợ · Sạc tại nhà · Chi phí 5 năm · Bảng giá (có công thức)</li><li>Sổ theo dõi 40 dòng chuyển xăng → điện (hộ, km, tiết kiệm, hoàn vốn)</li><li>Checklist Vùng phát thải thấp Hà Nội 2027 và 30 prompt AI (VI · EN · KO)</li><li>Máy tính không watermark, xuất Excel và lưu tình huống</li></ul>
+        <p class="field-hint">Gumroad $12 một lần · tải ngay · mã giấy phép mở khóa Pro trên trang này.</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/hanoievcalc-pro" target="_blank" rel="noopener">Nhận bộ Pro ($12)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>Câu hỏi thường gặp</h2></div>
+    <div class="faq"><details><summary>Chính xác thì từ 01/01/2027 điều gì thay đổi?</summary><p>Thí điểm Vùng phát thải thấp mở rộng từ Khu vực 1–2 (Hoàn Kiếm) sang Khu vực 3 — 3,6 km² tại phường Hoàn Kiếm và Cửa Nam, khoảng 137.000 dân, bao bởi 14 tuyến phố. Từ ngày đó xe máy xăng công nghệ bị cấm ở Khu vực 1, 2, 3. Xe cá nhân vẫn được đi nhưng khuyến khích hạn chế, và từ 01/01/2028 phải đạt QCVN 99 mức 3 mới được vào Vành đai 1.</p></details><details><summary>Mức phạt khi đi vào khu vực cấm?</summary><p>Theo Nghị định 238/2026/NĐ-CP, xe máy vào khu vực cấm bị phạt 2–3 triệu đồng; ô tô 4–6 triệu đồng. Công an Hà Nội xử lý qua camera nhận diện biển số (phạt nguội).</p></details><details><summary>Mua xe máy điện có được hỗ trợ không?</summary><p>Chỉ hộ nghèo: Nghị quyết 68/2026/NQ-HĐND (01/7/2026 – 31/12/2027) hỗ trợ 100% giá trị xe điện mới trên hóa đơn, tối đa 20 triệu đồng, mỗi người một lần. Điều kiện: hộ nghèo Hà Nội, cư trú VNeID tại Hà Nội, sở hữu xe máy xăng đăng ký trước 01/7/2026, chuyển nhượng/đưa xe cũ ra khỏi vùng, đăng ký xe mới. Dự thảo hỗ trợ 20% / tối đa 5 triệu đồng cho mọi người đã bị rút tháng 6/2026.</p></details><details><summary>Tháng 12/2026 xe máy điện nào rẻ nhất?</summary><p>VinFast sau ngày 05/7/2026: Evo Grand Lite 16,5 triệu ₫ (1,2 kWh, 48 km/h), Flazz Max thuê pin từ 12,5 triệu ₫, Evo Lite thuê pin 14,3 triệu ₫ (kèm pin 18,9 triệu ₫), Evo Grand kèm pin 22,5 triệu ₫, Evo thuê pin 18,8 triệu ₫ (kèm 24,1 triệu ₫), Feliz II thuê pin 23,0 triệu ₫. Thuê pin 175.000 ₫/tháng cho 1 pin. Cộng lệ phí trước bạ 2%, phí biển số và bảo hiểm 66.000 ₫.</p></details><details><summary>Sạc tại nhà tốn bao nhiêu?</summary><p>Biểu giá sinh hoạt 5 bậc EVN từ 01/11/2026: 1.901 / 2.289 / 2.894 / 3.456 / 3.844 ₫/kWh chưa VAT (bình quân 2.159,9 ₫). Xe dùng 3 kWh/100km đi 600 km cần 18 kWh — khoảng 52.000 ₫ + VAT ở bậc 3 (2.894 ₫/kWh).</p></details><details><summary>VAT điện có tăng thật không?</summary><p>Có. Điện sinh hoạt 8% đến 31/12/2026 theo NQ 204/2025; từ 01/01/2027 áp mức 10%. Máy tính cho chuyển.</p></details><details><summary>Xe máy điện có phải nộp lệ phí trước bạ không?</summary><p>Có — xe máy điện nộp 2% lệ phí trước bạ lần đầu như xe máy xăng (chính sách 0% chỉ dành cho ô tô điện chạy pin, Nghị định 202/2026/NĐ-CP).</p></details><details><summary>Khi nào kiểm định khí thải xe máy?</summary><p>Hà Nội và TP.HCM bắt đầu kiểm định khí thải xe máy từ 01/7/2027 theo QĐ 13/2026/QĐ-TTg. Trong 18 tháng mọi xe máy phải kiểm định; sau thời hạn này sẽ kiểm tra, xử lý vi phạm.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>HanoiEVCalc</strong><p>Máy tính miễn phí Vùng phát thải thấp Hà Nội 2027 &amp; chuyển xe điện</p></div>
+      </div>
+      <div>
+        <h4>Công cụ</h4>
+        <ul>
+          <li><a href="index.html">Máy tính</a></li>
+          <li><a href="guide.html">Hướng dẫn 2027</a></li>
+          <li><a href="https://halka2.gumroad.com/l/hanoievcalc-pro" target="_blank" rel="noopener">HanoiEVCalc Pro ($12)</a></li>
+          <li><a href="../../index.html">VietTradeCalc ↗</a></li><li><a href="../../tradedocgen/vi/">TradeDocGen ↗</a></li><li><a href="../../vietpayrollcalc/vi/">VietPayrollCalc ↗</a></li><li><a href="../../2027reset/vi/">2027 Reset Planner ↗</a></li><li><a href="../../vietquotegen/vi/">VietQuoteGen ↗</a></li><li><a href="../../tripbudgetgen/vi/">TripBudgetGen ↗</a></li><li><a href="../../menucostcalc/vi/">MenuCostCalc ↗</a></li><li><a href="../../yearendtaxcalc/vi/">YearEndTaxCalc ↗</a></li><li><a href="../../vietsellercalc/vi/">VietSellerCalc ↗</a></li><li><a href="../../severancecalc/vi/">SeveranceCalc ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pháp lý</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/hanoievcalc-pro" target="_blank" rel="noopener">HanoiEVCalc Pro ($12)</a></li>
+          <li><a href="guide.html">Hướng dẫn &amp; nguồn 2027</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Công cụ khác</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">HanoiEVCalc là ước tính dựa trên Nghị quyết 57/2025/NQ-HĐND, Quyết định 3273/QĐ-UBND, Nghị quyết 68/2026/NQ-HĐND, QCVN 99:2025/BNNMT, Quyết định 2892/QĐ-BCT, giá Petrolimex ngày 17/12/2026 và giá niêm yết VinFast tháng 12/2026. Phí, khuyến mãi đại lý và ranh giới phường có thể thay đổi — hãy xác nhận với UBND phường, đại lý hoặc công an trước khi dùng con số.</p>
+    <p class="disclaimer">Cần máy tính chuyển xe điện hoặc chi phí đội xe riêng cho công ty? Nhắn @seominsu33 trên X.</p>
+    <p class="copyright">© 2026 HanoiEVCalc · Đối chiếu 24/12/2026 · Petrolimex 17/12/2026 · QĐ 2892/QĐ-BCT · NQ 57/2025 &amp; 68/2026/NQ-HĐND</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">Pro</span>
+    <h2 id="pro-modal-title">HanoiEVCalc Pro</h2>
+    <p class="modal-lead">Mở khóa toàn bộ bộ chuyển đổi 2027: in/PDF không watermark, xuất Excel, lưu tình huống và bảng chi phí 5 năm.</p>
+    <ul class="pro-feature-list"><li>In / PDF không watermark (thẻ hiện tại hoặc cả 4 thẻ)</li><li>Xuất Excel .xls — 6 sheet: Summary · Fuel_vs_EV · LEZ_Check · OnRoad_Support · Home_Charging · Inputs</li><li>Lưu, mở và xóa không giới hạn tình huống</li><li>Chi phí 5 năm theo từng năm (điện vs xăng, gồm giá mua)</li><li>Thêm 3 mẫu xe điện (Evo, Feliz II, Viper thuê pin)</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro đã kích hoạt trên trình duyệt này.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Hủy kích hoạt</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">một lần</small></div>
+        <div class="price-note">Gumroad · tải ngay · mã giấy phép mở Pro tại trang này</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/hanoievcalc-pro?wanted=true" target="_blank" rel="noopener">Mua Pro trên Gumroad ($12)</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>Đã mua Pro? Nhập mã giấy phép</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="Đã mua Pro? Nhập mã giấy phép">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Kiểm tra</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">Mã nằm trong hóa đơn Gumroad và trong README_FIRST.txt của bộ. Mã được kiểm tra trực tuyến với Gumroad và chỉ lưu trên trình duyệt này.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">Giá tính bằng USD; Gumroad quy đổi sang tiền Việt khi thanh toán.</p>
+    <p class="field-hint" style="margin-top:6px">Chúng tôi cũng làm máy tính chi phí / chuyển xe điện theo yêu cầu — nhắn @seominsu33 trên X.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">Tình huống đã lưu</h2>
+    <p class="modal-lead">Lưu bộ số liệu này và mở lại ở bất kỳ trang nào. Tính năng Pro.</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="Tên tình huống (ví dụ: Evo Grand 600 km)" aria-label="Tên tình huống (ví dụ: Evo Grand 600 km)">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">Lưu</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">Chưa có tình huống nào.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="../assets/js/app.js?v=20261224a"></script>
+</body>
+</html>
