@@ -2770,3 +2770,16 @@ html[data-theme="dark"] .warn-callout { background: #3a2c07; color: #fde68a; }
   .p-note { font-size: 10px; color: #334155; }
   .p-wm { margin-top: 10px; color: #b45309; font-weight: 700; font-size: 9.5px; }
 }
+
+/* HanoiEVCalc layout fixes */
+.summary-card { overflow-wrap: anywhere; }
+.summary-table td.num { white-space: normal; word-break: break-word; }
+.summary-table td:first-child { width: 42%; }
+.guide-table td:first-child { white-space: normal; }
+.breakdown.guide-table { table-layout: fixed; width: 100%; }
+.breakdown.guide-table th, .breakdown.guide-table td { word-break: break-word; }
+.pane-grid > div { min-width: 0; }
+.res-big { line-height: 1.15; }
+@media (max-width: 640px) {
+  .summary-table td:first-child { width: 46%; }
+}
