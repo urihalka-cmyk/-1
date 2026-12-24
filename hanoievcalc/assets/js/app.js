@@ -8,6 +8,7 @@
   var UI = D.ui;
   var CFG = window.HEV_CONFIG || {};
   var $ = function (s, r) { return (r || document).querySelector(s); };
+  function loc() { return LANG === "ko" ? "ko-KR" : (LANG === "vi" ? "vi-VN" : "en-US"); }
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   function t(key) { return UI[key] === undefined ? key : UI[key]; }
 
@@ -269,8 +270,8 @@
     var zb = $("#zone-body");
     if (zb) {
       zb.innerHTML = D.zones.map(function (z) {
-        return "<tr><td><strong>" + esc(z.name) + "</strong></td><td class=\"num\">" + decFmt(z.area, 2) +
-          '</td><td class="num">' + numFmt(z.pop) + "</td><td>" + esc(z.note) + "</td></tr>";
+        return "<tr><td><strong>" + esc(z.name) + "</strong></td><td class=\"num\">" + z.area.toLocaleString(loc(), {maximumFractionDigits:2}) +
+          '</td><td class="num">' + z.pop.toLocaleString(loc()) + "</td><td>" + esc(z.note) + "</td></tr>";
       }).join("");
     }
     var sl = $("#streets-list");
