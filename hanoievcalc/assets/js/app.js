@@ -232,7 +232,7 @@
     var cmp = null;
     if (m.priceWith && m.priceLease && m.leaseMonthly) {
       var diff = m.priceWith - m.priceLease;
-      cmp = { diff: diff, months: Math.ceil(diff / m.leaseMonthly) };
+      cmp = { diff: diff, months: Math.floor(diff / m.leaseMonthly) };
     }
     return { model: m, price: price, regfee: regfee, roadTotal: roadTotal, support: support, net: net,
       leaseM: leaseM, deposit: deposit, year1: year1, cmp: cmp, leaseMode: st.mode === "lease" };
@@ -338,10 +338,10 @@
     var html = "";
     D.models.forEach(function (m) {
       var locked = !m.free && !pro;
-      var price = m.priceLease && state.mode === "lease" ? m.priceLease : m.priceWith;
+      var showPrice = m.priceLease ? m.priceLease : m.priceWith;
       html += '<button type="button" class="preset-chip' + (m.id === state.presetId ? " active" : "") + '" data-preset="' + esc(m.id) + '">' +
         '<span class="pc-name">' + esc(m.emoji) + " " + esc(m.name) + "</span>" +
-        '<span class="pc-meta">' + esc(fmtV(m.priceWith)) + (m.leaseMonthly ? " · " + esc(fmtV(m.leaseMonthly)) + "/" + esc(LANG === "ko" ? "월" : (LANG === "vi" ? "th" : "mo")) : "") +
+        '<span class="pc-meta">' + esc(fmtV(showPrice)) + (m.leaseMonthly ? " · " + esc(fmtV(m.leaseMonthly)) + "/" + esc(LANG === "ko" ? "월" : (LANG === "vi" ? "th" : "mo")) : "") +
         (locked ? ' · <b class="pill pill-pro">★ Pro</b>' : "") + "</span></button>";
     });
     grid.innerHTML = html;
@@ -353,9 +353,12 @@
     var m = modelById(id);
     if (!m) return;
     if (!m.free && !pro) { openPro(); return; }
-    state.presetId = id; state.modelId = id; state.mode = "with";
-    state.priceE = m.priceWith; state.evkwh = m.kwh100; state.lease = m.leaseMonthly;
-    state.price = m.priceWith;
+    state.presetId = id; state.modelId = id;
+    var useLease = !!(m.priceLease && m.leaseMonthly);
+    state.mode = useLease ? "lease" : "with";
+    state.priceE = useLease ? m.priceLease : m.priceWith;
+    state.evkwh = m.kwh100; state.lease = useLease ? m.leaseMonthly : 0;
+    state.price = state.priceE;
     saveState(); syncInputs(); renderAll();
   }
 
@@ -783,7 +786,7 @@
           if (!m.priceLease) state.mode = "with";
           var useLease = state.mode === "lease" && m.priceLease > 0;
           state.price = useLease ? m.priceLease : m.priceWith;
-          state.priceE = m.priceWith; state.evkwh = m.kwh100; state.lease = useLease ? m.leaseMonthly : 0;
+          state.priceE = state.price; state.evkwh = m.kwh100; state.lease = useLease ? m.leaseMonthly : 0;
         } else if (k === "mode") {
           var mm = modelById(state.modelId);
           state.mode = el.value;
