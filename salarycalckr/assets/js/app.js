@@ -215,7 +215,7 @@
     var health = floor10(taxable * R.health["2027"]);
     var ltc = floor10(health * R.ltc["2027"]);
     var emp = floor10(taxable * R.emp["2027"]);
-    var stabRate = R.management[st.bSize] !== undefined ? R.management[st.bSize] : 0.0025;
+    var stabRate = ((R.management[st.bSize] !== undefined ? R.management[st.bSize] : 0.25) / 100);
     var stab = floor10(taxable * stabRate);
     var ind = industryById(st.bInd);
     var san = floor10(taxable * (ind.rate / 100));
@@ -362,7 +362,8 @@
     var msgs = [];
     if (m.holidayH === 0) msgs.push('<div class="callout warn-callout">' + esc(t("adv_min_noholiday")) + "</div>");
     if (m.pay > 0 && m.month > 0) {
-      if (m.meets) msgs.push('<div class="callout good">' + esc(tg("adv_min_ok", fmtW(m.gap))) + "</div>");
+      if (Math.abs(m.gap) < 1) msgs.push('<div class="callout good">' + esc(t("adv_min_equal")) + "</div>");
+      else if (m.meets) msgs.push('<div class="callout good">' + esc(tg("adv_min_ok", fmtW(m.gap))) + "</div>");
       else msgs.push('<div class="callout warn-callout">' + esc(tg("adv_min_below", fmtW(-m.gap))) + "</div>");
     }
     if (m.vs2027 < 0) msgs.push('<div class="callout warn-callout">' + esc(tg("adv_min_low", fmtW(-m.vs2027))) + "</div>");
