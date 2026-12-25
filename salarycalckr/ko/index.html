@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-page="index" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SalaryCalcKR — 2027 연봉 실수령액·4대보험·2027 최저임금·사업주 인건비 계산기</title>
+<meta name="description" content="2027년 기준 무료 연봉 실수령액 계산기: 국민연금 10%(근로자 5%·사업주 5%), 건강보험 7.19% 동결, 장기요양 0.9994%(건보료의 13.90%), 고용보험 1.8%, 근로소득 간이세액표 소득세·지방소득세(10%)로 월 실수령액과 2026년 대비 차이를 계산합니다. 2027 최저임금 10,700원과 주휴수당, 사업주 4대보험·퇴직급여까지. 가입 불필요, 브라우저에서만 계산.">
+<meta name="keywords" content="연봉 실수령액 2027, 월급 실수령액 계산기, 2027 4대보험료율, 국민연금 10%, 장기요양 0.9994%, 2027 최저임금 10700, 주휴수당 계산기, 사업주 인건비, 간이세액표, 2027 연봉 실수령액 표, SalaryCalcKR">
+<meta name="author" content="SalaryCalcKR">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/salarycalckr/ko/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/salarycalckr/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/salarycalckr/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/salarycalckr/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/salarycalckr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SalaryCalcKR">
+<meta property="og:title" content="SalaryCalcKR — 2027 연봉 실수령액·4대보험·2027 최저임금·사업주 인건비 계산기">
+<meta property="og:description" content="2027년 기준 무료 연봉 실수령액 계산기: 국민연금 10%(근로자 5%·사업주 5%), 건강보험 7.19% 동결, 장기요양 0.9994%(건보료의 13.90%), 고용보험 1.8%, 근로소득 간이세액표 소득세·지방소득세(10%)로 월 실수령액과 2026년 대비 차이를 계산합니다. 2027 최저임금 10,700원과 주휴수당, 사업주 4대보험·퇴직급여까지. 가입 불필요, 브라우저에서만 계산.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/salarycalckr/ko/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/salarycalckr/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SalaryCalcKR — 2027 연봉 실수령액·4대보험·2027 최저임금·사업주 인건비 계산기">
+<meta name="twitter:description" content="2027년 기준 무료 연봉 실수령액 계산기: 국민연금 10%(근로자 5%·사업주 5%), 건강보험 7.19% 동결, 장기요양 0.9994%(건보료의 13.90%), 고용보험 1.8%, 근로소득 간이세액표 소득세·지방소득세(10%)로 월 실수령액과 2026년 대비 차이를 계산합니다. 2027 최저임금 10,700원과 주휴수당, 사업주 4대보험·퇴직급여까지. 가입 불필요, 브라우저에서만 계산.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/salarycalckr/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261225a">
+<script>(function(){try{var t=localStorage.getItem("sc_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SalaryCalcKR", "url": "https://urihalka-cmyk.github.io/-1/salarycalckr/ko/", "description": "2027년 기준 무료 연봉 실수령액 계산기: 국민연금 10%(근로자 5%·사업주 5%), 건강보험 7.19% 동결, 장기요양 0.9994%(건보료의 13.90%), 고용보험 1.8%, 근로소득 간이세액표 소득세·지방소득세(10%)로 월 실수령액과 2026년 대비 차이를 계산합니다. 2027 최저임금 10,700원과 주휴수당, 사업주 4대보험·퇴직급여까지. 가입 불필요, 브라우저에서만 계산.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "SalaryCalcKR", "url": "https://urihalka-cmyk.github.io/-1/salarycalckr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2027년 월급 300만원이면 실수령액은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "식대 비과세가 없다면 국민연금 150,000 · 건강보험 107,850 · 장기요양 14,990 · 고용보험 27,000 = 4대보험 299,840원, 소득세 74,350원 + 지방소득세 7,430원입니다. 월 실수령액은 2,618,380원입니다. 식대 20만원을 비과세로 받으면 과세 대상이 2,800,000원으로 줄어 실수령액이 2,657,670원으로 오릅니다."}}, {"@type": "Question", "name": "2027년 국민연금 인상으로 얼마나 더 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "근로자 부담이 기준소득월액의 4.75%에서 5.0%로 오릅니다. 월 300만원이면 +7,500원, 장기요양 인상(+820원)까지 합쳐 4대보험이 월 8,320원 늘어납니다. 연봉 4,000만원·식대 20만원이면 월 실수령액이 8,690원 줄어듭니다."}}, {"@type": "Question", "name": "2027년 최저임금은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "시간급 10,700원입니다(고용노동부고시 제2026-60호, 2026-08-05). 주 40시간·월 209시간 기준 2,236,300원으로 2026년 10,320원에서 3.7%(+380원) 올랐습니다."}}, {"@type": "Question", "name": "간이세액표는 2027년에 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 2026년 2월 27일 개정표(2026-03-01 시행)가 그대로 현행이며 2027년 새 표는 아직 개정 전입니다. 자녀 공제는 1명 20,830원 · 2명 45,830원 · 3명 이상 45,830원 + 1명당 33,330원입니다."}}, {"@type": "Question", "name": "고용보험 2.0% 인상은 확정인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 고용노동부가 2026-09-01 1.8% → 2.0%(근로자 0.9% → 1.0%) 방안을 내고 2026-09-22 시행령 개정안을 입법예고했지만 2026-12-24 기준 아직 공포되지 않았습니다. 계산기는 기본 0.9%로 계산하고 1.0%로 바꿔 볼 수 있습니다."}}, {"@type": "Question", "name": "직원 1명을 쓰면 사업주는 얼마를 더 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "식대 20만원 비과세를 포함한 월 급여 300만원 기준: 사업주 4대보험 310,930원 + 퇴직급여 충당 250,000원 = 월 560,930원(급여의 18.7%)입니다. 총 인건비는 월 3,560,930원입니다."}}, {"@type": "Question", "name": "간이세액표 소득세가 최종 세금인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 미리 낸 세금이고 이듬해 2월 연말정산에서 의료비·교육비·보험료·카드 사용액 등을 반영해 정산합니다. 연중에는 원천징수 비율을 80% 또는 120%로 조정할 수 있습니다."}}]}</script>
+<script src="../assets/js/config.js?v=20261225a"></script>
+<script src="../assets/js/i18n.js?v=20261225a"></script>
+<script src="../assets/js/tax_table.js?v=20261225a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">2027년 1월 1일부터 국민연금 10%(근로자 5%), 장기요양보험료율 0.9994%(건강보험료의 13.90%), 건강보험 7.19% 동결, 최저임금 10,700원. 고용보험 2.0% 인상안은 아직 공포 전입니다. <a href="guide.html">2027 가이드 보기 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">SalaryCalcKR</span>
+      <small>2027 연봉 실수령액 · 4대보험 · 최저임금</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">계산기</a><a href="guide.html">2027 가이드</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="index.html" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="../vi/index.html" hreflang="vi" lang="vi">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>저장</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">2027 국민연금 5% · 장기요양 13.90%</span><span class="pill">2027 최저임금 10,700원</span><span class="pill">간이세액표 · 부양가족 1~11명</span><span class="pill">가입 불필요 · 브라우저에서만 계산</span></div>
+    <h1>2027 연봉 실수령액·4대보험· <span class="accent">최저임금·사업주 인건비까지 한 페이지에</span></h1>
+    <p class="lead">연봉이나 월급을 넣으면 2027년 요율로 국민연금·건강보험·장기요양·고용보험, 근로소득 간이세액표 소득세, 지방소득세를 계산해 월 실수령액을 보여 줍니다. 2026년과 얼마나 달라지는지, 2027 최저임금과 주휴수당, 사업주가 더 내는 인건비까지 네 탭에 정리했습니다.</p>
+    <div class="hero-stats"><span>2027 요율: 국민연금 10%(근로자 5% + 사업주 5%) · 건강보험 7.19%(각 3.595%) · 장기요양 0.9994%(건강보험료의 13.90%) · 고용보험 1.8%(각 0.9%)</span><span>근로소득 간이세액표: 소득세법 시행령 별표 2(2026-02-27 개정) — 가족 1~11명, 8~20세 자녀 1명 20,830원 · 2명 45,830원 · 3명 이상 1명당 33,330원, 원천징수 80/100/120%</span><span>2027 최저임금 10,700원/시간(월 209시간 2,236,300원) · 2026년 10,320원에서 +3.7% · 주 15시간 이상이면 주휴수당</span><span>사업주 부담: 국민연금 5% + 건강 3.595% + 장기요양 + 고용보험 0.9% + 고용안정 0.25~0.85% + 업종별 산재 0.5~18.5%(+0.06%) + 퇴직급여 1/12 ≈ 18~20%</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">계산기 열기</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">2027 가이드 · 근거</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card payroll" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>2027 대한민국 연봉 실수령액 계산기 — 4대보험 · 간이세액표 · 최저임금 · 사업주 인건비</h2><p>네 탭, 한 페이지. 모든 계산은 브라우저에서만 이루어지고 서버로 아무것도 보내지 않습니다.</p></div>
+        <div class="cur-pick"><span class="pill pill-light">₩ · KRW</span></div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="net" role="tab" aria-selected="true">① 실수령액</button>
+        <button type="button" class="out-tab" data-tab="min" role="tab" aria-selected="false">② 최저임금 · 주휴수당</button>
+        <button type="button" class="out-tab" data-tab="boss" role="tab" aria-selected="false">③ 사업주 인건비</button>
+        <button type="button" class="out-tab" data-tab="chg" role="tab" aria-selected="false">④ 2027 달라지는 것</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">요약 복사</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">인쇄 / PDF</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">4탭 한 번에 인쇄 (Pro)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Excel .xls (Pro)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">시나리오 저장</button>
+      </div>
+
+      <!-- ================= ① NET PAY ================= -->
+      <div class="pane active" data-pane="net">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">① 실수령액 — 2027년 4대보험과 소득세를 뺀 월급</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">연봉 또는 월급(세전)을 넣으세요. 식대는 월 20만원까지 비과세라서 4대보험과 소득세 기준에서 빠집니다.</p>
+            <h4 class="mini-h">빠른 프리셋</h4>
+            <div class="preset-grid" id="preset-grid"></div>
+            <div class="form-grid cols-2" style="margin-top:10px">
+              <div class="field"><label for="n-mode">급여 입력</label><select id="n-mode"><option value="annual">연봉 (원 / 년)</option><option value="monthly">월급 (원 / 월)</option></select></div>
+              <div class="field"><label for="n-salary">연봉 또는 월급 (원)</label><input id="n-salary" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">연봉은 ÷12 해서 월 급여로 계산합니다.</p></div>
+            </div>
+            <div class="field"><label for="n-meal">비과세 식대 (월, 원)</label><input id="n-meal" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">월 20만원까지 비과세(소득세법 제12조 제3호 러목). 없으면 0.</p></div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="n-family">공제대상 가족 수 (본인 포함)</label><select id="n-family"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option></select><p class="field-hint">본인과 배우자를 각각 1명으로 셉니다 (1~11명).</p></div>
+              <div class="field"><label for="n-child">8~20세 자녀 수</label><select id="n-child"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select><p class="field-hint">간이세액표 자녀 공제: 1명 20,830원 · 2명 45,830원 · 3명 이상은 1명당 33,330원 추가.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="n-ratio">원천징수 비율</label><select id="n-ratio"><option value="80">80%</option><option value="100">100% (기본)</option><option value="120">120%</option></select></div>
+              <div class="field"><label for="n-emp">고용보험 2027 요율</label><select id="n-emp"><option value="current">1.8% (근로자 0.9%) — 현행 시행령</option><option value="new">2.0% (근로자 1.0%) — 개정안, 공포 전</option></select></div>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>① 실수령액</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">2027년 월 실수령액</span><span class="res-big" id="res-net">—</span></div>
+              </div>
+              <p class="calc-note">세전 월급 − 4대보험 − 소득세 − 지방소득세. 10원 미만은 버립니다.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>세전 월급</td><td class="num" id="n-gross">—</td></tr>
+                  <tr><td>비과세 식대</td><td class="num" id="n-meal-row">—</td></tr>
+                  <tr><td>과세 대상 월급여</td><td class="num" id="n-taxable">—</td></tr>
+                  <tr><td>국민연금 기준소득월액 (1,000원 절사 · 상한 659만원)</td><td class="num" id="n-pbase">—</td></tr>
+                  <tr><td>국민연금 (5.0%)</td><td class="num" id="n-pension">—</td></tr>
+                  <tr><td>건강보험 (3.595%)</td><td class="num" id="n-health">—</td></tr>
+                  <tr><td>장기요양보험 (건강보험료의 13.90%)</td><td class="num" id="n-ltc">—</td></tr>
+                  <tr><td>고용보험 (0.9%)</td><td class="num" id="n-empins">—</td></tr>
+                  <tr><td><strong>4대보험 근로자 부담 합계</strong></td><td class="num"><strong id="n-ins">—</strong></td></tr>
+                  <tr><td>소득세 (간이세액표)</td><td class="num" id="n-itax">—</td></tr>
+                  <tr><td>지방소득세 (10%)</td><td class="num" id="n-ltax">—</td></tr>
+                  <tr><td><strong>소득세 + 지방소득세</strong></td><td class="num"><strong id="n-taxsum">—</strong></td></tr>
+                  <tr><td><strong>월 실수령액</strong></td><td class="num"><strong id="n-net">—</strong></td></tr>
+                  <tr><td>연 실수령액 (×12)</td><td class="num" id="n-neta">—</td></tr>
+                  <tr><td>총 공제율 (세전 대비)</td><td class="num" id="n-eff">—</td></tr>
+                </tbody>
+              </table>
+              <div id="net-advice"></div>
+              <h4 class="mini-h">2026년 → 2027년 (같은 급여)</h4>
+              <table class="breakdown summary-table">
+                <tbody>
+                  <tr><td>2026년 4대보험 (4.75% · 13.14%)</td><td class="num" id="c-ins26">—</td></tr>
+                  <tr><td>2027년 4대보험 (5.0% · 13.90%)</td><td class="num" id="c-ins27">—</td></tr>
+                  <tr><td>4대보험 증감 (월)</td><td class="num" id="c-insdiff">—</td></tr>
+                  <tr><td>2026년 월 실수령액</td><td class="num" id="c-net26">—</td></tr>
+                  <tr><td><strong>월 실수령액 증감</strong></td><td class="num"><strong id="c-netdiff">—</strong></td></tr>
+                </tbody>
+              </table>
+              <h4 class="mini-h">연봉별 월 실수령액 — 2027 vs 2026 (식대 20만 · 1인 · 자녀 0 · 100%)</h4>
+              <div class="breakdown-wrap">
+                <table class="breakdown guide-table">
+                  <thead><tr><th>연봉</th><th>2027 월 실수령</th><th>2026 월 실수령</th><th>2027 − 2026</th></tr></thead>
+                  <tbody id="tbl-body"></tbody>
+                </table>
+              </div>
+              <p class="calc-note">무료 계산기는 브라우저에서만 동작합니다. Pro($12, 1회)는 인쇄 워터마크 제거, Excel(.xls) 6시트 내보내기, 시나리오 저장, 연봉 7,000만~2억 구간과 2026 대비 상세 비교를 엽니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② MINIMUM WAGE ================= -->
+      <div class="pane" data-pane="min">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">② 2027 최저임금 · 주휴수당</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">2027년 최저임금은 시간급 10,700원(고용노동부고시 제2026-60호, 2026-08-05). 주 40시간·209시간 기준 월 2,236,300원으로 2026년(10,320원)보다 3.7%(+380원) 올랐습니다.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="m-hourly">시급 (원)</label><input id="m-hourly" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">2027 최저 10,700원 · 2026 최저 10,320원</p></div>
+              <div class="field"><label for="m-hours">주 소정근로시간</label><input id="m-hours" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">주 40시간 → 주휴 8시간 포함 월 209시간</p></div>
+            </div>
+            <div class="field"><label for="m-pay">내 월급(세전) — 최저임금 충족 확인</label><input id="m-pay" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">위 시간 기준 월 최저임금과 비교합니다.</p></div>
+            <div id="min-advice"></div>
+            <h4 class="mini-h">최저임금 2020~2027 (시간급 · 209시간 월급 · 인상률)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>연도</th><th>시간급 (원)</th><th>월급 209h (원)</th><th>인상률</th></tr></thead>
+                <tbody id="hist-body"></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">Notes</h4>
+            <ul class="pro-feature-list"><li>주휴수당: 1주 소정근로 15시간 이상이고 개근하면 주휴일 하루치 유급휴일을 줍니다(근로기준법 제55조). 주휴시간 = 주 소정근로시간 ÷ 40 × 8시간(최대 8시간).</li><li>최저임금 비교: 월 급여 ÷ 월 환산시간 ≥ 2027년 최저임금 10,700원. 월 환산시간 = (주 소정근로 + 주휴) × 4.3452.</li><li>비과세 식대·자가운전보조금도 현금으로 매달 주면 최저임금 산입 임금에 전액 들어갑니다(최저임금법 제6조, 2024년부터 제외율 0%).</li><li>최저임금은 모든 사업장·업종에 동일하게 적용되고, 도급제 근로자도 별도 적용하지 않습니다(고용노동부고시 제2026-60호).</li><li>수습 근로자는 3개월 미만이면 10% 감액할 수 있으나, 1년 미만 계약은 감액할 수 없습니다.</li></ul>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>② 최저임금 · 주휴수당</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">월 최저임금 (환산)</span><span class="res-big" id="res-min">—</span></div>
+              </div>
+              <p class="calc-note">시급 × (주 소정근로 + 주휴 시간) × 4.3452.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>입력 시급</td><td class="num" id="m-hourly-in">—</td></tr>
+                  <tr><td>주휴시간</td><td class="num" id="m-hol-h">—</td></tr>
+                  <tr><td>주휴수당 (주)</td><td class="num" id="m-hol-w">—</td></tr>
+                  <tr><td>주휴수당 (월)</td><td class="num" id="m-hol-m">—</td></tr>
+                  <tr><td>월 환산 시간</td><td class="num" id="m-month-h">—</td></tr>
+                  <tr><td><strong>월 최저임금</strong></td><td class="num"><strong id="m-month">—</strong></td></tr>
+                  <tr><td>연 최저임금 (×12)</td><td class="num" id="m-year">—</td></tr>
+                  <tr><td>2027 최저임금 대비 (시급)</td><td class="num" id="m-vs">—</td></tr>
+                  <tr><td>2026년 월 최저임금 (209h)</td><td class="num" id="m-2026">—</td></tr>
+                  <tr><td>2027 − 2026 (월)</td><td class="num" id="m-diff-m">—</td></tr>
+                  <tr><td>2027 − 2026 (연)</td><td class="num" id="m-diff-y">—</td></tr>
+                  <tr><td><strong>최저임금 충족 판정 (내 월급)</strong></td><td class="num"><strong id="m-status">—</strong></td></tr>
+                  <tr><td><strong>월 최저임금 대비 부족/여유</strong></td><td class="num"><strong id="m-gap">—</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ③ EMPLOYER COST ================= -->
+      <div class="pane" data-pane="boss">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">③ 사업주 인건비 — 직원 1명의 진짜 원가 (2027)</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">급여 + 사업주 4대보험 + 퇴직급여 충당. 사업주는 국민연금 5%, 건강보험 3.595%, 장기요양, 고용보험(실업급여 0.9% + 고용안정 0.25~0.85%), 업종별 산재보험, 퇴직급여 1/12을 더 냅니다.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="b-salary">월 급여 (세전, 원)</label><input id="b-salary" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">비과세를 포함한 세전 금액.</p></div>
+              <div class="field"><label for="b-meal">비과세 식대 (월)</label><input id="b-meal" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">보험료 기준에서 빠집니다.</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="b-size">사업장 규모</label><select id="b-size"><option value="lt150">150명 미만 — 고용안정 0.25%</option><option value="150_pri">opt_b_150_pri</option><option value="150_1000">opt_b_150_1000</option><option value="1000">1천명 이상·국가·지방자치단체 — 0.85%</option></select></div>
+              <div class="field"><label for="b-count">직원 수</label><input id="b-count" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""></div>
+            </div>
+            <div class="field"><label for="b-ind">업종 (산재보험료율)</label><select id="b-ind"><option value="finance">금융 및 보험업 (0.5% + 0.06%)</option><option value="prof">전문·보건·교육·여가 관련 서비스업</option><option value="elec">전기기계기구·정밀기구·전자제품 제조업</option><option value="pharma">의약품·화장품·연탄·석유제품 제조업</option><option value="util">전기·가스·증기·수도사업</option><option value="rent">부동산 및 임대업</option><option value="retail">도소매·음식·숙박업</option><option value="other">기타의 각종사업 (기본)</option><option value="facility">시설관리 및 사업지원 서비스업</option><option value="logistics">철도·항공·창고·운수 관련 서비스업</option><option value="telecom">통신업</option><option value="publish">출판·인쇄·제본업</option><option value="chem">화학 및 고무제품 제조업</option><option value="machinery">기계기구·금속·비금속광물제품 제조업</option><option value="food">식료품 제조업</option><option value="transport">육상 및 수상운수업</option><option value="construction">건설업 (3.5% + 0.06%)</option></select><p class="field-hint">2027 고시안(2026-12-18) = 2026 고시. 출퇴근재해 0.06% 포함 합산율.</p></div>
+            <div id="boss-advice"></div>
+            <h4 class="mini-h">Notes</h4>
+            <ul class="pro-feature-list"><li>퇴직급여: 1년 이상 근속하면 평균임금 30일분 × 근속연수(근로자퇴직급여보장법 제8조) — 매월 급여의 1/12을 충당하는 것이 일반적입니다.</li><li>산재보험료는 사업주가 전액 부담하며, 개별실적요율(최대 ±20%)·산재예방요율(최대 30% 인하)에 따라 달라질 수 있습니다.</li><li>고용보험 실업급여 0.9%는 현행 시행령(1.8%의 절반) 기준이며, 2027년 2.0% 개정안은 아직 공포 전입니다.</li><li>임금채권부담금 등 다른 부과금은 포함하지 않았습니다.</li></ul>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>③ 사업주 인건비</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">직원 1명 월 총 인건비</span><span class="res-big" id="res-boss">—</span></div>
+              </div>
+              <p class="calc-note">급여 + 사업주 4대보험 + 퇴직급여 충당.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>월 급여 (세전)</td><td class="num" id="b-salary-row">—</td></tr>
+                  <tr><td>비과세 식대</td><td class="num" id="b-meal-row">—</td></tr>
+                  <tr><td>과세 대상 월급여 (보험 기준)</td><td class="num" id="b-taxable">—</td></tr>
+                  <tr><td>국민연금 — 사업주 5.0%</td><td class="num" id="b-pension">—</td></tr>
+                  <tr><td>건강보험 — 사업주 3.595%</td><td class="num" id="b-health">—</td></tr>
+                  <tr><td>장기요양 — 사업주 몫</td><td class="num" id="b-ltc">—</td></tr>
+                  <tr><td>고용보험 — 실업급여 0.9%</td><td class="num" id="b-emp">—</td></tr>
+                  <tr><td>고용보험 — 고용안정·직업능력개발</td><td class="num" id="b-stab">—</td></tr>
+                  <tr><td>산재보험 (업종별)</td><td class="num" id="b-san">—</td></tr>
+                  <tr><td><strong>사업주 4대보험 합계</strong></td><td class="num"><strong id="b-ins">—</strong></td></tr>
+                  <tr><td>퇴직급여 충당 (1/12 = 8.33%)</td><td class="num" id="b-sev">—</td></tr>
+                  <tr><td><strong>사업주 부담 합계 (월)</strong></td><td class="num"><strong id="b-total">—</strong></td></tr>
+                  <tr><td>급여 대비 사업주 부담률</td><td class="num" id="b-rate">—</td></tr>
+                  <tr><td><strong>직원 1명 월 총 인건비</strong></td><td class="num"><strong id="b-cost">—</strong></td></tr>
+                  <tr><td>직원 1명 연 총 인건비</td><td class="num" id="b-cost-y">—</td></tr>
+                  <tr><td><strong>직원 전체 연 총 인건비</strong></td><td class="num"><strong id="b-cost-all">—</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ 2027 CHANGES ================= -->
+      <div class="pane" data-pane="chg">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">④ 2027년 1월 1일 달라지는 것</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">2026-12-25 기준·고시·의결로 확인된 값만 반영했고, 아직 확정 전인 항목은 표시했습니다.</p>
+            <div class="dday-grid">
+              <div class="dday-card"><span>2027 요율 첫 적용</span><b id="cd-newyear">—</b><small>2027-01-01</small></div>
+              <div class="dday-card"><span>국민연금 상·하한 재고시</span><b id="cd-jul">—</b><small>2027-07-01</small></div>
+              <div class="dday-card"><span>2028년 국민연금 10.5%</span><b id="cd-yearend">—</b><small>2027-12-31</small></div>
+            </div>
+            <h4 class="mini-h">4대보험료율 — 2026 → 2027</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>항목</th><th>2026년</th><th>2027년</th><th>상태</th></tr></thead>
+                <tbody><tr><td>국민연금 (총)</td><td>9.5% (각 4.75%)</td><td>10.0% (각 5.0%)</td><td>확정 — 국민연금법 부칙</td></tr><tr><td>건강보험 (총)</td><td>7.19% (각 3.595%)</td><td>7.19% (각 3.595%)</td><td>확정 — 동결, 2026-09-08</td></tr><tr><td>장기요양 (소득 대비)</td><td>0.9448% (건보의 13.14%)</td><td>0.9994% (건보의 13.90%)</td><td>국무회의 의결 2026-12-22</td></tr><tr><td>고용보험 — 실업급여</td><td>1.8% (각 0.9%)</td><td>1.8% — 개정안 2.0%</td><td>현행 시행령 · 개정안 공포 전</td></tr><tr><td>고용보험 — 고용안정 (사업주)</td><td>0.25~0.85%</td><td>유지</td><td>현행</td></tr><tr><td>산재보험 (업종별)</td><td>0.5~18.5% + 0.06%</td><td>동일</td><td>2027 고시안 2026-12-18</td></tr><tr><td>두루누리 지원율</td><td>80% (최대 174,800원)</td><td>60% (최대 138,000원)</td><td>2027 확정</td></tr></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">월 보수별 근로자 4대보험 — 2026 vs 2027 (비과세 없음)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>월 보수 (원)</th><th>2026 4대보험</th><th>2027 4대보험</th><th>2027 − 2026</th></tr></thead>
+                <tbody id="ins-body"></tbody>
+              </table>
+            </div>
+            <p class="calc-note">2027은 현행 시행령(고용보험 0.9%) 기준. 개정안(2.0%)이 시행되면 각 구간이 월급의 0.1%만큼 더 늘어납니다.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>급여명세서에 바로 닿는 2027년 변화</h3>
+              <ul class="pro-feature-list"><li>국민연금 10%(근로자·사업주 각 5.0%): 월 300만원 기준 근로자 부담 142,500원 → 150,000원 (+7,500원).</li><li>장기요양보험료율 0.9994%(건강보험료의 13.90%): 월 300만원 기준 14,170원 → 14,990원 (+820원).</li><li>건강보험료율 7.19% 동결 — 변화 없음.</li><li>고용보험 실업급여: 현행 1.8%(근로자 0.9%) 유지. 2.0%(1.0%) 개정안은 국무회의·공포 전.</li><li>2027 최저임금 10,700원(+3.7%) — 월 2,236,300원 (2026년 2,156,880원).</li><li>부양가족 기본공제 소득요건 100만원 → 300만원(근로소득만 있으면 총급여 500만 → 750만원), 2027-01-01 이후 개시 과세기간부터 (소득세법 개정, 법률 제22151호, 2026-12-22 공포).</li><li>인적용역(프리랜서) 원천징수 3.3% → 2.2% (2027-01-01 이후 지급분; 보험모집·방문판매·음료품 배달·의료보건 용역은 3.3% 유지).</li><li>외국인근로자 단일세율 19% → 21% (2027-01-01 이후 발생 근로소득, 적용기한 2029-12-31).</li><li>식대 비과세 월 20만원 유지 — 2027년에는 인상 없음.</li><li>두루누리 사회보험료 지원율 80% → 60%, 국민연금 월 최대 174,800원 → 138,000원.</li><li>국민연금 기준소득월액 상·하한 659만원·41만원은 2027-06-30까지 적용, 7월 1일부터 새로 고시.</li><li>간이세액표는 2026-02-27 개정표(2026-03-01 시행)를 그대로 사용 — 2027년 새 표는 개정 전.</li></ul>
+              <h4 class="mini-h">1월 급여명세서 확인 12가지</h4>
+              <ol class="reset-steps"><li>국민연금이 월 과세급여의 5.0%로 올랐는지 (2026년 4.75%).</li><li>기준소득월액이 659만원(상한)·41만원(하한) 안에서 1,000원 미만 절사됐는지.</li><li>건강보험료가 과세급여 × 3.595%로 그대로인지.</li><li>장기요양보험료가 건강보험료 × 13.90%로 바뀌었는지 (2026년 13.14%).</li><li>고용보험 실업급여가 0.9%인지 1.0%인지 — 시행령 공포 여부 확인.</li><li>식대 비과세 20만원이 급여명세서와 원천징수에서 빠져 있는지.</li><li>부양가족 수와 8~20세 자녀 수가 소득·세액공제신고서와 같은지.</li><li>원천징수 비율을 80%·100%·120% 중 무엇으로 신청했는지.</li><li>2026년 12월 급여와 2027년 1월 급여의 4대보험 차이를 비교했는지.</li><li>최저임금 10,700원 미달 시급이 없는지 (주휴 포함).</li><li>사업주: 국민연금 5%·장기요양 인상·산재 고시안을 인건비 예산에 반영했는지.</li><li>연말정산(이듬해 2월)에서 소득세가 정산되므로 원천징수는 미리 낸 세금임을 확인.</li></ol>
+              <p class="calc-note">SalaryCalcKR는 2026-12-25 기준 대한민국 법령에 따른 추정이며 세무·노무 자문이 아닙니다. 최종 금액은 급여명세서와 국민연금공단·국민건강보험공단·노무사에게 확인하세요.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>숫자를 읽는 방법</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>세전 → 과세</h3><p>월 급여 − 비과세 식대(월 20만원까지). 남은 금액이 4대보험과 간이세액표의 기준입니다.</p></div><div class="card step-card"><div class="step-num">2</div><h3>4대보험</h3><p>국민연금 5.0%(기준소득월액 상한 659만원), 건강보험 3.595%, 장기요양 건강보험료의 13.90%, 고용보험 0.9%. 항목마다 10원 미만은 버립니다.</p></div><div class="card step-card"><div class="step-num">3</div><h3>소득세</h3><p>과세 대상 월급여와 공제대상 가족 수로 간이세액표를 찾고, 자녀 공제를 뺀 뒤 80·100·120%를 곱해 지방소득세 10%를 더합니다.</p></div><div class="card step-card"><div class="step-num">4</div><h3>실수령액·사업주 원가</h3><p>세전 − 4대보험 − 소득세 − 지방소득세 = 실수령액. 사업주는 자기 몫 4대보험과 퇴직급여 1/12을 더 냅니다.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">SalaryCalcKR Pro — $12 키트</h2>
+        <p>이 페이지의 계산을 수식 Excel로, 직원 급여 명부와 3개 언어 가이드까지 2027년 급여 실무용으로 묶었습니다.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>수식 Excel 워크북 — Net_Pay_2027, Employer_Cost, Minimum_Wage, Compare_2026_2027, Inputs, 간이세액표 시트</li><li>직원 40명 급여 명부 — 세전·식대·부양가족·4대보험·소득세·실수령·사업주 부담 자동 계산</li><li>영어·한국어·베트남어 5쪽 PDF 가이드</li><li>12단계 급여명세서 체크리스트, AI 프롬프트 30개, 계산 해설</li><li>Gumroad 라이선스 키로 웹앱 Pro: 워터마크 없는 PDF, Excel 내보내기, 시나리오 저장, 연봉 7,000만~2억 구간</li></ul>
+        <p class="field-hint">1회 $12. 같은 키로 어느 브라우저에서나 쓰고 언제든 비활성화할 수 있습니다.</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/salarycalckr-pro" target="_blank" rel="noopener">SalaryCalcKR Pro 받기 — $12</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>자주 묻는 질문</h2></div>
+    <div class="faq"><details><summary>2027년 월급 300만원이면 실수령액은 얼마인가요?</summary><p>식대 비과세가 없다면 국민연금 150,000 · 건강보험 107,850 · 장기요양 14,990 · 고용보험 27,000 = 4대보험 299,840원, 소득세 74,350원 + 지방소득세 7,430원입니다. 월 실수령액은 2,618,380원입니다. 식대 20만원을 비과세로 받으면 과세 대상이 2,800,000원으로 줄어 실수령액이 2,657,670원으로 오릅니다.</p></details><details><summary>2027년 국민연금 인상으로 얼마나 더 내나요?</summary><p>근로자 부담이 기준소득월액의 4.75%에서 5.0%로 오릅니다. 월 300만원이면 +7,500원, 장기요양 인상(+820원)까지 합쳐 4대보험이 월 8,320원 늘어납니다. 연봉 4,000만원·식대 20만원이면 월 실수령액이 8,690원 줄어듭니다.</p></details><details><summary>2027년 최저임금은 얼마인가요?</summary><p>시간급 10,700원입니다(고용노동부고시 제2026-60호, 2026-08-05). 주 40시간·월 209시간 기준 2,236,300원으로 2026년 10,320원에서 3.7%(+380원) 올랐습니다.</p></details><details><summary>간이세액표는 2027년에 바뀌나요?</summary><p>아니요. 2026년 2월 27일 개정표(2026-03-01 시행)가 그대로 현행이며 2027년 새 표는 아직 개정 전입니다. 자녀 공제는 1명 20,830원 · 2명 45,830원 · 3명 이상 45,830원 + 1명당 33,330원입니다.</p></details><details><summary>고용보험 2.0% 인상은 확정인가요?</summary><p>아닙니다. 고용노동부가 2026-09-01 1.8% → 2.0%(근로자 0.9% → 1.0%) 방안을 내고 2026-09-22 시행령 개정안을 입법예고했지만 2026-12-24 기준 아직 공포되지 않았습니다. 계산기는 기본 0.9%로 계산하고 1.0%로 바꿔 볼 수 있습니다.</p></details><details><summary>직원 1명을 쓰면 사업주는 얼마를 더 내나요?</summary><p>식대 20만원 비과세를 포함한 월 급여 300만원 기준: 사업주 4대보험 310,930원 + 퇴직급여 충당 250,000원 = 월 560,930원(급여의 18.7%)입니다. 총 인건비는 월 3,560,930원입니다.</p></details><details><summary>간이세액표 소득세가 최종 세금인가요?</summary><p>아니요. 미리 낸 세금이고 이듬해 2월 연말정산에서 의료비·교육비·보험료·카드 사용액 등을 반영해 정산합니다. 연중에는 원천징수 비율을 80% 또는 120%로 조정할 수 있습니다.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>SalaryCalcKR</strong><p>2027 연봉 실수령액 · 4대보험 · 최저임금 계산기</p></div>
+      </div>
+      <div>
+        <h4>도구</h4>
+        <ul>
+          <li><a href="index.html">계산기</a></li>
+          <li><a href="guide.html">2027 가이드</a></li>
+          <li><a href="https://halka2.gumroad.com/l/salarycalckr-pro" target="_blank" rel="noopener">Gumroad의 SalaryCalcKR Pro</a></li>
+          <li><a href="../../index.html">VietTradeCalc ↗</a></li><li><a href="../../tradedocgen/ko/">TradeDocGen ↗</a></li><li><a href="../../vietpayrollcalc/ko/">VietPayrollCalc ↗</a></li><li><a href="../../2027reset/ko/">2027 Reset Planner ↗</a></li><li><a href="../../vietquotegen/ko/">VietQuoteGen ↗</a></li><li><a href="../../tripbudgetgen/ko/">TripBudgetGen ↗</a></li><li><a href="../../menucostcalc/ko/">MenuCostCalc ↗</a></li><li><a href="../../yearendtaxcalc/ko/">YearEndTaxCalc ↗</a></li><li><a href="../../vietsellercalc/ko/">VietSellerCalc ↗</a></li><li><a href="../../severancecalc/ko/">SeveranceCalc ↗</a></li><li><a href="../../hanoievcalc/ko/">HanoiEVCalc ↗</a></li><li><a href="../../vatcalckr/ko/">VATCalcKR ↗</a></li><li><a href="../../hkdcalc/ko/">HKDCalc ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>안내</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/salarycalckr-pro" target="_blank" rel="noopener">Gumroad의 SalaryCalcKR Pro</a></li>
+          <li><a href="guide.html">2027 가이드</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Gumroad 스토어</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">SalaryCalcKR는 2026-12-25 기준 대한민국 법령에 따른 추정이며 세무·노무 자문이 아닙니다. 최종 금액은 급여명세서와 국민연금공단·국민건강보험공단·노무사에게 확인하세요.</p>
+    <p class="disclaimer">맞춤 도구(자동화, 크롤러, Excel/ERP, 웹 도구): Threads 또는 X에서 @urihalka로 메시지 주세요.</p>
+    <p class="copyright">© 2026 SalaryCalcKR · 2026-12-25 확인 · EN · 한국어 · Tiếng Việt</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="pro-modal-title">SalaryCalcKR Pro</h2>
+    <p class="modal-lead">워터마크 없는 인쇄, Excel 내보내기, 시나리오 저장과 추가 연봉 구간을 엽니다.</p>
+    <ul class="pro-feature-list"><li>현재 탭 또는 4탭 전체를 워터마크 없이 인쇄 / PDF</li><li>Excel(.xls) 6시트 내보내기: Summary, Net_Pay_2027, Min_Wage, Employer_Cost, Compare_2026_2027, Inputs</li><li>시나리오 40개까지 이 브라우저에 저장·불러오기</li><li>실수령액 표의 연봉 7,000만 · 8,000만 · 1억 · 2억 구간</li><li>Pro 프리셋: 연봉 1억 · 3인 · 자녀 1</li><li>Gumroad 키트: 간이세액표 시트가 든 Excel 워크북, 직원 40명 명부, 3개 언어 5쪽 가이드</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro가 활성화되어 있습니다.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">비활성화</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">1회 결제</small></div>
+        <div class="price-note">같은 Gumroad 라이선스 키로 어느 기기에서나 쓸 수 있습니다.</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/salarycalckr-pro?wanted=true" target="_blank" rel="noopener">Pro 받기 — $12</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>이미 구매했다면 라이선스 키 입력</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="이미 구매했다면 라이선스 키 입력">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">확인</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">키는 Gumroad 영수증 메일에 있습니다. 확인은 Gumroad가 하며, 키는 이 브라우저에만 저장됩니다.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">수치는 2026-12-25 기준 대한민국 법령에 따른 추정이며 세무·노무 자문이 아닙니다.</p>
+    <p class="field-hint" style="margin-top:6px">맞춤 도구(급여 시트, Excel/ERP 자동화, 웹 도구)가 필요하면 @urihalka로 메시지 주세요.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">저장한 시나리오</h2>
+    <p class="modal-lead">급여 시나리오를 저장하고 나중에 불러오세요. 이 브라우저에만 저장됩니다(최대 40개).</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="시나리오 이름 (예: 2027 오퍼 — 4,000만 · 4인)" aria-label="시나리오 이름 (예: 2027 오퍼 — 4,000만 · 4인)">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">저장</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">저장한 시나리오가 없습니다.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="../assets/js/app.js?v=20261225a"></script>
+</body>
+</html>
