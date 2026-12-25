@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="vi" data-lang="vi" data-page="index" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HKDCalc — Máy tính thuế hộ kinh doanh 2027 (GTGT · TNCN · ngưỡng 1 tỷ · hóa đơn điện tử)</title>
+<meta name="description" content="Máy tính thuế hộ kinh doanh, cá nhân kinh doanh 2027 miễn phí: ngưỡng doanh thu 1 tỷ đồng (Nghị định 141/2026), thuế GTGT theo tỷ lệ % doanh thu, hai phương pháp TNCN (tỷ lệ % doanh thu hoặc thu nhập × 15/17/20%), giảm 30% TNCN cho doanh thu đến 10 tỷ (Nghị định 398/2026), lựa chọn phương pháp đến 10 tỷ từ 2027 (Luật 33/2026/QH16), hóa đơn điện tử, lịch kê khai theo quý và tiền chậm nộp 0,03%/ngày. Không cần đăng ký — chạy ngay trên trình duyệt.">
+<meta name="keywords" content="thuế hộ kinh doanh 2027, hộ kinh doanh 1 tỷ, thuế GTGT hộ kinh doanh, thuế TNCN hộ kinh doanh, Nghị định 68/2026, Nghị định 141/2026, Nghị định 398/2026, Luật 33/2026/QH16, ngưỡng 1 tỷ đồng, bỏ thuế khoán, hóa đơn điện tử hộ kinh doanh, cách tính thuế hộ kinh doanh, mẫu 01/CNKD, mẫu 01/TKN-CNKD, household business tax Vietnam, Vietnam PIT 2027, HKDCalc">
+<meta name="author" content="HKDCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#b45309">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/hkdcalc/vi/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/hkdcalc/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/hkdcalc/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/hkdcalc/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/hkdcalc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HKDCalc">
+<meta property="og:title" content="HKDCalc — Máy tính thuế hộ kinh doanh 2027 (GTGT · TNCN · ngưỡng 1 tỷ · hóa đơn điện tử)">
+<meta property="og:description" content="Máy tính thuế hộ kinh doanh, cá nhân kinh doanh 2027 miễn phí: ngưỡng doanh thu 1 tỷ đồng (Nghị định 141/2026), thuế GTGT theo tỷ lệ % doanh thu, hai phương pháp TNCN (tỷ lệ % doanh thu hoặc thu nhập × 15/17/20%), giảm 30% TNCN cho doanh thu đến 10 tỷ (Nghị định 398/2026), lựa chọn phương pháp đến 10 tỷ từ 2027 (Luật 33/2026/QH16), hóa đơn điện tử, lịch kê khai theo quý và tiền chậm nộp 0,03%/ngày. Không cần đăng ký — chạy ngay trên trình duyệt.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/hkdcalc/vi/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/hkdcalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HKDCalc — Máy tính thuế hộ kinh doanh 2027 (GTGT · TNCN · ngưỡng 1 tỷ · hóa đơn điện tử)">
+<meta name="twitter:description" content="Máy tính thuế hộ kinh doanh, cá nhân kinh doanh 2027 miễn phí: ngưỡng doanh thu 1 tỷ đồng (Nghị định 141/2026), thuế GTGT theo tỷ lệ % doanh thu, hai phương pháp TNCN (tỷ lệ % doanh thu hoặc thu nhập × 15/17/20%), giảm 30% TNCN cho doanh thu đến 10 tỷ (Nghị định 398/2026), lựa chọn phương pháp đến 10 tỷ từ 2027 (Luật 33/2026/QH16), hóa đơn điện tử, lịch kê khai theo quý và tiền chậm nộp 0,03%/ngày. Không cần đăng ký — chạy ngay trên trình duyệt.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/hkdcalc/assets/img/og-cover.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261225a">
+<script>(function(){try{var t=localStorage.getItem("hk_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "HKDCalc", "url": "https://urihalka-cmyk.github.io/-1/hkdcalc/vi/", "description": "Máy tính thuế hộ kinh doanh, cá nhân kinh doanh 2027 miễn phí: ngưỡng doanh thu 1 tỷ đồng (Nghị định 141/2026), thuế GTGT theo tỷ lệ % doanh thu, hai phương pháp TNCN (tỷ lệ % doanh thu hoặc thu nhập × 15/17/20%), giảm 30% TNCN cho doanh thu đến 10 tỷ (Nghị định 398/2026), lựa chọn phương pháp đến 10 tỷ từ 2027 (Luật 33/2026/QH16), hóa đơn điện tử, lịch kê khai theo quý và tiền chậm nộp 0,03%/ngày. Không cần đăng ký — chạy ngay trên trình duyệt.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "vi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "HKDCalc", "url": "https://urihalka-cmyk.github.io/-1/hkdcalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hộ kinh doanh có còn nộp thuế khoán hay lệ phí môn bài không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Nghị quyết 198/2025/QH15 bỏ phương pháp khoán và lệ phí môn bài từ ngày 01/01/2026. Hộ kinh doanh nay chỉ kê khai, nộp thuế GTGT và thuế TNCN."}}, {"@type": "Question", "name": "Doanh thu bao nhiêu thì không phải nộp thuế?", "acceptedAnswer": {"@type": "Answer", "text": "Doanh thu năm từ 1 tỷ đồng trở xuống: không chịu thuế GTGT, không phải nộp TNCN (Nghị định 68/2026 sửa bởi Nghị định 141/2026, hiệu lực 01/01/2026). Vẫn phải nộp Thông báo doanh thu (mẫu 01/TKN-CNKD) chậm nhất 31/01 năm sau."}}, {"@type": "Question", "name": "Trên ngưỡng thì tính thuế GTGT thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Phương pháp tính trực tiếp theo tỷ lệ % doanh thu: phân phối hàng hóa 1% · dịch vụ, xây dựng không bao thầu NVL 5% · sản xuất, vận tải, dịch vụ gắn hàng hóa, xây dựng có bao thầu NVL 3% · hoạt động khác 2%. Thuế tính trên toàn bộ doanh thu — không có khoản trừ 1 tỷ đồng cho GTGT."}}, {"@type": "Question", "name": "Thuế TNCN tính thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Hai phương pháp. PP tỷ lệ %: (doanh thu năm − 1 tỷ) × 0,5% / 2% / 5% / 1,5% / 1% theo ngành nghề. PP thu nhập: (doanh thu − chi phí được trừ) × 15% (đến 3 tỷ) / 17% (đến 50 tỷ) / 20% (trên 50 tỷ). Từ kỳ tính thuế 2027, doanh thu đến 10 tỷ được chọn một trong hai phương pháp (Luật 33/2026/QH16); trên 10 tỷ bắt buộc phương pháp thu nhập."}}, {"@type": "Question", "name": "Giảm 30% thuế TNCN là gì?", "acceptedAnswer": {"@type": "Answer", "text": "Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP giảm 30% số thuế TNCN phải nộp của kỳ tính thuế 2026 và 2027 cho cá nhân cư trú kinh doanh có doanh thu năm không quá 10 tỷ đồng — không phân biệt phương pháp tính. Chỉ giảm TNCN, không áp dụng với GTGT. Nếu doanh thu thực tế vượt 10 tỷ thì không được giảm và phải nộp bổ sung."}}, {"@type": "Question", "name": "Khi nào bắt buộc dùng hóa đơn điện tử?", "acceptedAnswer": {"@type": "Answer", "text": "Từ 01/7/2026, hộ kinh doanh có doanh thu năm trên 1 tỷ đồng phải áp dụng HĐĐT có mã của cơ quan thuế hoặc HĐĐT khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế (Nghị định 254/2026, Điều 6). Vượt 1 tỷ giữa năm thì đăng ký trong 30 ngày kể từ ngày cuối quý. Dưới 1 tỷ là tự nguyện."}}, {"@type": "Question", "name": "Khi nào phải kê khai?", "acceptedAnswer": {"@type": "Answer", "text": "Theo quý (doanh thu 1–50 tỷ): chậm nhất ngày cuối tháng đầu quý tiếp theo. Theo tháng (trên 50 tỷ): chậm nhất ngày 20 tháng sau. Thông báo doanh thu hạn 31/01; quyết toán TNCN hạn 31/3. Hạn trùng ngày nghỉ, lễ thì lùi sang ngày làm việc kế tiếp."}}]}</script>
+<script src="../assets/js/config.js?v=20261225a"></script>
+<script src="../assets/js/i18n.js?v=20261225a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">Từ 01/01/2026 đã bỏ thuế khoán và lệ phí môn bài; doanh thu năm từ 1 tỷ đồng trở xuống không chịu thuế (Nghị định 141/2026); từ kỳ tính thuế 2027 hộ doanh thu đến 10 tỷ đồng được lựa chọn tính TNCN theo tỷ lệ % doanh thu (Luật 33/2026/QH16). <a href="guide.html">Xem hướng dẫn 2027 →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">HKDCalc</span>
+      <small>Thuế hộ kinh doanh 2027</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">Máy tính</a><a href="guide.html">Hướng dẫn 2027</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="index.html" hreflang="vi" lang="vi" aria-current="true">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>Đã lưu</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">Ngưỡng 1 tỷ đồng</span><span class="pill">Giảm 30% TNCN đến 10 tỷ</span><span class="pill">Từ 2027 chọn tỷ lệ % đến 10 tỷ</span><span class="pill">Không cần đăng ký · chỉ trên trình duyệt</span></div>
+    <h1>Thuế hộ kinh doanh 2027: <span class="accent">tính GTGT và TNCN trong một trang</span></h1>
+    <p class="lead">Nhập doanh thu năm, ngành nghề và chi phí được trừ: HKDCalc cho biết có thuộc ngưỡng 1 tỷ đồng không, thuế GTGT phải nộp, so sánh hai phương pháp TNCN sau khi giảm 30%, phương pháp có lợi, nghĩa vụ hóa đơn điện tử và lịch kê khai 2027.</p>
+    <div class="hero-stats"><span>Doanh thu ≤ 1 tỷ đồng: không chịu GTGT, không nộp TNCN — chỉ nộp Thông báo doanh thu (01/TKN-CNKD) chậm nhất 31/01 năm sau</span><span>Trên 1 tỷ: GTGT 1% / 5% / 3% / 2% trên doanh thu · TNCN 0,5% / 2% / 5% / 1,5% / 1% trên (doanh thu − 1 tỷ)</span><span>Giảm 30% thuế TNCN cho kỳ tính thuế 2026 và 2027 khi doanh thu năm ≤ 10 tỷ đồng (Nghị quyết 43/2026, Nghị định 398/2026)</span><span>Hóa đơn điện tử bắt buộc trên 1 tỷ · chậm nộp 0,03%/ngày · kê khai theo quý (≤ 50 tỷ) hoặc theo tháng</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">Mở máy tính</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">Hướng dẫn &amp; căn cứ 2027</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card payroll" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>Máy tính thuế hộ kinh doanh 2027 — GTGT · 2 phương pháp TNCN · ngưỡng 1 tỷ · hóa đơn điện tử · lịch kê khai</h2><p>Bốn thẻ, một trang. Mọi phép tính chạy trên trình duyệt — không gửi dữ liệu lên máy chủ.</p></div>
+        <div class="cur-pick"><span class="pill pill-light">₫ · VND</span></div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="tax" role="tab" aria-selected="true">① Thuế 2027</button>
+        <button type="button" class="out-tab" data-tab="cmp" role="tab" aria-selected="false">② 2 phương pháp TNCN</button>
+        <button type="button" class="out-tab" data-tab="thr" role="tab" aria-selected="false">③ Ngưỡng 1 tỷ &amp; HĐĐT</button>
+        <button type="button" class="out-tab" data-tab="sch" role="tab" aria-selected="false">④ Lịch 2027 &amp; chậm nộp</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">Sao chép tóm tắt</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">In / PDF</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">In cả 4 thẻ (Pro)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Excel .xls (Pro)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">Lưu kịch bản</button>
+      </div>
+
+      <!-- ================= ① TAX 2027 ================= -->
+      <div class="pane active" data-pane="tax">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">① Thuế hộ kinh doanh — kỳ tính thuế 2027</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Doanh thu năm (VND). Doanh thu là tổng số tiền bán hàng của tất cả cửa hàng, ngành nghề và sàn thương mại điện tử, bao gồm cả phần đã được khấu trừ thuế.</p>
+            <h4 class="mini-h">Mẫu nhanh</h4>
+            <div class="preset-grid" id="preset-grid"></div>
+            <div class="form-grid cols-2" style="margin-top:10px">
+              <div class="field"><label for="t-year">Kỳ tính thuế</label><select id="t-year"><option value="2027">2027 (áp dụng Luật 33/2026: chọn đến 10 tỷ)</option><option value="2026">2026 (chỉ chọn đến 3 tỷ)</option></select></div>
+              <div class="field"><label for="t-industry">Nhóm ngành nghề (GTGT% / TNCN% trên doanh thu)</label><select id="t-industry"><option value="goods">Phân phối, cung cấp hàng hóa (bán buôn, bán lẻ) · 1% / 0.5%</option><option value="services">Dịch vụ, xây dựng không bao thầu nguyên vật liệu · 5% / 2%</option><option value="lease">Cho thuê tài sản · đại lý bảo hiểm, xổ số, bán hàng đa cấp · 5% / 5%</option><option value="production">Sản xuất, vận tải, dịch vụ gắn với hàng hóa, xây dựng có bao thầu NVL · 3% / 1.5%</option><option value="other">Hoạt động kinh doanh khác · 2% / 1%</option></select></div>
+            </div>
+            <div class="field"><label for="t-rev">Doanh thu năm (VND)</label><input id="t-rev" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Tổng doanh thu cả năm — mọi địa điểm kinh doanh và kênh bán.</p></div>
+            <div class="field"><label for="t-exp">Chi phí được trừ cả năm (VND)</label><input id="t-exp" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Chỉ dùng cho phương pháp thu nhập (doanh thu − chi phí). Cần sổ sách, hóa đơn; phương pháp thu nhập phải giữ ổn định 2 năm liên tục.</p></div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>① Thuế 2027</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Tổng thuế phải nộp (2027)</span><span class="res-big" id="res-total">—</span></div>
+              </div>
+              <p class="calc-note">GTGT + TNCN sau khi giảm 30%, theo phương pháp có lợi được phép</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Doanh thu năm</td><td class="num" id="t-rev-row">—</td></tr>
+                  <tr><td>Ngưỡng 1 tỷ đồng</td><td class="num" id="t-thr">—</td></tr>
+                  <tr><td>Tỷ lệ GTGT trên doanh thu</td><td class="num" id="t-vatrate">—</td></tr>
+                  <tr><td>Thuế GTGT (doanh thu × % GTGT)</td><td class="num" id="t-vat">—</td></tr>
+                  <tr><td>TNCN — PP tỷ lệ % (doanh thu − 1 tỷ) × %</td><td class="num" id="t-pitb">—</td></tr>
+                  <tr><td>TNCN — PP tỷ lệ % sau giảm 30%</td><td class="num" id="t-pitbr">—</td></tr>
+                  <tr><td>TNCN — PP thu nhập (doanh thu − chi phí) × %</td><td class="num" id="t-pita">—</td></tr>
+                  <tr><td>TNCN — PP thu nhập sau giảm 30%</td><td class="num" id="t-pitar">—</td></tr>
+                  <tr><td><strong>TNCN áp dụng</strong></td><td class="num"><strong id="t-applied">—</strong></td></tr>
+                  <tr><td><strong>Tổng thuế (GTGT + TNCN)</strong></td><td class="num"><strong id="t-total">—</strong></td></tr>
+                  <tr><td>Tỷ lệ hiệu dụng trên doanh thu</td><td class="num" id="t-eff">—</td></tr>
+                  <tr><td>Mỗi quý (nộp 4 lần)</td><td class="num" id="t-quarter">—</td></tr>
+                  <tr><td>Còn lại sau chi phí và thuế</td><td class="num" id="t-aftertax">—</td></tr>
+                </tbody>
+              </table>
+              <div id="tax-advice"></div>
+              <h4 class="mini-h">Hai phương pháp TNCN tại mức doanh thu của bạn</h4>
+              <table class="breakdown summary-table">
+                <tbody>
+                  <tr><td>PP tỷ lệ % — trước giảm</td><td class="num" id="pitb-raw">—</td></tr>
+                  <tr><td>PP tỷ lệ % — sau giảm 30%</td><td class="num" id="pitb-net">—</td></tr>
+                  <tr><td>PP thu nhập — trước giảm</td><td class="num" id="pita-raw">—</td></tr>
+                  <tr><td>PP thu nhập — sau giảm 30%</td><td class="num" id="pita-net">—</td></tr>
+                  <tr><td><strong>Chênh lệch (thu nhập − tỷ lệ %)</strong></td><td class="num"><strong id="pit-diff">—</strong></td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note">Máy tính miễn phí chạy hoàn toàn trên trình duyệt. Bản Pro ($12, thanh toán 1 lần) bỏ chữ ký trên bản in, thêm xuất Excel (6 sheet), lưu kịch bản, các mức doanh thu trên 10 tỷ, bảng so sánh 2026 vs 2027 và một mẫu nhanh thêm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② COMPARE ================= -->
+      <div class="pane" data-pane="cmp">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">② So sánh 2 phương pháp TNCN — bảng theo mức doanh thu</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Dùng cùng ngành nghề và tỷ lệ chi phí như thẻ ① (chi phí = doanh thu × tỷ lệ ở thẻ ①). Cột hiển thị TNCN sau giảm 30%; số trước giảm có ở thẻ ①.</p>
+            <p class="calc-note">PP tỷ lệ % = (doanh thu − 1 tỷ) × % ngành; PP thu nhập = (doanh thu − chi phí) × 15/17/20% theo bậc doanh thu. Cả hai đều được giảm 30% khi doanh thu ≤ 10 tỷ.</p>
+            <table class="breakdown summary-table">
+              <tbody>
+                <tr><td>PP tỷ lệ % — sau giảm 30%</td><td class="num" id="cmp-now-b">—</td></tr>
+                <tr><td>PP thu nhập — sau giảm 30%</td><td class="num" id="cmp-now-a">—</td></tr>
+                <tr><td><strong>Chênh lệch (thu nhập − tỷ lệ %)</strong></td><td class="num"><strong id="cmp-now-diff">—</strong></td></tr>
+                <tr><td>Phương pháp</td><td class="num" id="cmp-now-better">—</td></tr>
+              </tbody>
+            </table>
+            <h4 class="mini-h">Doanh thu hòa điểm (cùng chi phí)</h4>
+            <p class="calc-note" id="cmp-be">—</p>
+            <p class="calc-note">Tại mức doanh thu này hai phương pháp cho cùng số TNCN. Trên mức đó, phương pháp rẻ hơn là cột trong bảng.</p>
+            <h4 class="mini-h">Doanh thu</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Doanh thu</th><th style="text-align:right">PP tỷ lệ % (sau −30%)</th><th style="text-align:right">PP thu nhập (sau −30%)</th><th style="text-align:right">Rẻ hơn</th></tr></thead>
+                <tbody id="ladder-body"></tbody>
+              </table>
+            </div>
+            <div id="cmp-locked"></div>
+            <h4 class="mini-h">2026 vs 2027 cùng mức doanh thu</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Doanh thu</th><th style="text-align:right">TNCN 2026 (sau −30%)</th><th style="text-align:right">TNCN 2027 (sau −30%)</th><th style="text-align:right">Chênh lệch 2027</th></tr></thead>
+                <tbody id="vs-body"></tbody>
+              </table>
+            </div>
+            <p class="calc-note">Năm 2026 chỉ doanh thu đến 3 tỷ mới được chọn phương pháp tỷ lệ %; Luật 33/2026/QH16 mở rộng lên 10 tỷ từ kỳ tính thuế 2027.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>② 2 phương pháp TNCN</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Tại mức doanh thu của bạn</span><span class="res-big" id="res-cmp">—</span></div>
+              </div>
+              <p class="calc-note">Tại mức doanh thu này hai phương pháp cho cùng số TNCN. Trên mức đó, phương pháp rẻ hơn là cột trong bảng.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>TNCN áp dụng</td><td class="num" id="cmp-now-method">—</td></tr>
+                  <tr><td>PP tỷ lệ % — sau giảm 30%</td><td class="num" id="cmp-now-b2">—</td></tr>
+                  <tr><td>PP thu nhập — sau giảm 30%</td><td class="num" id="cmp-now-a2">—</td></tr>
+                  <tr><td><strong>Chênh lệch (thu nhập − tỷ lệ %)</strong></td><td class="num"><strong id="cmp-save">—</strong></td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note">Máy tính miễn phí chạy hoàn toàn trên trình duyệt. Bản Pro ($12, thanh toán 1 lần) bỏ chữ ký trên bản in, thêm xuất Excel (6 sheet), lưu kịch bản, các mức doanh thu trên 10 tỷ, bảng so sánh 2026 vs 2027 và một mẫu nhanh thêm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ③ THRESHOLD & E-INVOICE ================= -->
+      <div class="pane" data-pane="thr">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">③ Ngưỡng 1 tỷ đồng, hóa đơn điện tử &amp; kê khai</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Nhập doanh thu cả năm để xem thuộc nhóm nào, kê khai thế nào và nghĩa vụ hóa đơn điện tử ra sao.</p>
+            <div class="field"><label for="h-rev">Doanh thu năm (VND)</label><input id="h-rev" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Doanh thu mọi cửa hàng, ngành nghề và sàn TMĐT (bao gồm phần đã được khấu trừ thuế).</p></div>
+            <div style="display:grid;gap:8px;margin-top:6px">
+              <label class="check-row"><input type="checkbox" id="h-new" ><span>Mới bắt đầu kinh doanh trong năm (hộ mới ra kinh doanh)</span></label>
+            </div>
+            <p class="field-hint">Hộ mới thông báo doanh thu 6 tháng đầu năm chậm nhất 31/7, 6 tháng cuối năm chậm nhất 31/01 năm sau.</p>
+            <div class="field"><label for="h-cross">Quý có doanh thu lũy kế vượt 1 tỷ đồng đầu tiên</label><select id="h-cross"><option value="q1">Quý 1 (hết 31/3)</option><option value="q2">Quý 2 (hết 30/6)</option><option value="q3">Quý 3 (hết 30/9)</option><option value="q4">Quý 4 (hết 31/12)</option><option value="none">Chưa vượt</option></select><p class="field-hint">Chỉ dùng khi doanh thu trên 1 tỷ: kê khai từ quý đó và đăng ký hóa đơn điện tử trong 30 ngày kể từ ngày cuối quý.</p></div>
+            <h4 class="mini-h">Ba nhóm doanh thu (Nghị định 68/2026, sửa bởi Nghị định 141/2026)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Doanh thu năm</th><th>GTGT &amp; TNCN</th><th>Hóa đơn điện tử</th><th>Kê khai</th></tr></thead>
+                <tbody id="grp-body"><tr><td>≤ 1 tỷ</td><td>Không chịu GTGT, không nộp TNCN</td><td>Không bắt buộc (tự nguyện)</td><td>Thông báo doanh thu 31/01</td></tr><tr><td>&gt; 1 tỷ – 50 tỷ</td><td>GTGT % doanh thu · TNCN phương pháp đã chọn</td><td>Bắt buộc — đăng ký trong 30 ngày</td><td>Kê khai theo quý</td></tr><tr><td>&gt; 50 tỷ</td><td>GTGT % doanh thu · TNCN chỉ PP thu nhập</td><td>Bắt buộc</td><td>Kê khai theo tháng, hạn ngày 20</td></tr></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">③ Ngưỡng 1 tỷ đồng, hóa đơn điện tử &amp; kê khai</h4>
+            <ul class="pro-feature-list" style="margin:6px 0 10px"><li>Doanh thu tính ngưỡng là tổng doanh thu của toàn bộ hộ kinh doanh — mọi cửa hàng, ngành nghề và sàn TMĐT (bao gồm cả phần đã bị khấu trừ, khai thay, nộp thay).</li><li>Hóa đơn điện tử (Nghị định 254/2026, Điều 6): hộ kinh doanh doanh thu năm trên 1 tỷ đồng phải áp dụng HĐĐT có mã của cơ quan thuế hoặc HĐĐT khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế.</li><li>Không phải dùng HĐĐT với thu nhập từ cho thuê bất động sản, nội dung thông tin số cho khách nước ngoài, đại lý xổ số, bảo hiểm, bán hàng đa cấp đã bị khấu trừ thuế (Điều 7).</li><li>Đăng ký miễn phí trên cổng thuế (eTax Mobile / thuedientu.gdt.gov.vn); 30 ngày tính từ ngày cuối cùng của kỳ tính thuế có doanh thu lũy kế trên 1 tỷ đồng.</li><li>Vượt 1 tỷ giữa năm: kê khai từ quý phát sinh vượt ngưỡng — ngưỡng được xét theo doanh thu lũy kế, không chia theo quý.</li></ul>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>③ Ngưỡng 1 tỷ &amp; HĐĐT</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Nhóm của bạn</span><span class="res-big" id="res-hgroup">—</span></div>
+              </div>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Thuế GTGT</td><td class="num" id="h-vat">—</td></tr>
+                  <tr><td>Thuế TNCN</td><td class="num" id="h-pit">—</td></tr>
+                  <tr><td>Kỳ kê khai</td><td class="num" id="h-filing">—</td></tr>
+                  <tr><td>Hóa đơn điện tử</td><td class="num" id="h-invoice">—</td></tr>
+                  <tr><td>Hạn đăng ký HĐĐT</td><td class="num" id="h-ereg">—</td></tr>
+                  <tr><td>Mẫu hồ sơ</td><td class="num" id="h-forms">—</td></tr>
+                  <tr><td><strong>Hạn gần nhất</strong></td><td class="num"><strong id="h-deadline">—</strong></td></tr>
+                </tbody>
+              </table>
+              <div id="thr-advice"></div>
+              <div id="thr-cross"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ SCHEDULE & PENALTY ================= -->
+      <div class="pane" data-pane="sch">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">④ Lịch kê khai 2027 &amp; tiền chậm nộp</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Giờ Việt Nam. Hạn trùng ngày nghỉ, ngày lễ thì tính sang ngày làm việc kế tiếp (Nghị định 252/2026, Điều 3 khoản 7).</p>
+            <table class="breakdown summary-table">
+              <tbody>
+                <tr><td>Tờ khai Q4/2026 &amp; Thông báo doanh thu 2026 — 31/01/2027 (CN) → 01/02/2027 (T2)</td><td class="num" id="cd-q4">—</td></tr>
+                <tr><td>Quyết toán TNCN 2026 (PP thu nhập) — 31/03/2027</td><td class="num" id="cd-qt">—</td></tr>
+                <tr><td>Tờ khai Q1/2027 — 30/04/2027 (dịp lễ 30/4–1/5)</td><td class="num" id="cd-q1">—</td></tr>
+                <tr><td>Tờ khai Q2/2027 — 31/07/2027 (T7) → 02/08/2027 (T2)</td><td class="num" id="cd-q2">—</td></tr>
+                <tr><td>Tờ khai Q3/2027 — 31/10/2027 (CN) → 01/11/2027 (T2)</td><td class="num" id="cd-q3">—</td></tr>
+                <tr><td>Tờ khai Q4/2027 &amp; Thông báo doanh thu 2027 — 31/01/2028</td><td class="num" id="cd-q4n">—</td></tr>
+              </tbody>
+            </table>
+            <h4 class="mini-h">Lịch kê khai 2027</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Kỳ</th><th>Hạn nộp (giờ Việt Nam)</th></tr></thead>
+                <tbody id="sched-body"></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">Máy tính tiền chậm nộp</h4>
+            <p class="field-hint" style="margin:-4px 0 8px">Tiền chậm nộp 0,03%/ngày trên số thuế chưa nộp (Luật Quản lý thuế 108/2025, Điều 16).</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-tax">Số thuế phải nộp (VND)</label><input id="p-tax" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Tổng GTGT + TNCN của kỳ.</p></div>
+              <div class="field"><label for="p-days">Số ngày chậm nộp</label><input id="p-days" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Từ ngày tiếp theo ngày hết hạn đến ngày trước khi nộp.</p></div>
+            </div>
+            <p class="calc-note">Nộp tờ khai muộn còn bị phạt hành chính (cá nhân, hộ kinh doanh 2–5 triệu đồng tùy mức độ chậm).</p>
+            <h4 class="mini-h">12 bước kiểm tra trước khi kê khai</h4>
+            <ol class="reset-steps" id="chkdl-list"><li>Cộng tổng doanh thu cả năm từ mọi cửa hàng, ngành nghề, sàn TMĐT và kênh khác (gộp, trước phí).</li><li>Xác định doanh thu cả năm thuộc ≤ 1 tỷ, 1–50 tỷ hay &gt; 50 tỷ.</li><li>Chọn nhóm ngành nghề và tỷ lệ GTGT% / TNCN% (1/0,5 · 5/2 · 5/5 · 3/1,5 · 2/1).</li><li>Nếu được chọn phương pháp TNCN, so sánh cả hai sau giảm 30%.</li><li>Nếu chọn phương pháp thu nhập, giữ ổn định 2 năm liên tục và đủ sổ sách, hóa đơn.</li><li>Chỉ áp dụng giảm 30% TNCN khi doanh thu năm ≤ 10 tỷ (2026 và 2027).</li><li>Kiểm tra nghĩa vụ HĐĐT (doanh thu &gt; 1 tỷ) và đăng ký trong 30 ngày từ ngày cuối quý.</li><li>Tính GTGT trên toàn bộ doanh thu (không trừ 1 tỷ) và TNCN PP tỷ lệ % trên (doanh thu − 1 tỷ).</li><li>Nộp thuế từng quý trước hạn ngày cuối tháng đầu quý sau (hoặc ngày 20 nếu theo tháng).</li><li>Nộp kèm 01/BK-STK (tài khoản ngân hàng / ví điện tử) ở lần kê khai đầu năm.</li><li>Quyết toán TNCN năm chậm nhất 31/3 (PP thu nhập: 02/CNKD-TNCN-QTT).</li><li>Lưu giữ tờ khai, hóa đơn, thông báo doanh thu theo thời hạn của pháp luật quản lý thuế.</li></ol>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>④ Lịch 2027 &amp; chậm nộp</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Tiền chậm nộp</span><span class="res-big" id="res-pen">—</span></div>
+              </div>
+              <p class="calc-note">Số thuế × 0,03% × số ngày chậm</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Số thuế phải nộp</td><td class="num" id="p-tax-row">—</td></tr>
+                  <tr><td>Tiền chậm nộp (0,03%/ngày)</td><td class="num" id="p-late">—</td></tr>
+                  <tr><td><strong>Tổng phải nộp</strong></td><td class="num"><strong id="p-total">—</strong></td></tr>
+                  <tr><td>Chậm 30 ngày</td><td class="num" id="pen-d30">—</td></tr>
+                  <tr><td>Chậm 60 ngày</td><td class="num" id="pen-d60">—</td></tr>
+                  <tr><td>Chậm 90 ngày</td><td class="num" id="pen-d90">—</td></tr>
+                </tbody>
+              </table>
+              <div id="pen-advice"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Cách dùng</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>Nhập doanh thu &amp; ngành</h3><p>Doanh thu năm, nhóm ngành, chi phí được trừ — tỷ lệ 2027 đã có sẵn.</p></div><div class="card step-card"><div class="step-num">2</div><h3>Xem ngưỡng &amp; thuế</h3><p>GTGT trên doanh thu, hai phương pháp TNCN sau giảm 30% và phương pháp có lợi.</p></div><div class="card step-card"><div class="step-num">3</div><h3>Kiểm tra HĐĐT &amp; hạn</h3><p>Nhóm doanh thu, nghĩa vụ hóa đơn điện tử, mẫu hồ sơ, hạn gần nhất.</p></div><div class="card step-card"><div class="step-num">4</div><h3>Xuất &amp; lưu</h3><p>Sao chép tóm tắt, in PDF hoặc xuất Excel (Pro).</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">HKDCalc Pro ($12, 1 lần) — bộ kit 2027</h2>
+        <p>Mọi thứ hộ kinh doanh cần để chuẩn bị quyết toán 2026 và kỳ thuế 2027: sổ tính có công thức, sổ theo dõi doanh thu 40 dòng, tài liệu tra cứu 3 ngôn ngữ, checklist 12 bước và 30 prompt AI.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>Sổ Excel có công thức — 7 sheet: Start_Here, Tax_2027, PIT_Method_Compare, Threshold_ESign, Schedule_Penalty, MultiIndustry, Inputs</li><li>Sổ theo dõi doanh thu 40 dòng — tự tính GTGT, TNCN và tổng theo quý</li><li>PDF hướng dẫn tiếng Anh · 한국어 · Tiếng Việt (5 trang)</li><li>Tài liệu tỷ lệ &amp; hạn nộp · checklist 12 bước · 30 prompt AI kiểm tra</li></ul>
+        <p class="field-hint">Một mã giấy phép Gumroad mở khóa Pro trên web app: PDF không chữ ký, xuất Excel (6 sheet), lưu kịch bản, các mức doanh thu trên 10 tỷ và bảng so sánh 2026 vs 2027.</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">Nhận HKDCalc Pro — $12</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>Câu hỏi thường gặp</h2></div>
+    <div class="faq"><details><summary>Hộ kinh doanh có còn nộp thuế khoán hay lệ phí môn bài không?</summary><p>Không. Nghị quyết 198/2025/QH15 bỏ phương pháp khoán và lệ phí môn bài từ ngày 01/01/2026. Hộ kinh doanh nay chỉ kê khai, nộp thuế GTGT và thuế TNCN.</p></details><details><summary>Doanh thu bao nhiêu thì không phải nộp thuế?</summary><p>Doanh thu năm từ 1 tỷ đồng trở xuống: không chịu thuế GTGT, không phải nộp TNCN (Nghị định 68/2026 sửa bởi Nghị định 141/2026, hiệu lực 01/01/2026). Vẫn phải nộp Thông báo doanh thu (mẫu 01/TKN-CNKD) chậm nhất 31/01 năm sau.</p></details><details><summary>Trên ngưỡng thì tính thuế GTGT thế nào?</summary><p>Phương pháp tính trực tiếp theo tỷ lệ % doanh thu: phân phối hàng hóa 1% · dịch vụ, xây dựng không bao thầu NVL 5% · sản xuất, vận tải, dịch vụ gắn hàng hóa, xây dựng có bao thầu NVL 3% · hoạt động khác 2%. Thuế tính trên toàn bộ doanh thu — không có khoản trừ 1 tỷ đồng cho GTGT.</p></details><details><summary>Thuế TNCN tính thế nào?</summary><p>Hai phương pháp. PP tỷ lệ %: (doanh thu năm − 1 tỷ) × 0,5% / 2% / 5% / 1,5% / 1% theo ngành nghề. PP thu nhập: (doanh thu − chi phí được trừ) × 15% (đến 3 tỷ) / 17% (đến 50 tỷ) / 20% (trên 50 tỷ). Từ kỳ tính thuế 2027, doanh thu đến 10 tỷ được chọn một trong hai phương pháp (Luật 33/2026/QH16); trên 10 tỷ bắt buộc phương pháp thu nhập.</p></details><details><summary>Giảm 30% thuế TNCN là gì?</summary><p>Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP giảm 30% số thuế TNCN phải nộp của kỳ tính thuế 2026 và 2027 cho cá nhân cư trú kinh doanh có doanh thu năm không quá 10 tỷ đồng — không phân biệt phương pháp tính. Chỉ giảm TNCN, không áp dụng với GTGT. Nếu doanh thu thực tế vượt 10 tỷ thì không được giảm và phải nộp bổ sung.</p></details><details><summary>Khi nào bắt buộc dùng hóa đơn điện tử?</summary><p>Từ 01/7/2026, hộ kinh doanh có doanh thu năm trên 1 tỷ đồng phải áp dụng HĐĐT có mã của cơ quan thuế hoặc HĐĐT khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế (Nghị định 254/2026, Điều 6). Vượt 1 tỷ giữa năm thì đăng ký trong 30 ngày kể từ ngày cuối quý. Dưới 1 tỷ là tự nguyện.</p></details><details><summary>Khi nào phải kê khai?</summary><p>Theo quý (doanh thu 1–50 tỷ): chậm nhất ngày cuối tháng đầu quý tiếp theo. Theo tháng (trên 50 tỷ): chậm nhất ngày 20 tháng sau. Thông báo doanh thu hạn 31/01; quyết toán TNCN hạn 31/3. Hạn trùng ngày nghỉ, lễ thì lùi sang ngày làm việc kế tiếp.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>HKDCalc</strong><p>Máy tính thuế hộ kinh doanh 2027</p></div>
+      </div>
+      <div>
+        <h4>Công cụ</h4>
+        <ul>
+          <li><a href="index.html">Máy tính</a></li>
+          <li><a href="guide.html">Hướng dẫn 2027</a></li>
+          <li><a href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">HKDCalc Pro trên Gumroad</a></li>
+          <li><a href="../../index.html">VietTradeCalc ↗</a></li><li><a href="../../tradedocgen/vi/">TradeDocGen ↗</a></li><li><a href="../../vietpayrollcalc/vi/">VietPayrollCalc ↗</a></li><li><a href="../../2027reset/vi/">2027 Reset Planner ↗</a></li><li><a href="../../vietquotegen/vi/">VietQuoteGen ↗</a></li><li><a href="../../tripbudgetgen/vi/">TripBudgetGen ↗</a></li><li><a href="../../menucostcalc/vi/">MenuCostCalc ↗</a></li><li><a href="../../yearendtaxcalc/vi/">YearEndTaxCalc ↗</a></li><li><a href="../../vietsellercalc/vi/">VietSellerCalc ↗</a></li><li><a href="../../severancecalc/vi/">SeveranceCalc ↗</a></li><li><a href="../../hanoievcalc/vi/">HanoiEVCalc ↗</a></li><li><a href="../../vatcalckr/vi/">VATCalcKR ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pháp lý</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">HKDCalc Pro trên Gumroad</a></li>
+          <li><a href="guide.html">Hướng dẫn 2027</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Cửa hàng Gumroad</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">HKDCalc là ước tính theo pháp luật thuế Việt Nam tính đến 25/12/2026 và không phải tư vấn thuế. Hãy đối chiếu với cơ quan thuế (thuedientu.gdt.gov.vn / eTax Mobile) hoặc kế toán trước khi kê khai.</p>
+    <p class="disclaimer">Công cụ riêng (tự động hóa, crawler, Excel/ERP, web tool): nhắn @urihalka trên Threads hoặc X.</p>
+    <p class="copyright">© 2026 HKDCalc · Tỷ lệ đối chiếu 25/12/2026 · EN · 한국어 · Tiếng Việt</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">HKDCalc Pro</span>
+    <h2 id="pro-modal-title">Mở khóa HKDCalc Pro — $12, thanh toán 1 lần</h2>
+    <p class="modal-lead">Một mã dùng cho web app và bộ kit 2027 (sổ Excel, sổ doanh thu 40 dòng, PDF hướng dẫn, checklist, 30 prompt).</p>
+    <ul class="pro-feature-list"><li>In / PDF không chữ ký — thẻ hiện tại hoặc cả 4 thẻ</li><li>Xuất Excel (.xls) — 6 sheet: Summary, Tax_2027, Method_Compare, Threshold_ESign, Schedule_Penalty, Inputs</li><li>Lưu kịch bản — giữ đến 40 phương án doanh thu và tải lại</li><li>Các mức doanh thu trên 10 tỷ và bảng so sánh 2026 vs 2027</li><li>Mẫu nhanh thêm: shop online 12 tỷ (vượt giới hạn lựa chọn 10 tỷ)</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro đang hoạt động trên trình duyệt này.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Tắt Pro</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">1 lần</small></div>
+        <div class="price-note">Giấy phép trọn đời · một mã, mọi trình duyệt · kèm bộ kit $12</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vatcalckr-pro?wanted=true" target="_blank" rel="noopener">Mua Pro — $12</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>Đã mua? Nhập mã giấy phép</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="Đã mua? Nhập mã giấy phép">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Kiểm tra</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">Mã nằm trong email hóa đơn Gumroad. Việc xác thực do Gumroad thực hiện; mã chỉ lưu trên trình duyệt này.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">Số liệu là ước tính theo pháp luật thuế Việt Nam tính đến 25/12/2026 — không phải tư vấn thuế. Hãy đối chiếu với cơ quan thuế hoặc kế toán trước khi kê khai.</p>
+    <p class="field-hint" style="margin-top:6px">Cần công cụ riêng (quản lý doanh thu, tự động hóa hóa đơn, Excel/ERP)? Nhắn @urihalka.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">Kịch bản đã lưu</h2>
+    <p class="modal-lead">Lưu phương án doanh thu và tải lại sau. Chỉ lưu trên trình duyệt này (tối đa 40).</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="Tên kịch bản (VD: Kế hoạch 2027 — tạp hóa 4,8 tỷ)" aria-label="Tên kịch bản (VD: Kế hoạch 2027 — tạp hóa 4,8 tỷ)">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">Lưu</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">Chưa có kịch bản nào.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="../assets/js/app.js?v=20261225a"></script>
+</body>
+</html>
