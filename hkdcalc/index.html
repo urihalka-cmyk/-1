@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-page="index" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HKDCalc — Vietnam Household Business Tax Calculator 2027 (VAT · PIT · 1 billion threshold · e-invoice)</title>
+<meta name="description" content="Free Vietnam household business (hộ kinh doanh) tax calculator for 2027: the 1 billion VND threshold (Decree 141/2026), VAT % on revenue, both PIT methods (revenue % or income × 15/17/20%), the 30% PIT reduction up to 10 billion (Decree 398/2026), the 10 billion choice rule from 2027 (Law 33/2026/QH16), e-invoice obligation, quarterly deadlines and the 0.03%/day late payment. No sign-up — runs in your browser.">
+<meta name="keywords" content="thuế hộ kinh doanh 2027, hộ kinh doanh 1 tỷ, thuế GTGT hộ kinh doanh, thuế TNCN hộ kinh doanh, Nghị định 68/2026, Nghị định 141/2026, Nghị định 398/2026, Luật 33/2026, ngưỡng 1 tỷ đồng, thuế khoán bỏ, hóa đơn điện tử hộ kinh doanh, cách tính thuế hộ kinh doanh, household business tax Vietnam, Vietnam PIT 2027, HKDCalc">
+<meta name="author" content="HKDCalc">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#b45309">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/hkdcalc/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/hkdcalc/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/hkdcalc/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/hkdcalc/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/hkdcalc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HKDCalc">
+<meta property="og:title" content="HKDCalc — Vietnam Household Business Tax Calculator 2027 (VAT · PIT · 1 billion threshold · e-invoice)">
+<meta property="og:description" content="Free Vietnam household business (hộ kinh doanh) tax calculator for 2027: the 1 billion VND threshold (Decree 141/2026), VAT % on revenue, both PIT methods (revenue % or income × 15/17/20%), the 30% PIT reduction up to 10 billion (Decree 398/2026), the 10 billion choice rule from 2027 (Law 33/2026/QH16), e-invoice obligation, quarterly deadlines and the 0.03%/day late payment. No sign-up — runs in your browser.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/hkdcalc/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/hkdcalc/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HKDCalc — Vietnam Household Business Tax Calculator 2027 (VAT · PIT · 1 billion threshold · e-invoice)">
+<meta name="twitter:description" content="Free Vietnam household business (hộ kinh doanh) tax calculator for 2027: the 1 billion VND threshold (Decree 141/2026), VAT % on revenue, both PIT methods (revenue % or income × 15/17/20%), the 30% PIT reduction up to 10 billion (Decree 398/2026), the 10 billion choice rule from 2027 (Law 33/2026/QH16), e-invoice obligation, quarterly deadlines and the 0.03%/day late payment. No sign-up — runs in your browser.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/hkdcalc/assets/img/og-cover.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=20261225a">
+<script>(function(){try{var t=localStorage.getItem("hk_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "HKDCalc", "url": "https://urihalka-cmyk.github.io/-1/hkdcalc/", "description": "Free Vietnam household business (hộ kinh doanh) tax calculator for 2027: the 1 billion VND threshold (Decree 141/2026), VAT % on revenue, both PIT methods (revenue % or income × 15/17/20%), the 30% PIT reduction up to 10 billion (Decree 398/2026), the 10 billion choice rule from 2027 (Law 33/2026/QH16), e-invoice obligation, quarterly deadlines and the 0.03%/day late payment. No sign-up — runs in your browser.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "HKDCalc", "url": "https://urihalka-cmyk.github.io/-1/hkdcalc/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do household businesses still pay the lump-sum tax (thuế khoán) or the môn bài fee?", "acceptedAnswer": {"@type": "Answer", "text": "No. Resolution 198/2025/QH15 abolished the lump-sum method and the môn bài fee from 1 January 2026. Household businesses now declare VAT and PIT only, by the declaration method."}}, {"@type": "Question", "name": "What revenue is exempt?", "acceptedAnswer": {"@type": "Answer", "text": "Annual revenue of 1 billion VND or less: not subject to VAT and no PIT (Decree 68/2026 as amended by Decree 141/2026, effective 1 January 2026). You still file the annual revenue notice (form 01/TKN-CNKD) by 31 January of the next year."}}, {"@type": "Question", "name": "How do I calculate VAT above the threshold?", "acceptedAnswer": {"@type": "Answer", "text": "Direct method on revenue: 1% distribution of goods · 5% services and construction without materials · 3% production, transport, services tied to goods, construction with materials · 2% other activities. VAT is on the whole revenue — there is no 1 billion deduction for VAT."}}, {"@type": "Question", "name": "How is PIT calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Two methods. Revenue % method: (annual revenue − 1 billion) × 0.5% / 2% / 5% / 1.5% / 1% by industry. Income method: (revenue − deductible expenses) × 15% (up to 3 billion) / 17% (up to 50 billion) / 20% (above 50 billion). From tax year 2027, businesses with revenue up to 10 billion may choose either method (Law 33/2026/QH16); above 10 billion the income method is mandatory."}}, {"@type": "Question", "name": "What is the 30% PIT reduction?", "acceptedAnswer": {"@type": "Answer", "text": "Resolution 43/2026/QH16 and Decree 398/2026 reduce the PIT payable for the 2026 and 2027 tax years by 30% for resident business individuals whose annual revenue is 10 billion VND or less — whatever the method. It applies to PIT only, not VAT. If actual revenue exceeds 10 billion the reduction must be paid back."}}, {"@type": "Question", "name": "When must I use e-invoice?", "acceptedAnswer": {"@type": "Answer", "text": "From 1 July 2026, household businesses with annual revenue above 1 billion VND must use e-invoice with the tax code or e-invoice from a cash register connected to the tax authority (Decree 254/2026, Art. 6). If you cross 1 billion during the year, register within 30 days of the end of that quarter. Below 1 billion it is voluntary."}}, {"@type": "Question", "name": "When do I file?", "acceptedAnswer": {"@type": "Answer", "text": "Quarterly (revenue 1–50 billion): by the last day of the first month of the next quarter. Monthly (above 50 billion): by the 20th of the next month. The revenue notice is due 31 January. PIT finalisation (income method) is due 31 March. When a deadline falls on a weekend or holiday it moves to the next working day."}}]}</script>
+<script src="assets/js/config.js?v=20261225a"></script>
+<script src="assets/js/i18n.js?v=20261225a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">From 1 Jan 2026 the lump-sum tax (thuế khoán) and môn bài fee are gone; revenue up to 1 billion VND is exempt (Decree 141/2026), and from the 2027 tax year businesses up to 10 billion may choose the revenue-% PIT method (Law 33/2026/QH16). <a href="guide.html">Read the 2027 guide →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">HKDCalc</span>
+      <small>Vietnam household business tax 2027</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">Calculator</a><a href="guide.html">2027 guide</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="index.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="vi/index.html" hreflang="vi" lang="vi">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>Saved</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">Threshold 1 billion VND</span><span class="pill">PIT −30% up to 10 billion</span><span class="pill">Choose revenue % up to 10 billion (from 2027)</span><span class="pill">No sign-up · your browser only</span></div>
+    <h1>Vietnam household business tax 2027: <span class="accent">VAT and PIT in one page</span></h1>
+    <p class="lead">Enter your annual revenue, industry and deductible expenses: HKDCalc shows whether you are under the 1 billion VND threshold, the VAT payable, both PIT methods side by side with the 30% reduction, which method is cheaper, the e-invoice obligation and the 2027 filing calendar.</p>
+    <div class="hero-stats"><span>Revenue ≤ 1 billion VND: no VAT, no PIT — only the annual revenue notice (form 01/TKN-CNKD) due 31 January</span><span>Above 1 billion: VAT 1% / 5% / 3% / 2% on revenue · PIT 0.5% / 2% / 5% / 1.5% / 1% on (revenue − 1 billion)</span><span>PIT 30% reduction for 2026 and 2027 when annual revenue ≤ 10 billion (Resolution 43/2026, Decree 398/2026)</span><span>E-invoice mandatory above 1 billion · late payment 0.03%/day · declarations quarterly (≤ 50 billion) or monthly</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">Open the calculator</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">2027 guide &amp; sources</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card payroll" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>Household business tax calculator 2027 — VAT · PIT methods · threshold · e-invoice · deadlines</h2><p>Four tabs, one page. Everything runs in your browser — nothing is sent to a server.</p></div>
+        <div class="cur-pick"><span class="pill pill-light">₫ · VND</span></div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="tax" role="tab" aria-selected="true">① Tax 2027</button>
+        <button type="button" class="out-tab" data-tab="cmp" role="tab" aria-selected="false">② PIT methods</button>
+        <button type="button" class="out-tab" data-tab="thr" role="tab" aria-selected="false">③ 1B threshold &amp; e-invoice</button>
+        <button type="button" class="out-tab" data-tab="sch" role="tab" aria-selected="false">④ 2027 calendar &amp; late payment</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">Copy summary</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">Print / PDF</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">Print all 4 (Pro)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Excel .xls (Pro)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">Save scenario</button>
+      </div>
+
+      <!-- ================= ① TAX 2027 ================= -->
+      <div class="pane active" data-pane="tax">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">① Household business tax — tax year 2027</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Annual revenue in VND. Revenue means total sales of every shop, every industry and every e-commerce platform, including amounts the platform withheld tax on.</p>
+            <h4 class="mini-h">Quick presets</h4>
+            <div class="preset-grid" id="preset-grid"></div>
+            <div class="form-grid cols-2" style="margin-top:10px">
+              <div class="field"><label for="t-year">Tax year</label><select id="t-year"><option value="2027">2027 (Law 33/2026 applies: choose up to 10 billion)</option><option value="2026">2026 (choose only up to 3 billion)</option></select></div>
+              <div class="field"><label for="t-industry">Industry group (VAT % / PIT % on revenue)</label><select id="t-industry"><option value="goods">Distribution &amp; supply of goods (wholesale / retail) · 1% / 0.5%</option><option value="services">Services · construction without materials · 5% / 2%</option><option value="lease">Asset rental · insurance, lottery, MLM agents · 5% / 5%</option><option value="production">Production · transport · services tied to goods · construction with materials · 3% / 1.5%</option><option value="other">Other business activities · 2% / 1%</option></select></div>
+            </div>
+            <div class="field"><label for="t-rev">Annual revenue (VND)</label><input id="t-rev" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Total revenue of the whole year, all locations and channels.</p></div>
+            <div class="field"><label for="t-exp">Deductible expenses for the year (VND)</label><input id="t-exp" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Used only for the income method (revenue − expenses). Keep invoices and books — method 1 must be kept for 2 consecutive years.</p></div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>① Tax 2027</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Total tax payable (2027)</span><span class="res-big" id="res-total">—</span></div>
+              </div>
+              <p class="calc-note">VAT + PIT after the 30% reduction, using the cheaper method allowed by law</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Annual revenue</td><td class="num" id="t-rev-row">—</td></tr>
+                  <tr><td>1 billion threshold</td><td class="num" id="t-thr">—</td></tr>
+                  <tr><td>VAT rate on revenue</td><td class="num" id="t-vatrate">—</td></tr>
+                  <tr><td>VAT payable (revenue × VAT %)</td><td class="num" id="t-vat">—</td></tr>
+                  <tr><td>PIT — revenue method (revenue − 1 billion) × %</td><td class="num" id="t-pitb">—</td></tr>
+                  <tr><td>PIT — revenue method after 30% reduction</td><td class="num" id="t-pitbr">—</td></tr>
+                  <tr><td>PIT — income method (revenue − expenses) × %</td><td class="num" id="t-pita">—</td></tr>
+                  <tr><td>PIT — income method after 30% reduction</td><td class="num" id="t-pitar">—</td></tr>
+                  <tr><td><strong>PIT applied</strong></td><td class="num"><strong id="t-applied">—</strong></td></tr>
+                  <tr><td><strong>Total tax (VAT + PIT)</strong></td><td class="num"><strong id="t-total">—</strong></td></tr>
+                  <tr><td>Effective rate on revenue</td><td class="num" id="t-eff">—</td></tr>
+                  <tr><td>Per quarter (pay 4 times)</td><td class="num" id="t-quarter">—</td></tr>
+                  <tr><td>Revenue left after expenses and tax</td><td class="num" id="t-aftertax">—</td></tr>
+                </tbody>
+              </table>
+              <div id="tax-advice"></div>
+              <h4 class="mini-h">Both PIT methods at your revenue</h4>
+              <table class="breakdown summary-table">
+                <tbody>
+                  <tr><td>Revenue method — before reduction</td><td class="num" id="pitb-raw">—</td></tr>
+                  <tr><td>Revenue method — after 30% reduction</td><td class="num" id="pitb-net">—</td></tr>
+                  <tr><td>Income method — before reduction</td><td class="num" id="pita-raw">—</td></tr>
+                  <tr><td>Income method — after 30% reduction</td><td class="num" id="pita-net">—</td></tr>
+                  <tr><td><strong>Difference (income − revenue)</strong></td><td class="num"><strong id="pit-diff">—</strong></td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note">The free calculator runs entirely in your browser. Pro ($12, one-time) removes the print watermark, adds Excel export (6 sheets), saved scenarios, the &gt;10 billion ladder rows, a 2026-vs-2027 column and an extra preset.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② COMPARE ================= -->
+      <div class="pane" data-pane="cmp">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">② PIT method comparison — revenue ladder</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Same industry and expense ratio as tab ① (expenses = revenue × the ratio from tab ①). Column values show PIT after the 30% reduction; the amounts before the reduction are shown on tab ①.</p>
+            <p class="calc-note">Method B = (revenue − 1 billion) × industry %; Method A = (revenue − expenses) × 15 / 17 / 20% by revenue band. Both get the 30% reduction when revenue ≤ 10 billion.</p>
+            <table class="breakdown summary-table">
+              <tbody>
+                <tr><td>Revenue method — after 30% reduction</td><td class="num" id="cmp-now-b">—</td></tr>
+                <tr><td>Income method — after 30% reduction</td><td class="num" id="cmp-now-a">—</td></tr>
+                <tr><td><strong>Difference (income − revenue)</strong></td><td class="num"><strong id="cmp-now-diff">—</strong></td></tr>
+                <tr><td>Method</td><td class="num" id="cmp-now-better">—</td></tr>
+              </tbody>
+            </table>
+            <h4 class="mini-h">Break-even revenue (same expenses)</h4>
+            <p class="calc-note" id="cmp-be">—</p>
+            <p class="calc-note">At this revenue both methods give the same PIT. With your expenses, the cheaper method above this point is shown in the ladder.</p>
+            <h4 class="mini-h">Revenue</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Revenue</th><th style="text-align:right">Revenue % (after −30%)</th><th style="text-align:right">Income method (after −30%)</th><th style="text-align:right">Cheaper</th></tr></thead>
+                <tbody id="ladder-body"></tbody>
+              </table>
+            </div>
+            <div id="cmp-locked"></div>
+            <h4 class="mini-h">2026 vs 2027 at the same revenue</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Revenue</th><th style="text-align:right">2026 PIT (after −30%)</th><th style="text-align:right">2027 PIT (after −30%)</th><th style="text-align:right">2027 saving</th></tr></thead>
+                <tbody id="vs-body"></tbody>
+              </table>
+            </div>
+            <p class="calc-note">In 2026 only revenue up to 3 billion could choose the revenue % method; Law 33/2026/QH16 widens the choice to 10 billion from tax year 2027.</p>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>② PIT methods</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">At your revenue</span><span class="res-big" id="res-cmp">—</span></div>
+              </div>
+              <p class="calc-note">At this revenue both methods give the same PIT. With your expenses, the cheaper method above this point is shown in the ladder.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>PIT applied</td><td class="num" id="cmp-now-method">—</td></tr>
+                  <tr><td>Revenue method — after 30% reduction</td><td class="num" id="cmp-now-b2">—</td></tr>
+                  <tr><td>Income method — after 30% reduction</td><td class="num" id="cmp-now-a2">—</td></tr>
+                  <tr><td><strong>Difference (income − revenue)</strong></td><td class="num"><strong id="cmp-save">—</strong></td></tr>
+                </tbody>
+              </table>
+              <p class="calc-note">The free calculator runs entirely in your browser. Pro ($12, one-time) removes the print watermark, adds Excel export (6 sheets), saved scenarios, the &gt;10 billion ladder rows, a 2026-vs-2027 column and an extra preset.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ③ THRESHOLD & E-INVOICE ================= -->
+      <div class="pane" data-pane="thr">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">③ The 1 billion threshold, e-invoice &amp; filing</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Enter the year&#x27;s revenue to see which group you fall into, how you file and what the e-invoice rules are.</p>
+            <div class="field"><label for="h-rev">Annual revenue (VND)</label><input id="h-rev" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Revenue from every shop, industry and e-commerce platform (including amounts the platform withheld tax on).</p></div>
+            <div style="display:grid;gap:8px;margin-top:6px">
+              <label class="check-row"><input type="checkbox" id="h-new" ><span>Started business this year (new household business)</span></label>
+            </div>
+            <p class="field-hint">New businesses announce revenue by 31 July (first half) and 31 January next year (second half).</p>
+            <div class="field"><label for="h-cross">Quarter in which cumulative revenue first exceeded 1 billion</label><select id="h-cross"><option value="q1">Q1 (by 31 Mar)</option><option value="q2">Q2 (by 30 Jun)</option><option value="q3">Q3 (by 30 Sep)</option><option value="q4">Q4 (by 31 Dec)</option><option value="none">Not exceeded</option></select><p class="field-hint">Used only when revenue is above 1 billion: you declare from that quarter and register e-invoice within 30 days of the quarter end.</p></div>
+            <h4 class="mini-h">Three revenue groups (Decree 68/2026 as amended by Decree 141/2026)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Annual revenue</th><th>VAT &amp; PIT</th><th>E-invoice</th><th>Filing</th></tr></thead>
+                <tbody id="grp-body"><tr><td>≤ 1 billion</td><td>No VAT, no PIT</td><td>Not mandatory (voluntary)</td><td>Revenue notice by 31 Jan</td></tr><tr><td>&gt; 1 billion – 50 billion</td><td>VAT % on revenue · PIT by chosen method</td><td>Mandatory — register within 30 days</td><td>Quarterly filing</td></tr><tr><td>&gt; 50 billion</td><td>VAT % on revenue · PIT income method only</td><td>Mandatory</td><td>Monthly filing by the 20th</td></tr></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">③ The 1 billion threshold, e-invoice &amp; filing</h4>
+            <ul class="pro-feature-list" style="margin:6px 0 10px"><li>Threshold revenue counts total sales of the whole household business — every shop, industry and e-commerce platform (including amounts the platform withheld tax on).</li><li>E-invoice (Decree 254/2026, Art. 6): household businesses above 1 billion VND must use e-invoice with the tax code or e-invoice created from a cash register connected to the tax authority.</li><li>E-invoice is not required for real-estate rental income, digital content to foreign customers, or lottery / insurance / MLM agents whose tax was withheld by the company.</li><li>Registration is free of charge on the tax portal (eTax Mobile / thuedientu.gdt.gov.vn); the 30 days run from the last day of the quarter in which cumulative revenue passed 1 billion.</li><li>If you cross 1 billion in the middle of the year, you start declaring from that quarter — the 1 billion exemption is prorated by the cumulative revenue test, not by the quarter.</li></ul>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>③ 1B threshold &amp; e-invoice</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Your group</span><span class="res-big" id="res-hgroup">—</span></div>
+              </div>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>VAT</td><td class="num" id="h-vat">—</td></tr>
+                  <tr><td>PIT</td><td class="num" id="h-pit">—</td></tr>
+                  <tr><td>Filing period</td><td class="num" id="h-filing">—</td></tr>
+                  <tr><td>E-invoice</td><td class="num" id="h-invoice">—</td></tr>
+                  <tr><td>E-invoice registration deadline</td><td class="num" id="h-ereg">—</td></tr>
+                  <tr><td>Forms to file</td><td class="num" id="h-forms">—</td></tr>
+                  <tr><td><strong>Next deadline</strong></td><td class="num"><strong id="h-deadline">—</strong></td></tr>
+                </tbody>
+              </table>
+              <div id="thr-advice"></div>
+              <div id="thr-cross"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ SCHEDULE & PENALTY ================= -->
+      <div class="pane" data-pane="sch">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">④ 2027 filing calendar &amp; late payment</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Vietnam time. When a deadline falls on a weekend or public holiday it moves to the next working day (Decree 252/2026, Art. 3.7).</p>
+            <table class="breakdown summary-table">
+              <tbody>
+                <tr><td>Q4/2026 declaration &amp; 2026 revenue notice — 31 Jan 2027 (Sun) → Mon 1 Feb 2027</td><td class="num" id="cd-q4">—</td></tr>
+                <tr><td>2026 PIT finalisation (income method) — 31 Mar 2027</td><td class="num" id="cd-qt">—</td></tr>
+                <tr><td>Q1/2027 declaration — 30 Apr 2027 (30 Apr – 1 May holiday)</td><td class="num" id="cd-q1">—</td></tr>
+                <tr><td>Q2/2027 declaration — 31 Jul 2027 (Sat) → Mon 2 Aug 2027</td><td class="num" id="cd-q2">—</td></tr>
+                <tr><td>Q3/2027 declaration — 31 Oct 2027 (Sun) → Mon 1 Nov 2027</td><td class="num" id="cd-q3">—</td></tr>
+                <tr><td>Q4/2027 declaration &amp; 2027 revenue notice — 31 Jan 2028</td><td class="num" id="cd-q4n">—</td></tr>
+              </tbody>
+            </table>
+            <h4 class="mini-h">2027 filing calendar</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Period</th><th>Deadline (Vietnam time)</th></tr></thead>
+                <tbody id="sched-body"></tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">Late payment calculator</h4>
+            <p class="field-hint" style="margin:-4px 0 8px">Late payment interest is 0.03% per day on the unpaid tax (Law on Tax Administration 108/2025, Art. 16).</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-tax">Tax payable (VND)</label><input id="p-tax" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">VAT + PIT due for the period.</p></div>
+              <div class="field"><label for="p-days">Days late</label><input id="p-days" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">From the day after the deadline to the day before payment.</p></div>
+            </div>
+            <p class="calc-note">A late declaration also carries an administrative fine (2–5 million VND for individuals and household businesses depending on the delay).</p>
+            <h4 class="mini-h">12-step checklist before you file</h4>
+            <ol class="reset-steps" id="chkdl-list"><li>Add up the year&#x27;s revenue from every shop, industry, e-commerce platform and other channel (gross, before fees).</li><li>Confirm whether total revenue is ≤ 1 billion, 1–50 billion, or &gt; 50 billion VND.</li><li>Pick the industry group and its VAT % / PIT % on revenue (1/0.5 · 5/2 · 5/5 · 3/1.5 · 2/1).</li><li>If you may choose the PIT method, compare both (revenue % vs income × 15/17/20%) after the 30% reduction.</li><li>If you choose the income method, keep the same method for 2 consecutive years and keep books and invoices.</li><li>Apply the 30% PIT reduction only where annual revenue ≤ 10 billion (2026 and 2027).</li><li>Check whether e-invoice is mandatory (revenue &gt; 1 billion) and register within 30 days of the quarter end.</li><li>Calculate VAT on full revenue (no 1 billion deduction) and PIT on (revenue − 1 billion) for the revenue method.</li><li>Pay each quarter&#x27;s tax by the deadline of the first month of the next quarter (or the 20th if monthly).</li><li>Attach form 01/BK-STK (bank account / e-wallet) to the first filing of the year.</li><li>Finalise PIT for the year by 31 March (income method: form 02/CNKD-TNCN-QTT).</li><li>Keep the declarations, invoices and revenue notice for the period set by the tax administration law.</li></ol>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>④ 2027 calendar &amp; late payment</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Late payment interest</span><span class="res-big" id="res-pen">—</span></div>
+              </div>
+              <p class="calc-note">Tax × 0.03% × days late</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Tax payable</td><td class="num" id="p-tax-row">—</td></tr>
+                  <tr><td>Late payment interest (0.03%/day)</td><td class="num" id="p-late">—</td></tr>
+                  <tr><td><strong>Total to pay</strong></td><td class="num"><strong id="p-total">—</strong></td></tr>
+                  <tr><td>30 days late</td><td class="num" id="pen-d30">—</td></tr>
+                  <tr><td>60 days late</td><td class="num" id="pen-d60">—</td></tr>
+                  <tr><td>90 days late</td><td class="num" id="pen-d90">—</td></tr>
+                </tbody>
+              </table>
+              <div id="pen-advice"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>How it works</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>Enter revenue &amp; industry</h3><p>Annual revenue, industry group and deductible expenses — the 2027 rates are built in.</p></div><div class="card step-card"><div class="step-num">2</div><h3>See the threshold and tax</h3><p>VAT on revenue, both PIT methods with the 30% reduction and the cheaper one applied.</p></div><div class="card step-card"><div class="step-num">3</div><h3>Check the e-invoice &amp; deadline</h3><p>Your group, e-invoice obligation, forms and the next filing date.</p></div><div class="card step-card"><div class="step-num">4</div><h3>Export &amp; keep</h3><p>Copy summary, print a PDF report or export the Excel workbook (Pro).</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">HKDCalc Pro ($12, one-time) — the 2027 kit</h2>
+        <p>Everything a household business needs to prepare 2026 finalisation and the 2027 tax year: a formula workbook, a 40-row revenue register, a three-language reference, a 12-step checklist and 30 AI prompts.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>Excel workbook with formulas — 7 sheets: Start_Here, Tax_2027, PIT_Method_Compare, Threshold_ESign, Schedule_Penalty, MultiIndustry and Inputs</li><li>40-row revenue register with VAT, PIT and summary by quarter</li><li>Guide PDF in English · 한국어 · Tiếng Việt (5 pages)</li><li>Rates &amp; deadlines reference · 12-step checklist · 30 AI review prompts</li></ul>
+        <p class="field-hint">One Gumroad license key unlocks the Pro features on the web app: watermark-free PDF, Excel export (6 sheets), saved scenarios, the &gt;10 billion ladder rows and the 2026-vs-2027 comparison.</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">Get HKDCalc Pro — $12</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>Frequently asked questions</h2></div>
+    <div class="faq"><details><summary>Do household businesses still pay the lump-sum tax (thuế khoán) or the môn bài fee?</summary><p>No. Resolution 198/2025/QH15 abolished the lump-sum method and the môn bài fee from 1 January 2026. Household businesses now declare VAT and PIT only, by the declaration method.</p></details><details><summary>What revenue is exempt?</summary><p>Annual revenue of 1 billion VND or less: not subject to VAT and no PIT (Decree 68/2026 as amended by Decree 141/2026, effective 1 January 2026). You still file the annual revenue notice (form 01/TKN-CNKD) by 31 January of the next year.</p></details><details><summary>How do I calculate VAT above the threshold?</summary><p>Direct method on revenue: 1% distribution of goods · 5% services and construction without materials · 3% production, transport, services tied to goods, construction with materials · 2% other activities. VAT is on the whole revenue — there is no 1 billion deduction for VAT.</p></details><details><summary>How is PIT calculated?</summary><p>Two methods. Revenue % method: (annual revenue − 1 billion) × 0.5% / 2% / 5% / 1.5% / 1% by industry. Income method: (revenue − deductible expenses) × 15% (up to 3 billion) / 17% (up to 50 billion) / 20% (above 50 billion). From tax year 2027, businesses with revenue up to 10 billion may choose either method (Law 33/2026/QH16); above 10 billion the income method is mandatory.</p></details><details><summary>What is the 30% PIT reduction?</summary><p>Resolution 43/2026/QH16 and Decree 398/2026 reduce the PIT payable for the 2026 and 2027 tax years by 30% for resident business individuals whose annual revenue is 10 billion VND or less — whatever the method. It applies to PIT only, not VAT. If actual revenue exceeds 10 billion the reduction must be paid back.</p></details><details><summary>When must I use e-invoice?</summary><p>From 1 July 2026, household businesses with annual revenue above 1 billion VND must use e-invoice with the tax code or e-invoice from a cash register connected to the tax authority (Decree 254/2026, Art. 6). If you cross 1 billion during the year, register within 30 days of the end of that quarter. Below 1 billion it is voluntary.</p></details><details><summary>When do I file?</summary><p>Quarterly (revenue 1–50 billion): by the last day of the first month of the next quarter. Monthly (above 50 billion): by the 20th of the next month. The revenue notice is due 31 January. PIT finalisation (income method) is due 31 March. When a deadline falls on a weekend or holiday it moves to the next working day.</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>HKDCalc</strong><p>Vietnam household business tax calculator 2027</p></div>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="index.html">Calculator</a></li>
+          <li><a href="guide.html">2027 guide</a></li>
+          <li><a href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">HKDCalc Pro on Gumroad</a></li>
+          <li><a href="../index.html">VietTradeCalc ↗</a></li><li><a href="../tradedocgen/">TradeDocGen ↗</a></li><li><a href="../vietpayrollcalc/">VietPayrollCalc ↗</a></li><li><a href="../2027reset/">2027 Reset Planner ↗</a></li><li><a href="../vietquotegen/">VietQuoteGen ↗</a></li><li><a href="../tripbudgetgen/">TripBudgetGen ↗</a></li><li><a href="../menucostcalc/">MenuCostCalc ↗</a></li><li><a href="../yearendtaxcalc/">YearEndTaxCalc ↗</a></li><li><a href="../vietsellercalc/">VietSellerCalc ↗</a></li><li><a href="../severancecalc/">SeveranceCalc ↗</a></li><li><a href="../hanoievcalc/">HanoiEVCalc ↗</a></li><li><a href="../vatcalckr/">VATCalcKR ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/vatcalckr-pro" target="_blank" rel="noopener">HKDCalc Pro on Gumroad</a></li>
+          <li><a href="guide.html">2027 guide</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Gumroad store</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">HKDCalc is an estimate based on Vietnamese tax law as of 25 December 2026 and is not tax advice. Confirm the figures with the tax authority (thuedientu.gdt.gov.vn / eTax Mobile) or your accountant before filing.</p>
+    <p class="disclaimer">Custom tools (automation, crawler, Excel/ERP, web tools): DM @urihalka on Threads or X.</p>
+    <p class="copyright">© 2026 HKDCalc · Rates checked 25 Dec 2026 · EN · 한국어 · Tiếng Việt</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">HKDCalc Pro</span>
+    <h2 id="pro-modal-title">Unlock HKDCalc Pro — $12, one-time</h2>
+    <p class="modal-lead">One key for the web app and the 2027 kit (Excel workbook, 40-row register, PDF guide, checklist, 30 prompts).</p>
+    <ul class="pro-feature-list"><li>Watermark-free print / PDF — current tab or all 4 tabs</li><li>Excel (.xls) export — 6 sheets: Summary, Tax_2027, Method_Compare, Threshold_ESign, Schedule_Penalty, Inputs</li><li>Saved scenarios — keep up to 40 revenue plans and reload them</li><li>Revenue ladder above 10 billion and the 2026-vs-2027 comparison</li><li>Extra preset: online shop at 12 billion (over the 10 billion choice limit)</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro is active on this browser.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Deactivate</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">one-time</small></div>
+        <div class="price-note">Lifetime license · one key, any browser · includes the $12 kit</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/vatcalckr-pro?wanted=true" target="_blank" rel="noopener">Buy Pro — $12</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>Already bought? Enter your license key</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="Already bought? Enter your license key">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Verify</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">Your key is in the Gumroad receipt email. Verification is done by Gumroad; the key is stored only in this browser.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">Figures are estimates under Vietnamese tax law as of 25 December 2026 — not tax advice. Check with your tax office or accountant before filing.</p>
+    <p class="field-hint" style="margin-top:6px">Need a custom tool (revenue tracker, invoice automation, Excel/ERP)? DM @urihalka.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">Saved scenarios</h2>
+    <p class="modal-lead">Save a revenue scenario and reload it later. Stored in this browser only (up to 40).</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="Scenario name (e.g. 2027 plan — grocery 4.8B)" aria-label="Scenario name (e.g. 2027 plan — grocery 4.8B)">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">Save</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">No saved scenarios yet.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="assets/js/app.js?v=20261225a"></script>
+</body>
+</html>
