@@ -489,6 +489,7 @@
   function setPro(on, key) {
     pro = !!on;
     try { if (on) localStorage.setItem(PKEY, key); else localStorage.removeItem(PKEY); } catch (e) {}
+    if (!on) { var lm = $("#pro-license-msg"); if (lm) lm.textContent = ""; }
     applyProState();
   }
 
