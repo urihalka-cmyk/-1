@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>손맛 알까기 — 무료 바둑돌 알까기 게임</title>
+<meta name="description" content="나무 바둑판 위 흑백 바둑돌을 튕겨 상대 돌을 떨어뜨리는 무료 손맛 알까기 게임. AI 대전 3단계, 2인 대전, 포진 3종, 전적 저장을 지원합니다. 설치·로그인 없이 바로 플레이하세요.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/alkkagi/">
+<meta name="theme-color" content="#B98A54" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191410" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="손맛 알까기">
+<meta property="og:title" content="손맛 알까기 — 무료 바둑돌 알까기 게임">
+<meta property="og:description" content="나무 바둑판 위 흑백 바둑돌을 튕겨 상대 돌을 떨어뜨리는 무료 손맛 알까기 게임. AI 대전 3단계, 2인 대전, 포진 3종.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/alkkagi/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/alkkagi/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="손맛 알까기 — 무료 바둑돌 알까기 게임">
+<meta name="twitter:description" content="나무 바둑판 위 흑백 바둑돌을 튕겨 상대 돌을 떨어뜨리는 무료 손맛 알까기 게임. AI 대전 3단계, 2인 대전, 포진 3종.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/alkkagi/og-cover.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+/*
+  own-look — 이 페이지만의 생김새 (references/own-look.md)
+  이 페이지가 될 수 있었던 것 세 가지:
+  1) 기원(碁室)의 나무 바둑판 — 호두·비자나무 판 위에 유리 흑백 돌이 놓인 실물 판.
+     알까기의 "손맛"은 결국 나무 판의 탄성과 돌의 무게에서 나므로 이것이 원점.
+  2) 네온 아케이드 바닥 — 검은 바닥에 형광 링과 전자음. 게임 티는 나지만
+     나무와 돌의 재질감이 사라져 "알까기"가 아니라 다른 게임이 된다.
+  3) 한지·종이 오목판 — 따뜻하고 조용하지만 돌이 미끄러지고 튕기는 탄성이 안 느껴진다.
+  → 1번 채택. 바닥은 따뜻한 호두나무색(#B98A54 계열)이고 돌은 흑·백 유리 광택,
+    다크모드는 조명을 끈 기원처럼 판이 짙은 갈색으로 낮아진다.
+    판 위의 모든 것(조준선·게이지·파티클)은 나무 판 위에 얹힌 물건으로 그린다.
+*/
+:root{
+  --room:#E9DFCE; --wood-1:#C89B63; --wood-2:#B98A54; --wood-edge:#8F6636;
+  --felt:#D9BC8C; --line:rgb(74 52 24 / .55);
+  --text:#3B2A14; --quiet:#8A7355; --card:rgb(255 253 248 / .85);
+  --key:#4A3418; --on-key:#FFF7E8; --accent:#B4451F; --good:#2E7D32;
+  --promo-ink:#6B563B;
+  --shadow:0 10px 30px rgb(59 42 20 / .22);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --room:#191410; --wood-1:#7A5A33; --wood-2:#64472A; --wood-edge:#3F2C16;
+    --felt:#54432B; --line:rgb(240 220 180 / .5);
+    --text:#F0E6D4; --quiet:#A8967C; --card:rgb(38 30 22 / .9);
+    --key:#F0E6D4; --on-key:#241B10; --accent:#E8845C; --good:#7CC98A;
+    --promo-ink:#A8967C;
+    --shadow:0 10px 30px rgb(0 0 0 / .5);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--room); color:var(--text);
+  font-family:Pretendard,system-ui,-apple-system,sans-serif;
+  font-variant-numeric:tabular-nums; word-break:keep-all;
+  min-height:100dvh; overflow:hidden;
+}
+.app{
+  height:100dvh; display:flex; flex-direction:column;
+  padding:calc(10px + env(safe-area-inset-top)) 14px calc(10px + env(safe-area-inset-bottom));
+  max-width:860px; margin:0 auto; gap:8px;
+}
+header{display:flex; align-items:center; justify-content:space-between; gap:10px; min-width:0}
+h1{margin:0; font-family:Jua,Pretendard,sans-serif; font-weight:400; font-size:clamp(20px,5vw,30px); letter-spacing:-.01em; min-width:0; white-space:nowrap}
+.chips{display:flex; gap:6px; align-items:center; flex-wrap:wrap; justify-content:flex-end; min-width:0}
+.chip{
+  background:var(--card); border-radius:999px; padding:6px 11px;
+  font-size:12.5px; font-weight:600; color:var(--text); white-space:nowrap;
+  box-shadow:0 1px 4px rgb(59 42 20 / .12);
+}
+.chip b{font-weight:800}
+.chip.turn{background:var(--key); color:var(--on-key)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.dot.b{background:#17181B;border:1px solid rgb(255 255 255/.35)}
+.dot.w{background:#F5F1E6;border:1px solid rgb(0 0 0/.25)}
+.board-wrap{flex:1; display:flex; align-items:center; justify-content:center; min-height:0}
+canvas#board{
+  width:100%; height:100%; touch-action:none; display:block;
+  border-radius:18px; box-shadow:var(--shadow);
+}
+.hint{margin:0; font-size:12.5px; color:var(--quiet); text-align:center; min-height:16px}
+footer{
+  display:flex; gap:8px; justify-content:center;
+  padding-bottom:calc(2px + env(safe-area-inset-bottom));
+}
+footer button{
+  flex:1; max-width:130px; min-height:46px; border:0; border-radius:14px;
+  background:var(--card); color:var(--text); font:600 14px/1 Pretendard,sans-serif;
+  box-shadow:0 1px 5px rgb(59 42 20 / .16); cursor:pointer;
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  transition:transform .12s ease-out;
+}
+footer button:active{transform:scale(.96)}
+footer button.primary{background:var(--key); color:var(--on-key)}
+.sheet{
+  position:fixed; inset:0; z-index:30; display:none;
+}
+.sheet.open{display:block}
+.sheet .veil{position:absolute; inset:0; background:rgb(20 12 4 / .45)}
+.sheet .panel{
+  position:absolute; left:0; right:0; bottom:0; margin:0 auto; max-width:520px;
+  background:var(--room); border-radius:22px 22px 0 0; padding:16px 16px calc(18px + env(safe-area-inset-bottom));
+  box-shadow:0 -8px 30px rgb(0 0 0/.3);
+  display:flex; flex-direction:column; gap:8px;
+}
+.sheet h2{margin:2px 4px 6px; font-family:Jua,Pretendard,sans-serif; font-weight:400; font-size:20px}
+.sheet .opts{display:flex; flex-direction:column; gap:8px}
+.sheet .opts button{
+  min-height:52px; border:0; border-radius:14px; background:var(--card);
+  color:var(--text); font:600 15px/1.3 Pretendard,sans-serif; text-align:left;
+  padding:10px 16px; cursor:pointer; box-shadow:0 1px 4px rgb(59 42 20/.14);
+  transition:transform .12s ease-out;
+}
+.sheet .opts button:active{transform:scale(.97)}
+.sheet .opts button small{display:block; font-weight:500; font-size:12px; color:var(--quiet); margin-top:2px}
+.sheet .cancel{min-height:46px; border:0; border-radius:14px; background:transparent; color:var(--quiet); font:600 14px Pretendard,sans-serif; cursor:pointer}
+.overlay{
+  position:fixed; inset:0; z-index:40; display:none; align-items:center; justify-content:center;
+  background:rgb(20 12 4 / .55); padding:20px;
+}
+.overlay.open{display:flex}
+.overlay .card{
+  background:var(--room); border-radius:22px; padding:24px 20px 18px; width:min(340px,90vw);
+  text-align:center; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:10px;
+}
+.overlay .emoji{font-size:44px; line-height:1}
+.overlay h2{margin:0; font-family:Jua,Pretendard,sans-serif; font-weight:400; font-size:26px}
+.overlay p{margin:0; color:var(--quiet); font-size:13.5px; line-height:1.5}
+.overlay .row{display:flex; gap:8px; margin-top:6px}
+.overlay .row button{flex:1; min-height:48px; border:0; border-radius:14px; font:700 15px Pretendard,sans-serif; cursor:pointer; transition:transform .12s ease-out}
+.overlay .row button:active{transform:scale(.96)}
+.overlay .again{background:var(--key); color:var(--on-key)}
+.overlay .close{background:var(--card); color:var(--text)}
+/* ---------- 도구 모음 · 제휴 안내 (하단 푸터) ---------- */
+.promo{
+  flex-shrink:0; display:flex; flex-wrap:wrap; justify-content:center; align-items:center;
+  gap:2px 12px; padding:7px 2px 0; border-top:1px solid rgb(74 52 24 / .16);
+  font-size:11.5px; line-height:1.45; color:var(--promo-ink); text-align:center;
+}
+.promo a{
+  color:var(--promo-ink); text-decoration:none; padding:4px 0;
+  border-bottom:1px solid transparent;
+  transition:color .12s ease-out, border-color .12s ease-out;
+}
+.promo a:hover{color:var(--text); border-bottom-color:currentColor}
+.promo a:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:3px}
+.promo-note{font-size:10.5px; color:var(--promo-ink)}
+@media (prefers-color-scheme: dark){
+  .promo{border-top-color:rgb(240 220 180 / .18)}
+}
+/* 화면이 아주 낮은 가로 모드에서는 게임판을 줄이지 않고 페이지가 세로로 스크롤되게 한다 */
+@media (max-height:620px) and (orientation:landscape){
+  body{overflow-y:auto}
+  .app{height:auto; min-height:100dvh}
+  .board-wrap{min-height:200px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>손맛 알까기</h1>
+    <div class="chips">
+      <span class="chip" id="chipStones"><span class="dot b"></span>흑 <b>5</b> · 백 <b>5</b></span>
+      <span class="chip" id="chipRecord">전적 0승 0패</span>
+      <span class="chip turn" id="chipTurn"><span class="dot b"></span>흑 차례</span>
+    </div>
+  </header>
+  <div class="board-wrap"><canvas id="board"></canvas></div>
+  <p class="hint" id="hint">내 돌을 끌어 당겼다 놓으면 그 반대로 날아갑니다</p>
+  <footer>
+    <button id="btnRestart" class="primary">재시작</button>
+    <button id="btnFormation">포진</button>
+    <button id="btnMode">대전</button>
+    <button id="btnSound">소리 켬</button>
+  </footer>
+  <div class="promo" aria-label="무료 도구와 제휴 안내">
+    <a href="https://halka2.gumroad.com" target="_blank" rel="noopener noreferrer">무료 도구 더 보기 · 연말정산/급여 계산기(Gumroad)</a>
+    <a href="https://hanoiminsu.tistory.com" target="_blank" rel="noopener noreferrer">생활·하노이 정보</a>
+    <a href="https://klook.tpx.lt/7gdozQVc" target="_blank" rel="sponsored noopener noreferrer">제휴 안내: 하노이·하롱베이 특가(Klook)</a>
+    <span class="promo-note">제휴 링크를 통해 예약 시 소정의 수수료를 받습니다.</span>
+  </div>
+</div>
+
+<div class="sheet" id="sheetMode" role="dialog" aria-label="대전 방식">
+  <div class="veil" data-close></div>
+  <div class="panel">
+    <h2>대전 방식</h2>
+    <div class="opts">
+      <button data-mode="ai-easy">AI 대전 · 쉬움<small>부드럽게 익히기 좋은 상대</small></button>
+      <button data-mode="ai-normal">AI 대전 · 보통<small>정면으로 밀어내는 기본 상대</small></button>
+      <button data-mode="ai-hard">AI 대전 · 어려움<small>가장자리로 정확하게 몰아붙입니다</small></button>
+      <button data-mode="2p">2인 대전<small>한 폰으로 번갈아 두기</small></button>
+    </div>
+    <button class="cancel" data-close>닫기</button>
+  </div>
+</div>
+
+<div class="sheet" id="sheetFormation" role="dialog" aria-label="포진">
+  <div class="veil" data-close></div>
+  <div class="panel">
+    <h2>포진 고르기</h2>
+    <div class="opts">
+      <button data-formation="classic">클래식<small>한 줄로 도열 — 정통 대결</small></button>
+      <button data-formation="triangle">삼각<small>중심으로 뾰족하게 — 돌파전</small></button>
+      <button data-formation="diagonal">대각<small>비스듬히 어긋난 두 줄 — 변수전</small></button>
+    </div>
+    <button class="cancel" data-close>닫기</button>
+  </div>
+</div>
+
+<div class="overlay" id="resultOverlay" role="dialog" aria-label="게임 결과">
+  <div class="card">
+    <div class="emoji" id="resultEmoji">🎉</div>
+    <h2 id="resultTitle">승리!</h2>
+    <p id="resultRecord">전적 1승 0패 · 연승 1 (최고 1)</p>
+    <div class="row">
+      <button class="close" id="btnResultClose">판 보기</button>
+      <button class="again" id="btnResultAgain">다시 하기</button>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* ---------- 저장값: 사용자 조작 시에만 키별로 저장 ---------- */
+const K = {
+  wins:"alkkagi_wins", losses:"alkkagi_losses", streak:"alkkagi_streak",
+  best:"alkkagi_best_streak", sound:"alkkagi_sound", mode:"alkkagi_mode",
+  formation:"alkkagi_formation"
+};
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v===null? d : v; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, String(v)); }catch(e){} }
+};
+let wins = parseInt(store.get(K.wins,"0"),10)||0;
+let losses = parseInt(store.get(K.losses,"0"),10)||0;
+let streak = parseInt(store.get(K.streak,"0"),10)||0;
+let bestStreak = parseInt(store.get(K.best,"0"),10)||0;
+let soundOn = store.get(K.sound,"on") !== "off";
+let mode = ["ai-easy","ai-normal","ai-hard","2p"].indexOf(store.get(K.mode,"ai-normal"))>=0 ? store.get(K.mode,"ai-normal") : "ai-normal";
+let formation = ["classic","triangle","diagonal"].indexOf(store.get(K.formation,"classic"))>=0 ? store.get(K.formation,"classic") : "classic";
+
+/* ---------- 사운드 (AudioContext 지원 가드) ---------- */
+const AC = window.AudioContext || window.webkitAudioContext;
+let ac = null;
+function ensureAudio(){
+  if(!AC || !soundOn) return null;
+  if(!ac){ try{ ac = new AC(); }catch(e){ ac = null; } }
+  if(ac && ac.state === "suspended" && ac.resume){ ac.resume().catch(()=>{}); }
+  return ac;
+}
+function tone(freq, dur, type, vol, delay, slideTo){
+  const a = ensureAudio(); if(!a) return;
+  try{
+    const t0 = a.currentTime + (delay||0);
+    const o = a.createOscillator(), g = a.createGain();
+    o.type = type||"sine"; o.frequency.setValueAtTime(freq, t0);
+    if(slideTo) o.frequency.exponentialRampToValueAtTime(Math.max(40,slideTo), t0+dur);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(Math.max(0.0002,vol), t0+0.008);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0+dur);
+    o.connect(g).connect(a.destination);
+    o.start(t0); o.stop(t0+dur+0.03);
+  }catch(e){}
+}
+function noiseBurst(dur, vol, delay){
+  const a = ensureAudio(); if(!a) return;
+  try{
+    const t0 = a.currentTime + (delay||0);
+    const len = Math.max(1, Math.floor(a.sampleRate*dur));
+    const buf = a.createBuffer(1, len, a.sampleRate);
+    const d = buf.getChannelData(0);
+    for(let i=0;i<len;i++) d[i] = (Math.random()*2-1)*(1-i/len);
+    const src = a.createBufferSource(); src.buffer = buf;
+    const g = a.createGain(); g.gain.value = vol;
+    const f = a.createBiquadFilter(); f.type="bandpass"; f.frequency.value=2400; f.Q.value=0.8;
+    src.connect(f).connect(g).connect(a.destination);
+    src.start(t0);
+  }catch(e){}
+}
+const sfx = {
+  hit(p){ noiseBurst(0.06, Math.min(0.5, 0.12+p*0.4)); tone(620+260*p, 0.07, "triangle", 0.10+0.2*p); },
+  drop(){ tone(480, 0.28, "sine", 0.22, 0, 150); noiseBurst(0.1, 0.08, 0.12); },
+  launch(){ noiseBurst(0.05, 0.1); tone(300, 0.08, "sine", 0.08, 0, 420); },
+  ui(){ tone(880, 0.05, "sine", 0.07); },
+  win(){ [523,659,784,1047].forEach((f,i)=>tone(f, 0.16, "triangle", 0.16, i*0.13)); },
+  lose(){ tone(330, 0.22, "sine", 0.16); tone(262, 0.3, "sine", 0.16, 0.2); }
+};
+
+/* ---------- 물리 상수 (보드 좌표 0..100) ---------- */
+const R = 6.2;                 // 돌 반지름
+const FRICTION_K = 1.6;        // 속도 지수 감쇠
+const RESTITUTION = 0.93;
+const STOP_V = 1.1;
+const MAX_PULL = 55;           // 최대 당김 거리
+const PULL_K = 2.4;            // 당김 → 발사 속도
+const MAX_V = 135;
+
+/* ---------- 상태 ---------- */
+const cv = document.getElementById("board");
+const ctx = cv.getContext("2d");
+let cssW = 300, cssH = 300, dpr = 1, wood = null;
+let stones = [];               // {x,y,vx,vy,c:'b'|'w', spin}
+let falling = [];              // {x,y,vx,vy,c,t,spin}
+let particles = [];
+let state = "aim";             // aim | moving | ai | over
+let turn = "b";                // b | w
+let pull = null;               // {s, dx, dy}  (dx,dy = 잡아끄는 벡터)
+let aiAnim = null;             // {s, ux, uy, power, t}
+let shake = 0;
+let everLaunched = false;
+
+function rngSeed(a){ return function(){ a|=0; a=a+0x6D2B79F5|0; let t=Math.imul(a^a>>>15,1|a); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
+
+/* ---------- 포진 ---------- */
+const FORMATIONS = {
+  classic: { b:[[18,88],[34,88],[50,88],[66,88],[82,88]], w:[[18,12],[34,12],[50,12],[66,12],[82,12]] },
+  triangle:{ b:[[50,74],[30,87],[70,87],[15,94],[85,94]], w:[[50,26],[30,13],[70,13],[15,6],[85,6]] },
+  diagonal:{ b:[[20,58],[35,66],[50,74],[65,82],[80,90]], w:[[20,10],[35,18],[50,26],[65,34],[80,42]] }
+};
+function setupBoard(){
+  stones = [];
+  const f = FORMATIONS[formation];
+  f.b.forEach(p=>stones.push({x:p[0],y:p[1],vx:0,vy:0,c:"b",spin:0}));
+  f.w.forEach(p=>stones.push({x:p[0],y:p[1],vx:0,vy:0,c:"w",spin:0}));
+  falling = []; particles = []; pull = null; aiAnim = null;
+  turn = "b"; state = "aim"; shake = 0;
+  updateChips();
+}
+
+/* ---------- 좌표 ---------- */
+function geom(){
+  const m = Math.min(cssW,cssH)*0.075;
+  const scale = (Math.min(cssW,cssH)-2*m)/100;
+  return {m, scale};
+}
+function toCss(bx,by){ const g=geom(); return [g.m+bx*g.scale, g.m+by*g.scale]; }
+function toBoard(cx,cy){ const g=geom(); return [(cx-g.m)/g.scale, (cy-g.m)/g.scale]; }
+
+/* ---------- 나무판 캐시 ---------- */
+function renderWood(){
+  wood = document.createElement("canvas");
+  wood.width = Math.max(1, Math.round(cssW*dpr));
+  wood.height = Math.max(1, Math.round(cssH*dpr));
+  const c = wood.getContext("2d");
+  c.setTransform(dpr,0,0,dpr,0,0);
+  const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+  const g = geom();
+  const rnd = rngSeed(20261226);
+  // 판 전체
+  c.fillStyle = dark ? "#5B4326" : "#B98A54";
+  roundRect(c, 0.5, 0.5, cssW-1, cssH-1, 18); c.fill();
+  // 나무 결
+  c.save();
+  roundRect(c, 0.5, 0.5, cssW-1, cssH-1, 18); c.clip();
+  for(let i=0;i<46;i++){
+    const y = rnd()*cssH;
+    c.beginPath();
+    c.moveTo(-10, y);
+    let x=-10, yy=y;
+    while(x<cssW+10){ x += 14+rnd()*26; yy += (rnd()-0.5)*7; c.lineTo(x,yy); }
+    c.strokeStyle = dark
+      ? `rgba(30,20,8,${0.05+rnd()*0.10})`
+      : `rgba(94,62,26,${0.05+rnd()*0.09})`;
+    c.lineWidth = 0.6+rnd()*1.7;
+    c.stroke();
+  }
+  // 테두리 홈
+  c.strokeStyle = dark ? "rgba(20,12,4,.55)" : "rgba(84,55,20,.5)";
+  c.lineWidth = 2.5;
+  roundRect(c, g.m*0.42, g.m*0.42, cssW-g.m*0.84, cssH-g.m*0.84, 12); c.stroke();
+  // 안쪽 경기면
+  c.fillStyle = dark ? "rgba(24,15,6,.35)" : "rgba(70,44,14,.14)";
+  roundRect(c, g.m, g.m, cssW-2*g.m, cssH-2*g.m, 8); c.fill();
+  // 경기면 라인 (알까기 표시선)
+  c.strokeStyle = dark ? "rgba(240,220,180,.4)" : "rgba(74,52,24,.5)";
+  c.lineWidth = 1.4;
+  c.strokeRect(g.m+g.scale*22, g.m+g.scale*22, g.scale*56, g.scale*56);
+  c.beginPath();
+  c.moveTo(g.m+g.scale*50, g.m+g.scale*22); c.lineTo(g.m+g.scale*50, g.m+g.scale*78);
+  c.moveTo(g.m+g.scale*22, g.m+g.scale*50); c.lineTo(g.m+g.scale*78, g.m+g.scale*50);
+  c.stroke();
+  // 조명: 좌상단 하이라이트
+  const lg = c.createRadialGradient(cssW*0.28, cssH*0.2, 10, cssW*0.5, cssH*0.5, cssW*0.85);
+  lg.addColorStop(0, dark?"rgba(255,240,200,.07)":"rgba(255,246,220,.20)");
+  lg.addColorStop(1, "rgba(0,0,0,.14)");
+  c.fillStyle = lg;
+  roundRect(c, 0.5, 0.5, cssW-1, cssH-1, 18); c.fill();
+  c.restore();
+}
+function roundRect(c,x,y,w,h,r){
+  c.beginPath();
+  c.moveTo(x+r,y);
+  c.arcTo(x+w,y,x+w,y+h,r); c.arcTo(x+w,y+h,x,y+h,r);
+  c.arcTo(x,y+h,x,y,r); c.arcTo(x,y,x+w,y,r);
+  c.closePath();
+}
+
+/* ---------- 그리기 ---------- */
+function drawStone(c,x,y,r,col,alpha,spin){
+  c.save();
+  c.globalAlpha = alpha===undefined?1:alpha;
+  if(spin) { c.translate(x,y); c.rotate(spin); c.translate(-x,-y); }
+  // 그림자
+  c.beginPath(); c.ellipse(x+r*0.18, y+r*0.3, r*0.98, r*0.8, 0, 0, Math.PI*2);
+  c.fillStyle = "rgba(30,18,6,.30)"; c.fill();
+  // 몸체
+  const g = c.createRadialGradient(x-r*0.35, y-r*0.4, r*0.1, x, y, r*1.05);
+  if(col==="b"){ g.addColorStop(0,"#5A5E66"); g.addColorStop(0.55,"#212329"); g.addColorStop(1,"#0C0D10"); }
+  else{ g.addColorStop(0,"#FFFFFF"); g.addColorStop(0.6,"#F0EADA"); g.addColorStop(1,"#CFC4A6"); }
+  c.beginPath(); c.arc(x,y,r,0,Math.PI*2); c.fillStyle=g; c.fill();
+  // 하이라이트
+  c.beginPath(); c.ellipse(x-r*0.34, y-r*0.42, r*0.30, r*0.2, -0.6, 0, Math.PI*2);
+  c.fillStyle = col==="b" ? "rgba(255,255,255,.38)" : "rgba(255,255,255,.85)";
+  c.fill();
+  // 가장자리 링
+  c.beginPath(); c.arc(x,y,r-0.4,0,Math.PI*2);
+  c.strokeStyle = col==="b" ? "rgba(255,255,255,.10)" : "rgba(120,100,60,.28)";
+  c.lineWidth = 1; c.stroke();
+  c.restore();
+}
+function draw(){
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.clearRect(0,0,cssW,cssH);
+  const sx = (Math.random()-0.5)*shake, sy = (Math.random()-0.5)*shake;
+  ctx.translate(sx,sy);
+  if(wood) ctx.drawImage(wood, 0, 0, cssW, cssH);
+  const g = geom();
+  // 파티클 (판 아래)
+  for(const p of particles){
+    ctx.globalAlpha = Math.max(0,p.life);
+    ctx.fillStyle = "#E8D9B8";
+    ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+  // 조준선 + 파워 게이지 (돌보다 아래)
+  if(pull) drawAim(pull.s, pull.dx, pull.dy);
+  if(aiAnim && aiAnim.t<1) drawAim(aiAnim.s, -aiAnim.ux*aiAnim.t*MAX_PULL, -aiAnim.uy*aiAnim.t*MAX_PULL);
+  // 돌
+  for(const s of stones){
+    const [x,y] = toCss(s.x,s.y);
+    drawStone(ctx, x, y, R*g.scale, s.c, 1, s.spin);
+    // 현재 차례 돌 표시(은은한 링)
+    if(state==="aim" && s.c===turn){
+      const pulse = 0.5+0.5*Math.sin(performance.now()/450);
+      ctx.beginPath(); ctx.arc(x,y,R*g.scale+3.5+pulse*2.5,0,Math.PI*2);
+      ctx.strokeStyle = turn==="b" ? `rgba(255,255,255,${0.16+0.14*pulse})` : `rgba(90,60,20,${0.22+0.16*pulse})`;
+      ctx.lineWidth = 2; ctx.stroke();
+    }
+  }
+  // 낙하 애니메이션
+  for(const f of falling){
+    const t = f.t;
+    const [x,y] = toCss(f.x,f.y);
+    const sc = 1-t*0.75, al = 1-t;
+    drawStone(ctx, x, y, R*g.scale*sc, f.c, al, f.spin+t*7);
+  }
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+}
+function drawAim(s, dx, dy){
+  const g = geom();
+  const len = Math.hypot(dx,dy);
+  if(len < 4) return;
+  const power = Math.min(1, len/MAX_PULL);
+  const [sx,sy] = toCss(s.x,s.y);
+  const ux = dx/len, uy = dy/len;
+  // 점선 조준선 — 발사 방향(당기는 반대쪽)
+  const [tx,ty] = toCss(s.x-ux*(len*0.9+8), s.y-uy*(len*0.9+8));
+  ctx.save();
+  ctx.setLineDash([5,6]);
+  ctx.beginPath(); ctx.moveTo(sx,sy); ctx.lineTo(tx,ty);
+  ctx.strokeStyle = "rgba(255,250,235,.85)";
+  ctx.lineWidth = 2.4; ctx.lineCap="round";
+  ctx.shadowColor="rgba(60,35,5,.6)"; ctx.shadowBlur=3;
+  ctx.stroke();
+  ctx.restore();
+  // 파워 게이지 링
+  const rr = R*g.scale+6.5;
+  ctx.beginPath(); ctx.arc(sx,sy,rr,0,Math.PI*2);
+  ctx.strokeStyle="rgba(60,40,15,.35)"; ctx.lineWidth=4; ctx.stroke();
+  ctx.beginPath(); ctx.arc(sx,sy,rr,-Math.PI/2, -Math.PI/2 + Math.PI*2*power);
+  ctx.strokeStyle = power<0.55 ? "#7CC98A" : power<0.85 ? "#E8C15C" : "#E07A4F";
+  ctx.lineWidth=4; ctx.lineCap="round"; ctx.stroke();
+}
+
+/* ---------- 물리 ---------- */
+function stepPhysics(dt){
+  const sub = 6, h = dt/sub;
+  for(let i=0;i<sub;i++){
+    for(const s of stones){
+      if(s.vx===0 && s.vy===0) continue;
+      s.x += s.vx*h; s.y += s.vy*h;
+      const dec = Math.exp(-FRICTION_K*h);
+      s.vx *= dec; s.vy *= dec;
+      if(s.vx*s.vx + s.vy*s.vy < STOP_V*STOP_V){ s.vx=0; s.vy=0; }
+      s.spin += (s.vx+s.vy)*h*0.02;
+      // 가장자리 밖 → 낙하
+      if(s.x<0 || s.x>100 || s.y<0 || s.y>100){
+        falling.push({x:Math.min(100,Math.max(0,s.x)), y:Math.min(100,Math.max(0,s.y)), vx:s.vx, vy:s.vy, c:s.c, t:0, spin:s.spin});
+        s.dead = true;
+        sfx.drop();
+        shake = Math.min(6, shake+2.2);
+      }
+    }
+    stones = stones.filter(s=>!s.dead);
+    // 충돌
+    for(let a=0;a<stones.length;a++){
+      for(let b2=a+1;b2<stones.length;b2++){
+        const s1=stones[a], s2=stones[b2];
+        const dx=s2.x-s1.x, dy=s2.y-s1.y;
+        const d2=dx*dx+dy*dy, min=2*R;
+        if(d2>0 && d2<min*min){
+          const d=Math.sqrt(d2), nx=dx/d, ny=dy/d;
+          // 위치 보정
+          const ov=(min-d)/2;
+          s1.x-=nx*ov; s1.y-=ny*ov; s2.x+=nx*ov; s2.y+=ny*ov;
+          const rvx=s1.vx-s2.vx, rvy=s1.vy-s2.vy;
+          const rel=rvx*nx+rvy*ny;
+          if(rel>0){
+            const j=(1+RESTITUTION)*rel/2;
+            s1.vx-=j*nx; s1.vy-=j*ny; s2.vx+=j*nx; s2.vy+=j*ny;
+            const imp=Math.abs(rel);
+            if(imp>3){
+              sfx.hit(Math.min(1,imp/110));
+              spawnParticles((s1.x+s2.x)/2,(s1.y+s2.y)/2, Math.min(6,2+imp/40));
+              if(imp>40) shake=Math.min(6, shake+imp/45);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+function spawnParticles(bx,by,n){
+  const g=geom();
+  const [x,y]=toCss(bx,by);
+  for(let i=0;i<n;i++){
+    const a=Math.random()*Math.PI*2, sp=(0.4+Math.random())*g.scale*1.6;
+    particles.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:0.8+Math.random()*0.3,r:(1.2+Math.random()*1.6)*g.scale*0.6});
+  }
+}
+function stepFx(dt){
+  shake = Math.max(0, shake - dt*14);
+  for(const p of particles){
+    p.x+=p.vx*dt; p.y+=p.vy*dt; p.vx*=0.92; p.vy*=0.92; p.life-=dt*1.6;
+  }
+  particles = particles.filter(p=>p.life>0);
+  let done = true;
+  for(const f of falling){ f.t += dt/0.55; if(f.t<1) done=false; else f.t=1; }
+  if(done && falling.length) falling = [];
+  return done;
+}
+const allStill = () => stones.every(s=>s.vx===0&&s.vy===0);
+
+/* ---------- 게임 진행 ---------- */
+function remaining(c){ return stones.filter(s=>s.c===c).length; }
+function updateChips(){
+  const b=remaining("b"), w=remaining("w");
+  document.getElementById("chipStones").innerHTML =
+    `<span class="dot b"></span>흑 <b>${b}</b> · 백 <b>${w}</b>`;
+  const rec = document.getElementById("chipRecord");
+  if(mode==="2p"){ rec.textContent = "2인 대전"; }
+  else{
+    rec.textContent = `전적 ${wins}승 ${losses}패` + (streak>0?` · 연승 ${streak}`:"");
+  }
+  const t = document.getElementById("chipTurn");
+  if(state==="over"){ t.innerHTML = "게임 끝"; }
+  else if(state==="moving"||state==="ai"){ t.innerHTML = turn==="b" ? `<span class="dot b"></span>흑 두는 중` : `<span class="dot w"></span>백 두는 중`; }
+  else if(mode==="2p"){ t.innerHTML = turn==="b" ? `<span class="dot b"></span>흑 차례(아래)` : `<span class="dot w"></span>백 차례(위)`; }
+  else { t.innerHTML = turn==="b" ? `<span class="dot b"></span>내 차례` : `<span class="dot w"></span>AI 차례`; }
+}
+function launch(s, vx, vy){
+  s.vx = vx; s.vy = vy;
+  sfx.launch();
+  everLaunched = true;
+  document.getElementById("hint").textContent = "";
+  state = "moving";
+  updateChips();
+}
+function settle(){
+  const b=remaining("b"), w=remaining("w");
+  if(b===0 || w===0){
+    const moverLost = (turn==="b" ? b===0 : w===0);
+    finishGame(!moverLost && (turn==="b" ? w===0 : b===0) ? (turn==="b"?"b":"w") : (b>0?"b":"w"));
+    return;
+  }
+  turn = turn==="b" ? "w" : "b";
+  state = "aim";
+  updateChips();
+  if(mode!=="2p" && turn==="w"){
+    state = "ai";
+    setTimeout(aiMove, 620);
+  }
+}
+function finishGame(winner){
+  state = "over";
+  updateChips();
+  const ov=document.getElementById("resultOverlay");
+  const em=document.getElementById("resultEmoji");
+  const ti=document.getElementById("resultTitle");
+  const recEl=document.getElementById("resultRecord");
+  let title, emoji, recText="";
+  if(mode==="2p"){
+    title = winner==="b" ? "흑 승리!" : "백 승리!";
+    emoji = winner==="b" ? "⚫" : "⚪";
+  }else{
+    // 기준: 플레이어는 항상 흑
+    const playerWon = winner==="b";
+    if(playerWon){
+      wins++; streak++;
+      if(streak>bestStreak) bestStreak=streak;
+      title="승리!"; emoji="🎉";
+      sfx.win();
+    }else{
+      losses++; streak=0;
+      title="패배"; emoji="🍂";
+      sfx.lose();
+    }
+    store.set(K.wins,wins); store.set(K.losses,losses);
+    store.set(K.streak,streak); store.set(K.best,bestStreak);
+    recText = `전적 ${wins}승 ${losses}패 · 연승 ${streak} (최고 ${bestStreak})`;
+  }
+  em.textContent = emoji; ti.textContent = title;
+  recEl.textContent = recText || "다시 한 판!";
+  ov.classList.add("open");
+  updateChips();
+}
+
+/* ---------- 조작 (슬링샷) ---------- */
+let dragPid = null;
+function pointerPos(e){
+  const r = cv.getBoundingClientRect();
+  return [ (e.clientX-r.left)*(cssW/r.width), (e.clientY-r.top)*(cssH/r.height) ];
+}
+cv.addEventListener("pointerdown", e=>{
+  ensureAudio();
+  if(state!=="aim" || (mode!=="2p" && turn!=="b")) return;
+  const [cx,cy] = pointerPos(e);
+  const g=geom();
+  let best=null, bestD=Infinity;
+  for(const s of stones){
+    if(s.c!==turn) continue;
+    const [x,y]=toCss(s.x,s.y);
+    const d=Math.hypot(cx-x,cy-y);
+    if(d<R*g.scale*2.4 && d<bestD){ best=s; bestD=d; }
+  }
+  if(!best) return;
+  dragPid = e.pointerId;
+  try{ cv.setPointerCapture(e.pointerId); }catch(err){}
+  pull = {s:best, dx:0, dy:0};
+  cv.style.cursor="grabbing";
+});
+cv.addEventListener("pointermove", e=>{
+  if(!pull || e.pointerId!==dragPid) return;
+  const [cx,cy]=pointerPos(e);
+  const [bx,by]=toBoard(cx,cy);
+  let dx=bx-pull.s.x, dy=by-pull.s.y;
+  const len=Math.hypot(dx,dy);
+  if(len>MAX_PULL){ dx*=MAX_PULL/len; dy*=MAX_PULL/len; }
+  pull.dx=dx; pull.dy=dy;
+});
+function releasePull(){
+  if(!pull) return;
+  const len=Math.hypot(pull.dx,pull.dy);
+  if(len<6){ pull=null; dragPid=null; cv.style.cursor=""; return; }  // 취소 영역
+  const speed=Math.min(MAX_V, len*PULL_K);
+  launch(pull.s, -pull.dx/len*speed, -pull.dy/len*speed);
+  pull=null; dragPid=null; cv.style.cursor="";
+}
+cv.addEventListener("pointerup", ()=>releasePull());
+cv.addEventListener("pointercancel", ()=>{ pull=null; dragPid=null; cv.style.cursor=""; });
+
+/* ---------- AI ---------- */
+function distToEdge(x,y,ux,uy){
+  let best=Infinity;
+  if(ux>0) best=Math.min(best,(100-x)/ux);
+  if(ux<0) best=Math.min(best,(0-x)/ux);
+  if(uy>0) best=Math.min(best,(100-y)/uy);
+  if(uy<0) best=Math.min(best,(0-y)/uy);
+  return isFinite(best)?best:999;
+}
+function aiPick(level){
+  const mine=stones.filter(s=>s.c==="w");
+  const foes=stones.filter(s=>s.c==="b");
+  if(!mine.length||!foes.length) return null;
+  const noise = level==="easy"?0.5 : level==="normal"?0.16 : 0.05;
+  let best=null;
+  if(level==="easy"){
+    const s=mine[Math.floor(Math.random()*mine.length)];
+    const t=foes[Math.floor(Math.random()*foes.length)];
+    const a=Math.atan2(t.y-s.y,t.x-s.x)+(Math.random()-0.5)*0.9;
+    return {s, ux:Math.cos(a), uy:Math.sin(a), power:0.5+Math.random()*0.38};
+  }
+  for(const s of mine){
+    for(const t of foes){
+      const dx=t.x-s.x, dy=t.y-s.y, d=Math.hypot(dx,dy);
+      if(d<1e-6) continue;
+      const ux=dx/d, uy=dy/d;
+      const cx=t.x-50, cy=t.y-50, cl=Math.hypot(cx,cy)||1;
+      const outward=(cx/cl)*ux+(cy/cl)*uy;          // 밀어내는 방향성
+      const extra=distToEdge(t.x,t.y,ux,uy);        // 맞은 돌이 얼마 만에 밖으로 나가는지
+      let score = outward*1.25 + (1-Math.min(1,d/130))*0.8 - Math.max(0,(26-extra))*0.05;
+      score += (Math.random()-0.5)*noise;
+      if(!best||score>best.score) best={s,ux,uy,d,score,extra};
+    }
+  }
+  if(!best) return null;
+  const power = level==="hard"
+    ? Math.min(1, Math.max(0.55, (best.d*1.15+(110-best.extra)*0.25)/110))
+    : Math.min(0.95, Math.max(0.55, (best.d*1.05)/110));
+  const ang=Math.atan2(best.uy,best.ux)+(Math.random()-0.5)*noise*1.6;
+  return {s:best.s, ux:Math.cos(ang), uy:Math.sin(ang), power};
+}
+function aiMove(){
+  if(state!=="ai") return;
+  const level = mode==="ai-easy"?"easy":mode==="ai-hard"?"hard":"normal";
+  const pick = aiPick(level);
+  if(!pick){ settle(); return; }
+  aiAnim = {s:pick.s, ux:pick.ux, uy:pick.uy, power:pick.power, t:0};
+}
+function stepAI(dt){
+  if(!aiAnim) return;
+  aiAnim.t += dt/0.5;
+  if(aiAnim.t>=1){
+    const a=aiAnim; aiAnim=null;
+    launch(a.s, a.ux*a.power*MAX_V, a.uy*a.power*MAX_V);
+  }
+}
+
+/* ---------- 루프 ---------- */
+let lastT=0;
+function frame(t){
+  const dt=Math.min(0.033, (t-lastT)/1000 || 0.016);
+  lastT=t;
+  if(state==="moving"){
+    stepPhysics(dt);
+    const fxDone=stepFx(dt);
+    if(allStill() && fxDone && falling.length===0){ settle(); }
+  }else{
+    stepFx(dt);
+    if(state==="ai") stepAI(dt);
+  }
+  draw();
+  requestAnimationFrame(frame);
+}
+
+/* ---------- 리사이즈 ---------- */
+function resize(){
+  const wrap=cv.parentElement.getBoundingClientRect();
+  const size=Math.max(200, Math.min(wrap.width, wrap.height));
+  cssW=size; cssH=size;
+  dpr=Math.min(2.5, window.devicePixelRatio||1);
+  cv.width=Math.round(size*dpr); cv.height=Math.round(size*dpr);
+  cv.style.width=size+"px"; cv.style.height=size+"px";
+  renderWood();
+}
+window.addEventListener("resize", ()=>{ resize(); });
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", ()=>renderWood());
+
+/* ---------- UI 연결 ---------- */
+function openSheet(id){ document.getElementById(id).classList.add("open"); }
+function closeSheets(){ document.querySelectorAll(".sheet").forEach(s=>s.classList.remove("open")); }
+document.querySelectorAll(".sheet [data-close]").forEach(el=>{
+  el.addEventListener("click", ()=>{ sfx.ui(); closeSheets(); });
+});
+document.getElementById("btnRestart").addEventListener("click", ()=>{ sfx.ui(); closeSheets(); document.getElementById("resultOverlay").classList.remove("open"); setupBoard(); });
+document.getElementById("btnMode").addEventListener("click", ()=>{ sfx.ui(); openSheet("sheetMode"); });
+document.getElementById("btnFormation").addEventListener("click", ()=>{ sfx.ui(); openSheet("sheetFormation"); });
+const btnSound=document.getElementById("btnSound");
+function soundLabel(){ btnSound.textContent = soundOn ? "소리 켬" : "소리 끔"; }
+btnSound.addEventListener("click", ()=>{
+  soundOn=!soundOn; store.set(K.sound, soundOn?"on":"off"); soundLabel();
+  if(soundOn){ sfx.ui(); }
+});
+document.querySelectorAll("[data-mode]").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    mode=b.dataset.mode; store.set(K.mode, mode); sfx.ui(); closeSheets();
+    document.getElementById("resultOverlay").classList.remove("open");
+    setupBoard();
+  });
+});
+document.querySelectorAll("[data-formation]").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    formation=b.dataset.formation; store.set(K.formation, formation); sfx.ui(); closeSheets();
+    document.getElementById("resultOverlay").classList.remove("open");
+    setupBoard();
+  });
+});
+document.getElementById("btnResultAgain").addEventListener("click", ()=>{
+  sfx.ui(); document.getElementById("resultOverlay").classList.remove("open"); setupBoard();
+});
+document.getElementById("btnResultClose").addEventListener("click", ()=>{
+  sfx.ui(); document.getElementById("resultOverlay").classList.remove("open");
+});
+
+/* ---------- 시작 ---------- */
+soundLabel();
+resize();
+setupBoard();
+if(mode!=="2p" && turn==="w"){ /* 흑이 먼저이므로 발생하지 않음 */ }
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
