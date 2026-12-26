@@ -251,7 +251,7 @@
     setTxt("t-vat", fmtV(g.vat));
     setTxt("t-pitbase", fmtV(g.pitBase));
     setTxt("t-pitb", fmtV(g.pitRaw));
-    setTxt("t-redrate", g.redEligible ? "− " + fmtV(g.redAmt) + " (30%)" : "—");
+    setTxt("t-redrate", (g.redEligible && g.pitRaw > 0) ? "− " + fmtV(g.redAmt) + " (30%)" : "—");
     setTxt("t-pita", fmtV(g.pit));
     setTxt("t-total", fmtV(g.total));
     setTxt("t-eff", pctFmt(g.effRate, 2));
@@ -286,7 +286,7 @@
     }
     if (g.lodge) adv += '<p class="calc-note">' + esc(t("adv_forced_2026")) + "</p>";
     adv += '<p class="calc-note">' + esc(t("adv_stable")) + "</p>";
-    if (g.rev > 0) adv += '<p class="calc-note">' + esc(tg("adv_eff", pctFmt(g.effRate, 2), fmtN(g.total / 12) + " ₫")) + "</p>";
+    if (g.rev > 0 && g.total > 0) adv += '<p class="calc-note">' + esc(tg("adv_eff", pctFmt(g.effRate, 2), fmtN(g.total / 12) + " ₫")) + "</p>";
     var box = $("#tax-advice");
     if (box) box.innerHTML = adv;
   }
