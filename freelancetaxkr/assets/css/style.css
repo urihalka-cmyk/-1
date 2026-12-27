@@ -2919,3 +2919,5 @@ html[data-theme="dark"] .warn-callout { background: #1e1b4b; color: #c7d2fe; }
   .p-table tr.p-tot td { border-top-color: #4338ca; }
   .p-wm { color: #4338ca; }
 }
+html[data-theme="dark"] .result-hero-item.accent .res-big.pos,
+html[data-theme="dark"] .result-hero-item.accent .res-big.neg { color: #1e1b4b; }

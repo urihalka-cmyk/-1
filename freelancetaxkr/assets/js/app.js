@@ -146,9 +146,10 @@
   function renderTax(s) {
     var g = compute(s);
     var tag = $("#res-tag"); var big = $("#res-settle");
-    if (g.settle > 0) { tag.textContent = t("res_due"); big.textContent = fmtWon(g.settle); big.style.color = "var(--danger)"; }
-    else if (g.settle < 0) { tag.textContent = t("res_refund"); big.textContent = fmtWon(-g.settle); big.style.color = "var(--ok)"; }
-    else { tag.textContent = t("res_lbl"); big.textContent = "0"; big.style.color = ""; }
+    big.classList.remove("pos", "neg");
+    if (g.settle > 0) { tag.textContent = t("res_due"); big.textContent = fmtWon(g.settle); big.classList.add("neg"); }
+    else if (g.settle < 0) { tag.textContent = t("res_refund"); big.textContent = fmtWon(-g.settle); big.classList.add("pos"); }
+    else { tag.textContent = t("res_lbl"); big.textContent = "0"; }
     function set(id, v) { var e = document.getElementById(id); if (e) e.textContent = v; }
     set("r-rev", fmtWon(g.rev));
     set("r-exp", "−" + fmtWon(g.exp) + " (" + fmtPct(g.rev > 0 ? g.exp / g.rev : 0, 1) + ")");
