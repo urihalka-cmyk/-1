@@ -189,7 +189,7 @@
     return src.filter(function (r) { return (r[0] + " " + r[1] + " " + r[2]).toLowerCase().indexOf(k) >= 0; });
   }
   function simpleCell(r) {
-    if (r[4] !== null && r[4] !== undefined) return fmtN(r[3]) + "% + " + fmtN(r[4]) + "%";
+    if (r[4] !== null && r[4] !== undefined) return r[3].toFixed(1) + "% + " + r[4].toFixed(1) + "%";
     return r[3].toFixed(1) + "%";
   }
   function renderRateCurrent(g) {
