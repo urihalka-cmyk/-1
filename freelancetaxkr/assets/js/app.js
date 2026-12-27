@@ -277,11 +277,11 @@
     var base = g;
     var sv = [];
     var c1 = clone(s); c1.yellow = g.yLim; var t1 = compute(c1);
-    sv.push([t("s_yellow"), Math.max(0, g.yLim - (s.yellow || 0)), fmtWon(Math.min(g.yLim, g.yLim)), fmtWon(Math.max(0, base.total - t1.total))]);
+    sv.push([t("s_yellow"), fmtWon(Math.max(0, g.yLim - (s.yellow || 0))), fmtWon(g.yLim), fmtWon(Math.max(0, base.total - t1.total))]);
     var c2 = clone(s); c2.ps = Math.max(s.ps || 0, R.pensionSavingLimit || 6000000); var t2 = compute(c2);
-    sv.push([t("s_pension"), Math.max(0, (R.pensionSavingLimit || 6000000) - (s.ps || 0)), fmtWon(Math.min(c2.ps, R.pensionSavingLimit || 6000000)), fmtWon(Math.max(0, base.total - t2.total))]);
+    sv.push([t("s_pension"), fmtWon(Math.max(0, (R.pensionSavingLimit || 6000000) - (s.ps || 0))), fmtWon(Math.min(c2.ps, R.pensionSavingLimit || 6000000)), fmtWon(Math.max(0, base.total - t2.total))]);
     var c3 = clone(s); c3.irp = (s.irp || 0) + Math.max(0, (R.pensionTotalLimit || 9000000) - Math.min(s.ps || 0, R.pensionSavingLimit || 6000000) - (s.irp || 0)); var t3 = compute(c3);
-    sv.push([t("s_irp"), Math.max(0, (R.pensionTotalLimit || 9000000) - Math.min(s.ps || 0, R.pensionSavingLimit || 6000000) - (s.irp || 0)), fmtWon(c3.irp), fmtWon(Math.max(0, base.total - t3.total))]);
+    sv.push([t("s_irp"), fmtWon(Math.max(0, (R.pensionTotalLimit || 9000000) - Math.min(s.ps || 0, R.pensionSavingLimit || 6000000) - (s.irp || 0))), fmtWon(c3.irp), fmtWon(Math.max(0, base.total - t3.total))]);
     var c4 = clone(s); c4.npc = 0; var t4 = compute(c4);
     sv.push([t("s_ins"), fmtWon(s.npc || 0), fmtWon(g.npc), fmtWon(Math.max(0, t4.total - base.total))]);
     var sh = "";
@@ -351,7 +351,7 @@
       var el = document.getElementById("cd-" + d.id); if (!el) return;
       var parts = d.date.split("-"); var dt = new Date(+parts[0], +parts[1] - 1, +parts[2]);
       var days = Math.round((dt - today) / 86400000);
-      el.textContent = el.textContent.replace(/\s·\sD[+−-]\d+$/, "") + " · " + (days >= 0 ? "D-" + days : "D+" + (-days));
+      el.textContent = days >= 0 ? "D-" + days : "D+" + (-days);
     });
   }
 
