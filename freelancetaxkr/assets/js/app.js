@@ -229,6 +229,7 @@
         applyIndustry(b.getAttribute("data-apply"));
       });
     });
+    var lock = document.getElementById("rate-lock-note"); if (lock) lock.style.display = pro ? "none" : "";
     renderRateCurrent();
   }
   function applyIndustry(code) {
