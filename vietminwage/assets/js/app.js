@@ -417,20 +417,40 @@
         var base = s > 0 ? Math.min(Math.max(s, rg.m27), DATA.bhxhCap) : 0;
         var er = base * 0.215, kpcd = base * DATA.kpcd, total = s + er + kpcd;
         var below = s > 0 && s < rg.m27;
-        h += "<tr><td>" + (i + 1) + "</td>" +
+        h += '<tr data-row="' + i + '"><td>' + (i + 1) + "</td>" +
           '<td class="cell-input"><input type="text" data-idx="' + i + '" data-f="n" value="' + esc(r.n) + '" placeholder="' + esc(t("roster_name_ph")) + '" aria-label="name"></td>' +
           '<td class="cell-input">' + regionSelectHtml(i, r.r) + "</td>" +
           '<td class="cell-input"><input type="text" inputmode="numeric" data-idx="' + i + '" data-f="s" value="' + (s > 0 ? esc(String(s)) : "") + '" aria-label="salary"></td>' +
-          "<td class='num'" + (below ? ' style="color:var(--danger);font-weight:700"' : "") + ">" + esc(fmtN(rg.m27)) + "</td>" +
-          "<td class='num'>" + esc(fmtV(er)) + "</td><td class='num'>" + esc(fmtV(kpcd)) + "</td><td class='num'><strong>" + esc(fmtV(total)) + "</strong></td></tr>";
+          '<td class="num" data-c="floor"' + (below ? ' style="color:var(--danger);font-weight:700"' : "") + ">" + esc(fmtN(rg.m27)) + "</td>" +
+          "<td class='num' data-c=\"er\">" + esc(fmtV(er)) + "</td><td class='num' data-c=\"kpcd\">" + esc(fmtV(kpcd)) +
+          "</td><td class='num'><strong data-c=\"total\">" + esc(fmtV(total)) + "</strong></td></tr>";
       }
     }
     tb.innerHTML = h;
     $$("#roster-body tr[data-lock]").forEach(function (tr) { tr.addEventListener("click", openPro); });
   }
 
-  function renderCost() {
-    renderRoster();
+  function updateRosterRow(i) {
+    var tr = $('#roster-body tr[data-row="' + i + '"]');
+    var r = state.cRoster[i];
+    if (!tr || !r) return;
+    var rg = regionById(r.r);
+    var s = Math.max(0, r.s || 0);
+    var base = s > 0 ? Math.min(Math.max(s, rg.m27), DATA.bhxhCap) : 0;
+    var er = base * 0.215, kpcd = base * DATA.kpcd, total = s + er + kpcd;
+    var below = s > 0 && s < rg.m27;
+    var fc = tr.querySelector('[data-c="floor"]');
+    if (fc) {
+      fc.textContent = fmtN(rg.m27);
+      fc.style.color = below ? "var(--danger)" : "";
+      fc.style.fontWeight = below ? "700" : "";
+    }
+    var e = tr.querySelector('[data-c="er"]'); if (e) e.textContent = fmtV(er);
+    var k = tr.querySelector('[data-c="kpcd"]'); if (k) k.textContent = fmtV(kpcd);
+    var t = tr.querySelector('[data-c="total"]'); if (t) t.textContent = fmtV(total);
+  }
+
+  function renderCostSummary() {
     var c = calcCost(state);
     var s = c.sum;
     setTxt("res-cost", fmtV(s.totalm));
@@ -459,6 +479,11 @@
     if (!s.below.length && s.count > 0) adv += '<p class="calc-note">' + esc(t("adv_c_ok")) + "</p>";
     var box = $("#cost-advice");
     if (box) box.innerHTML = adv;
+  }
+
+  function renderCost() {
+    renderRoster();
+    renderCostSummary();
   }
 
   /* ================= render: tab ④ timeline ================= */
@@ -841,7 +866,7 @@
         if (f === "n") state.cRoster[idx].n = el.value;
         else if (f === "s") state.cRoster[idx].s = Math.max(0, parseNum(el.value));
         else if (f === "r") state.cRoster[idx].r = el.value;
-        saveState(); renderCost();
+        saveState(); updateRosterRow(idx); renderCostSummary();
       });
       rb.addEventListener("change", function (e) {
         var el = e.target;
@@ -849,7 +874,7 @@
         var idx = +el.getAttribute("data-idx"), f = el.getAttribute("data-f");
         if (isNaN(idx) || f !== "r") return;
         state.cRoster[idx].r = el.value;
-        saveState(); renderCost();
+        saveState(); updateRosterRow(idx); renderCostSummary();
       });
     }
     $$(".out-tab").forEach(function (btn) {
