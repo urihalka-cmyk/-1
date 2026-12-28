@@ -1,0 +1,1 @@
+window.VC_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/vietminwage/", "proProductUrl": "https://halka2.gumroad.com/l/loanrefikr-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/loanrefikr-pro?wanted=true", "licenseProductId": "LzwZTXIZya6rXx4DeLxxPA==", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};
