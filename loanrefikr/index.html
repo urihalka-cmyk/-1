@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-page="index" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoanRefiKR — Korea 2027 Loan Refinance, Prepayment Fee &amp; DSR Limit Calculator</title>
+<meta name="description" content="Free calculator for Korea: refinance break-even (prepayment fee, deed tax, break-even months), 4 repayment methods, bank prepayment-fee rates (2026 disclosure), and 2027 DSR · stress DSR · LTV mortgage limits. From 1 Jan 2027 the stress rate is 3.0%p in the Seoul capital area and 0.75%p in local areas.">
+<meta name="keywords" content="korea loan refinance calculator 2027, prepayment fee korea, 중도상환수수료 계산기, 대환대출 계산기, 대출 갈아타기 손익분기, 2027 스트레스 DSR, DSR 한도 계산, LTV 40%, 주담대 한도 6억, 전세대출 보증비율 2027, 상환방식 비교 원리금균등 원금균등 체증식, 인지세 15만원, 대환대출 인프라, 장기주택저당차입금 소득공제 실거주">
+<meta name="author" content="LoanRefiKR">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0369a1">
+<link rel="canonical" href="https://urihalka-cmyk.github.io/-1/loanrefikr/">
+<link rel="alternate" hreflang="en" href="https://urihalka-cmyk.github.io/-1/loanrefikr/">
+<link rel="alternate" hreflang="ko" href="https://urihalka-cmyk.github.io/-1/loanrefikr/ko/">
+<link rel="alternate" hreflang="vi" href="https://urihalka-cmyk.github.io/-1/loanrefikr/vi/">
+<link rel="alternate" hreflang="x-default" href="https://urihalka-cmyk.github.io/-1/loanrefikr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LoanRefiKR">
+<meta property="og:title" content="LoanRefiKR — Korea 2027 Loan Refinance, Prepayment Fee &amp; DSR Limit Calculator">
+<meta property="og:description" content="Free calculator for Korea: refinance break-even (prepayment fee, deed tax, break-even months), 4 repayment methods, bank prepayment-fee rates (2026 disclosure), and 2027 DSR · stress DSR · LTV mortgage limits. From 1 Jan 2027 the stress rate is 3.0%p in the Seoul capital area and 0.75%p in local areas.">
+<meta property="og:url" content="https://urihalka-cmyk.github.io/-1/loanrefikr/">
+<meta property="og:image" content="https://urihalka-cmyk.github.io/-1/loanrefikr/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LoanRefiKR — Korea 2027 Loan Refinance, Prepayment Fee &amp; DSR Limit Calculator">
+<meta name="twitter:description" content="Free calculator for Korea: refinance break-even (prepayment fee, deed tax, break-even months), 4 repayment methods, bank prepayment-fee rates (2026 disclosure), and 2027 DSR · stress DSR · LTV mortgage limits. From 1 Jan 2027 the stress rate is 3.0%p in the Seoul capital area and 0.75%p in local areas.">
+<meta name="twitter:image" content="https://urihalka-cmyk.github.io/-1/loanrefikr/assets/img/og-cover.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=20261228a">
+<script>(function(){try{var t=localStorage.getItem("lr_theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "LoanRefiKR", "url": "https://urihalka-cmyk.github.io/-1/loanrefikr/", "description": "Free calculator for Korea: refinance break-even (prepayment fee, deed tax, break-even months), 4 repayment methods, bank prepayment-fee rates (2026 disclosure), and 2027 DSR · stress DSR · LTV mortgage limits. From 1 Jan 2027 the stress rate is 3.0%p in the Seoul capital area and 0.75%p in local areas.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "LoanRefiKR", "url": "https://urihalka-cmyk.github.io/-1/loanrefikr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When does the prepayment fee become ₩0?", "acceptedAnswer": {"@type": "Answer", "text": "Three years after the loan agreement — FCPA §20 bars any fee after that. A 30-year term still uses 3 years (1,095 days) as the denominator. KakaoBank mortgages are waived for applications up to 30 Jun 2027; policy jeonse loans (버팀목) and card loans are exempt too."}}, {"@type": "Question", "name": "What fee rate applies if I refinance in January 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Rates for contracts signed in 2027 are disclosed by the banks on the Korea Federation of Banks portal in January 2027. The 2026 disclosed rates apply to contracts up to 31 Dec 2026. The rate on your existing loan is the one fixed at signing and stays until maturity."}}, {"@type": "Question", "name": "Is refinancing always a gain?", "acceptedAnswer": {"@type": "Answer", "text": "No. Total cost (prepayment fee + your half of the deed tax + mortgage-release cost) must be recovered from the savings first — the break-even months in tab ① must be shorter than the remaining term. A refinance is a new contract, so a new 3-year fee period starts."}}, {"@type": "Question", "name": "How does the 2027 stress DSR change?", "acceptedAnswer": {"@type": "Answer", "text": "H1 2027 stays as now: metro/regulated mortgage stage 3 at 100% (3.0%p), local mortgage stage 2 at 50% (0.75%p), credit and other loans stage 3 at 100% (1.5%p). The exact metro stress rate for H1 2027 is announced by the Korea Federation of Banks at the end of December."}}, {"@type": "Question", "name": "How is my mortgage limit decided?", "acceptedAnswer": {"@type": "Answer", "text": "The lowest of: DSR limit (40% banks, 50% non-banks), LTV limit (regulated no-home 40%, etc.), and the house-price cap in the metro/regulated area (≤₩1.5bn → ₩600M · ≤₩2.5bn → ₩400M · above → ₩200M). LTV also subtracts the senior-tenant deduction (방공제: Seoul ₩55M)."}}, {"@type": "Question", "name": "Does the mortgage interest deduction change in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For interest paid from 1 Jan 2027 the borrower must actually live in the home (Income Tax Act §52⑤3, Law 22151). Mortgages set up on or before 31 Dec 2026 keep the old rule through 2029. For jeonse-loan principal & interest deduction, a spouse living apart may claim their own from repayments in 2027 (couple cap ₩4M)."}}]}</script>
+<script src="assets/js/config.js?v=20261228a"></script>
+<script src="assets/js/i18n.js?v=20261228a"></script>
+</head>
+<body>
+<div class="topbar"><div class="container">From 1 Jan 2027: jeonse-loan guarantee ratio cut for 1-home owners (70% metro/regulated, 80% elsewhere) · restrictions on non-resident 1-home owners · new DSR income rules · 2027 prepayment-fee rates disclosed in January (2026 rates apply to contracts up to 31 Dec). <a href="guide.html">Read the 2027 guide →</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">LoanRefiKR</span>
+      <small>Refinance · prepayment fee · DSR 2027</small>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">Calculator</a><a href="guide.html">2027 guide</a></nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><a href="index.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="vi/index.html" hreflang="vi" lang="vi">VI</a></div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-open-templates>Saved</button>
+      <button type="button" class="btn btn-pro" data-open-pro>★ Pro</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <div class="hero-badges"><span class="pill">Prepayment fee: 3-year rule (FCPA §20)</span><span class="pill">2026 disclosure: 5 major banks&#x27; mortgage fee 0.55–0.95%</span><span class="pill">2027 H1 stress rate: 3.0%p metro · 0.75%p local</span><span class="pill">LTV 40% · price cap ₩600M / 400M / 200M</span></div>
+    <h1>Loan refinancing, prepayment fee and 2027 limits: <span class="accent">break-even to DSR in one place</span></h1>
+    <p class="lead">Enter the balance, rate and months elapsed on your existing loan: see the prepayment fee (3-year rule), deed tax, monthly saving and break-even months. Compare 4 repayment methods (annuity, equal principal, bullet, step-up), the bank prepayment-fee rates (2026 disclosure), and your 2027 mortgage limit with the H1 stress DSR (3.0%p metro · 0.75%p local), LTV and house-price caps.</p>
+    <div class="hero-stats"><span>Prepayment fee = amount repaid × fee rate × remaining months ÷ 3 years (the 30-year term does not matter; FCPA §20)</span><span>After 3 years → ₩0 · KakaoBank mortgage waived until 30 Jun 2027 applications · 2027 rates disclosed in January</span><span>2027 H1: metro/regulated mortgage stage 3 at 100% (3.0%p) · local stage 2 at 50% (0.75%p) · credit 1.5%p</span><span>LTV: regulated no-home 40% · first-time buyer 70% / local 70–80% · price cap ₩600M · 400M · 200M</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#calculator">Open the calculator</a>
+      <a class="btn btn-ghost hero-btn-ghost" href="guide.html">2027 guide &amp; sources</a>
+    </div>
+  </div>
+</section>
+
+<section class="container overlap" id="calculator">
+  <div class="calc-card payroll" id="app">
+    <div class="calc-form" style="padding-bottom:12px">
+      <div class="calc-title-bar">
+        <div><h2>LoanRefiKR calculator</h2><p>4 tabs — inputs stay in your browser only</p></div>
+        <div class="cur-pick"><span class="pill pill-light">₩ · KRW</span></div>
+      </div>
+      <div class="out-tabs" role="tablist" aria-label="Tool tabs">
+        <button type="button" class="out-tab active" data-tab="refi" role="tab" aria-selected="true">① Refinance break-even</button>
+        <button type="button" class="out-tab" data-tab="repay" role="tab" aria-selected="false">② Repayment methods</button>
+        <button type="button" class="out-tab" data-tab="fee" role="tab" aria-selected="false">③ Prepayment fee</button>
+        <button type="button" class="out-tab" data-tab="limit" role="tab" aria-selected="false">④ 2027 limits &amp; DSR</button>
+      </div>
+
+      <div class="out-actions toolbar">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-copy">Copy result</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-print">Print / PDF (this tab)</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-printall">All 4 tabs PDF ★Pro</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-xls">Excel ★Pro</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-save">Save scenario</button>
+      </div>
+
+      <!-- ================= ① REFINANCE ================= -->
+      <div class="pane active" data-pane="refi">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">① Refinance break-even — is switching really a gain?</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Existing loan (balance, rate, months already paid, fee rate) vs new loan (rate, term, method). The prepayment fee follows the 3-year rule: remaining months ÷ 36.</p>
+            <h4 class="mini-h">Quick presets</h4>
+            <div class="preset-grid" id="preset-grid"></div>
+            <div class="form-grid cols-2" style="margin-top:10px">
+              <div class="field"><label for="r-bal">Existing loan balance (₩)</label><input id="r-bal" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Outstanding principal today</p></div>
+              <div class="field"><label for="r-oldrate">Existing rate (% / yr)</label><input id="r-oldrate" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Nominal rate on your contract</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="r-age">Months since the loan started</label><input id="r-age" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Used for the prepayment fee — 3-year window</p></div>
+              <div class="field"><label for="r-term">Existing loan term (months)</label><input id="r-term" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">e.g. 360 = 30 years</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="r-oldmethod">Existing repayment method</label><select id="r-oldmethod"><option value="annuity">Annuity (equal principal + interest)</option><option value="equal">Equal principal</option><option value="bullet">Interest only, principal at maturity</option></select></div>
+              <div class="field"><label for="r-fee">Prepayment fee rate (%)</label><input id="r-fee" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">From your contract — e.g. KB 2026: fixed 0.75 / variable 0.55 (see tab ③)</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="r-newrate">New loan rate (% / yr)</label><input id="r-newrate" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Rate offered by the new lender</p></div>
+              <div class="field"><label for="r-newterm">New loan term (months)</label><input id="r-newterm" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Same remaining term keeps the comparison fair</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="r-newmethod">New repayment method</label><select id="r-newmethod"><option value="annuity">Annuity (equal principal + interest)</option><option value="equal">Equal principal</option><option value="bullet">Interest only, principal at maturity</option></select></div>
+              <div class="field"><label for="r-extra">Other costs (release fee etc., ₩)</label><input id="r-extra" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Deed tax (your 50%) is added automatically</p></div>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>① Refinance break-even</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Monthly payment saving</span><span class="res-big" id="res-refi">—</span></div>
+              </div>
+              <p class="calc-note">Old vs new monthly payment (first month). Break-even = total cost ÷ monthly saving.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Existing monthly payment</td><td class="num" id="r-oldpay">—</td></tr>
+                  <tr><td>New monthly payment</td><td class="num" id="r-newpay">—</td></tr>
+                  <tr><td><strong>Monthly saving (first month)</strong></td><td class="num"><strong id="r-msave">—</strong></td></tr>
+                  <tr><td>Interest left on old loan</td><td class="num" id="r-oldint">—</td></tr>
+                  <tr><td>Total interest on new loan</td><td class="num" id="r-newint">—</td></tr>
+                  <tr><td><strong>Interest saved</strong></td><td class="num"><strong id="r-totsave">—</strong></td></tr>
+                  <tr><td>Fee months left ÷ 36</td><td class="num" id="r-feedetail">—</td></tr>
+                  <tr><td>Prepayment fee</td><td class="num" id="rr-fee">—</td></tr>
+                  <tr><td>Deed tax — your 50%</td><td class="num" id="r-deed">—</td></tr>
+                  <tr><td>Other costs</td><td class="num" id="rr-extra">—</td></tr>
+                  <tr><td><strong>Total cost</strong></td><td class="num"><strong id="r-cost">—</strong></td></tr>
+                  <tr><td><strong>Net gain</strong></td><td class="num"><strong id="r-net">—</strong></td></tr>
+                  <tr><td><strong>Break-even</strong></td><td class="num"><strong id="r-be">—</strong></td></tr>
+                  <tr><td>Verdict</td><td class="num" id="r-verdict">—</td></tr>
+                </tbody>
+              </table>
+              <div id="refi-advice"></div>
+              <p class="calc-note">The free version prints the current tab with a watermark. Pro ($12 one-time) removes it and adds the 4-tab PDF, a 6-sheet Excel workbook, 40 saved scenarios and the full bank fee table.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ② REPAYMENT ================= -->
+      <div class="pane" data-pane="repay">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">② Repayment methods — annuity vs equal principal vs bullet vs step-up</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Same loan, four methods. Compare the first payment, total interest and total repayment.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-principal">Loan amount (₩)</label><input id="p-principal" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""></div>
+              <div class="field"><label for="p-rate">Rate (% / yr)</label><input id="p-rate" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-term">Term (months)</label><input id="p-term" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">e.g. 360 = 30 years</p></div>
+              <div class="field"><label for="p-step">Step-up rate (% / yr)</label><input id="p-step" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">For the step-up method — payment rises this much a year</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="p-grace">Grace period (months)</label><input id="p-grace" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Interest only during grace (0 = none)</p></div>
+              <div></div>
+            </div>
+            <h4 class="mini-h">② Repayment methods</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Method</th><th>First payment</th><th>Max monthly</th><th>Total interest</th><th>Total repayment</th></tr></thead>
+                <tbody id="cmp-body"></tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>② Repayment methods</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Annuity — first monthly payment</span><span class="res-big" id="res-repay">—</span></div>
+              </div>
+              <p class="calc-note">Four methods on the same loan amount, rate and term.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Annuity — first payment</td><td class="num" id="r-p-ann-first">—</td></tr>
+                  <tr><td>Annuity — total interest</td><td class="num" id="r-p-ann-int">—</td></tr>
+                  <tr><td>Annuity — total repayment</td><td class="num" id="r-p-ann-total">—</td></tr>
+                  <tr><td>Equal principal — first payment</td><td class="num" id="r-p-eq-first">—</td></tr>
+                  <tr><td>Equal principal — total interest</td><td class="num" id="r-p-eq-int">—</td></tr>
+                  <tr><td>Equal principal — total repayment</td><td class="num" id="r-p-eq-total">—</td></tr>
+                  <tr><td>Bullet — first payment</td><td class="num" id="r-p-bul-first">—</td></tr>
+                  <tr><td>Bullet — total interest</td><td class="num" id="r-p-bul-int">—</td></tr>
+                  <tr><td>Bullet — total repayment</td><td class="num" id="r-p-bul-total">—</td></tr>
+                  <tr><td>Step-up — first payment</td><td class="num" id="r-p-step-first">—</td></tr>
+                  <tr><td>Step-up — total interest</td><td class="num" id="r-p-step-int">—</td></tr>
+                  <tr><td>Step-up — total repayment</td><td class="num" id="r-p-step-total">—</td></tr>
+                </tbody>
+              </table>
+              <div id="repay-advice"></div>
+            </div>
+          </div>
+        </div>
+        <h4 class="mini-h">Year-by-year repayment schedule (annuity)</h4>
+        <div class="breakdown-wrap">
+          <table class="breakdown guide-table">
+            <thead><tr><th>Year</th><th>Monthly payment</th><th>Interest</th><th>Principal</th><th>Balance at year end</th></tr></thead>
+            <tbody id="sched2-body"></tbody>
+          </table>
+        </div>
+        <div id="sched-locked-note"></div>
+      </div>
+
+      <!-- ================= ③ PREPAYMENT FEE ================= -->
+      <div class="pane" data-pane="fee">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">③ Prepayment fee — the 3-year rule and bank rates</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">Fee = amount repaid × fee rate × remaining months ÷ min(term, 36). After 3 years the fee is ₩0.</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-bal">Amount to repay (₩)</label><input id="f-bal" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Full or partial repayment</p></div>
+              <div class="field"><label for="f-rate">Fee rate (%)</label><input id="f-rate" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Pick a bank rate below or from the list</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-bank">Load a bank&#x27;s 2026 rate</label><select id="f-bank"><option value="">— Enter manually —</option><option value="0.75">KB국민은행 · fixed 0.75%</option><option value="0.55">KB국민은행 · variable 0.55%</option><option value="0.59">신한은행 · fixed 0.59%</option><option value="0.69">신한은행 · variable 0.69%</option><option value="0.65">하나은행 · fixed 0.65%</option><option value="0.78">하나은행 · variable 0.78%</option><option value="0.71">우리은행 · fixed 0.71%</option><option value="0.95">우리은행 · variable 0.95%</option><option value="0.63">NH농협은행 · fixed 0.63%</option><option value="0.93">NH농협은행 · variable 0.93%</option><option value="0.00">카카오뱅크 · fixed 0.00%</option><option value="0.00">카카오뱅크 · variable 0.00%</option><option value="1.00">iM뱅크 · fixed 1.00%</option><option value="0.66">iM뱅크 · variable 0.66%</option></select><p class="field-hint">From the 2026 disclosure (Korea Federation of Banks)</p></div>
+              <div></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="f-age">Months since the loan started</label><input id="f-age" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">After 36 months the fee is 0</p></div>
+              <div class="field"><label for="f-term">Loan term (months)</label><input id="f-term" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Denominator is capped at 36 months (3 years)</p></div>
+            </div>
+            <h4 class="mini-h">2026 bank prepayment-fee rates — mortgages (%)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Bank</th><th>Mortgage fixed</th><th>Mortgage variable</th><th>Credit fixed</th><th>Credit variable</th></tr></thead>
+                <tbody id="bank-body"></tbody>
+              </table>
+            </div>
+            <div id="bank-locked-note"></div>
+            <h4 class="mini-h">Contracts signed before 13 Jan 2025 — old rates (KB)</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Type</th><th>Variable</th><th>Other</th></tr></thead>
+                <tbody id="bank-pre-body"></tbody>
+              </table>
+            </div>
+            <div id="bank-pre-note"></div>
+            <p class="calc-note">Source: Korea Federation of Banks consumer portal, 2026 disclosure (KB 2026.1.1, NH 2026.1.13). 2027 rates are disclosed in January 2027 and apply to new contracts from then. Guarantee/other loans (jeonse etc.): 0.35–0.96% at the 5 major banks (KB variable 0.54 / other 0.96). KakaoBank mortgage waived for applications up to 30 Jun 2027.</p>
+            <h4 class="mini-h">The 3-year rule in one look</h4>
+            <ul class="pro-feature-list"><li>FCPA §20 — a prepayment fee may be charged only within 3 years of the loan agreement; after that it is 0.</li><li>Since 13 Jan 2025 the fee is limited to actual cost (funding opportunity cost + admin/marketing cost) — FSC Supervisory Regulation §14⑥9.</li><li>Disclosed once a year in January by each banking association; the rate fixed at signing stays for the whole term.</li><li>Mutual finance (NH, Suhyup, forestry co-ops, MG Saemaul) has followed the same rule since 1 Jan 2026 — rates differ by branch.</li></ul>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>③ Prepayment fee</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Prepayment fee</span><span class="res-big" id="res-fee">—</span></div>
+              </div>
+              <p class="calc-note">3-year window (1,095 days) — the term is capped at 36 months.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>Amount to repay</td><td class="num" id="r-f-bal">—</td></tr>
+                  <tr><td>Fee rate</td><td class="num" id="r-f-rate">—</td></tr>
+                  <tr><td>Fee period (term capped at 3 yr)</td><td class="num" id="r-f-period">—</td></tr>
+                  <tr><td>Months elapsed</td><td class="num" id="r-f-elapsed">—</td></tr>
+                  <tr><td>Months left in the 3-year window</td><td class="num" id="r-f-remain">—</td></tr>
+                  <tr><td>Remaining ratio</td><td class="num" id="r-f-ratio">—</td></tr>
+                  <tr><td>Approx. days left</td><td class="num" id="r-f-days">—</td></tr>
+                  <tr><td><strong>Prepayment fee</strong></td><td class="num"><strong id="r-f-fee">—</strong></td></tr>
+                </tbody>
+              </table>
+              <div id="fee-advice"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ④ LIMIT ================= -->
+      <div class="pane" data-pane="limit">
+        <div class="pane-grid">
+          <div>
+            <h3 class="form-h">④ 2027 mortgage limit — DSR · stress DSR · LTV · price cap</h3>
+            <p class="field-hint" style="margin:-4px 0 8px">The lowest of DSR, LTV and the house-price cap (metro/regulated). 2027 H1: metro stage 3 (3.0%p), local stage 2 (0.75%p).</p>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="l-income">Annual income (₩)</label><input id="l-income" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">DSR income rule from 2027: if income rose &gt;20% → 2-year average, &gt;30% → 3-year average</p></div>
+              <div class="field"><label for="l-existing">Existing loans — annual principal + interest (₩)</label><input id="l-existing" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Credit, car, card loans and other mortgages</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="l-region">Region</label><select id="l-region"><option value="metro">Seoul capital area · regulated zone</option><option value="local">Local (outside regulated zone)</option></select></div>
+              <div class="field"><label for="l-sector">Lender type</label><select id="l-sector"><option value="bank">Bank — DSR 40%</option><option value="nonbank">Non-bank (savings bank, insurer…) — DSR 50%</option></select></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="l-rate">Contract rate (% / yr)</label><input id="l-rate" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""></div>
+              <div class="field"><label for="l-term">Maturity (months)</label><input id="l-term" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">e.g. 360 = 30 years</p></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="l-type">Rate type</label><select id="l-type"><option value="var">Variable / fixed under 5 years — 100%</option><option value="mix5">Mixed — 5–9 yr fixed (stage 3: 80% · 2: 60%)</option><option value="mix9">Mixed — 9–15 yr fixed (60% · 40%)</option><option value="mix15">Mixed — 15–21 yr fixed (40% · 20%)</option><option value="fix21">Fixed 21+ years — 0% (not applied)</option><option value="cyc5">Cyclic 5–9 yr (stage 3: 40% · 2: 30%)</option><option value="cyc9">Cyclic 9–15 yr (30% · 20%)</option><option value="cyc15">Cyclic 15–21 yr (20% · 10%)</option></select><p class="field-hint">Determines the stress-rate ratio (2027 H1 table)</p></div>
+              <div></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="l-price">House price (₩)</label><input id="l-price" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value=""><p class="field-hint">Appraised value used by the bank</p></div>
+              <div class="field"><label for="l-owner">Borrower type (LTV)</label><select id="l-owner"><option value="none">No home · disposal-condition 1 home</option><option value="seomin">Seomin / end-user</option><option value="first">First-time buyer</option><option value="extra">Additional home · multi-home owner</option></select></div>
+            </div>
+            <div class="form-grid cols-2">
+              <div class="field"><label for="l-bangong">Senior-tenant deduction (방공제)</label><select id="l-bangong"><option value="seoul">Seoul — ₩55M</option><option value="metro">Overpopulated area etc. — ₩48M</option><option value="city">Metropolitan city etc. — ₩28M</option><option value="other">Other areas — ₩25M</option><option value="none">None (MCI/MCG insured)</option></select><p class="field-hint">Subtracted from the LTV amount (capped at 50% of price)</p></div>
+              <div></div>
+            </div>
+            <p class="calc-note">2027 H1: metro stress rate 3.0%p (announced end of Dec 2026 by the KFB) × stage 3 100% × type ratio; local 1.5%p × 50% × type ratio.</p>
+            <h4 class="mini-h">2027 schedule — D-day</h4>
+            <div class="breakdown-wrap">
+              <table class="breakdown guide-table">
+                <thead><tr><th>Date</th><th>What happens</th></tr></thead>
+                <tbody>
+                  <tr><td id="cd-d1-date">—</td><td>Last day the 2026 prepayment-fee rates apply (contracts signed up to this date)</td></tr>
+                  <tr><td id="cd-d2-date">—</td><td>2027 rules start: 1-home jeonse guarantee ratio 70%/80%, non-resident 1-home restriction, DSR income averaging</td></tr>
+                  <tr><td id="cd-d3-date">—</td><td>Bank of Korea Monetary Policy Board (key rate 3.25%, hiked 26 Nov 2026)</td></tr>
+                  <tr><td id="cd-d4-date">—</td><td>2027 prepayment-fee rates disclosed by the banking association (during January)</td></tr>
+                  <tr><td id="cd-d5-date">—</td><td>Local stage-2 stress DSR extension ends · KakaoBank mortgage fee waiver ends (applications) · H1 2027 regime ends</td></tr>
+                  <tr><td id="cd-d6-date">—</td><td>Last day the 2027 disclosed rates apply</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4 class="mini-h">What changes for loans in 2027 (12 items)</h4>
+            <ol class="reset-steps" id="changes-list"><li>Stress DSR H1 2027 (FSC 10 Dec 2026): metro/regulated mortgage stage 3 at 100% — stress rate 3.0%p (KFB disclosure end-Dec 2026); local mortgage stays stage 2 at 50% — 0.75%p, extended to 30 Jun 2027.</li><li>Credit and other loans: stage 3 at 100% (stress rate 1.5%) when the credit balance exceeds ₩100M.</li><li>High-risk mortgage capital rules from Q1 2027: loan &gt;₩400M &amp; DSR &gt;35% → RW ×3; house &gt;₩2.5bn &amp; LTV &gt;40% → ×4; &gt;₩1.5bn &amp; LTV &gt;40% → ×3; ≤₩1.5bn &amp; LTV &gt;60% → ×2; 3+ homes → ×2.5 (new loans only).</li><li>1-home owner jeonse-loan guarantee ratio cut from 1 Jan 2027: metro/regulated 80% → 70%, elsewhere 90% → 80% (no-home borrowers unchanged: 80% / 90%).</li><li>Non-resident 1-home owners (metro/regulated apartment, leased to others, never lived in by borrower or spouse) — jeonse guarantee barred in principle, 5 exceptions.</li><li>DSR income rule from Jan 2027: income growth &gt;20% → 2-year average, &gt;30% → 3-year average; falling income → most recent year.</li><li>2027 prepayment-fee rates disclosed in January 2027; 2026 rates apply to contracts up to 31 Dec 2026. iM Bank cuts from 1 Jan 2027 (fixed 0.46–1.00% → 0.01–1.00%, variable 0.27–0.66% → 0.01–0.56%).</li><li>KakaoBank mortgage prepayment-fee waiver extended to applications up to 30 Jun 2027.</li><li>Mortgage interest income deduction: from interest paid 1 Jan 2027 the borrower must actually live in the home (Income Tax Act §52⑤3, Law 22151); mortgages set up by 31 Dec 2026 keep the old rule through 2029.</li><li>Jeonse-loan principal &amp; interest deduction: from 2027 repayments a spouse living apart can claim their own — couple cap ₩4M (Income Tax Act §52⑦).</li><li>BOK key rate 3.25% (third hike of 2026 on 26 Nov); bank mortgage weighted-average new rate 4.98% (Oct 2026). Next board: 14 Jan 2027.</li><li>Metro mortgage limits unchanged: LTV 40% (first-time 70%), price cap ₩600M / ₩400M / ₩200M; regulated zones = 40 areas in Seoul and Gyeonggi (incl. Dongtan, Giheung, Guri from 1 Jul 2026).</li></ol>
+            <h4 class="mini-h">Refinance checklist — 12 steps</h4>
+            <ol class="reset-steps" id="chkdl-list"><li>Open your contract: prepayment-fee rate, start date, maturity, repayment method. The fee rate fixed at signing stays to maturity.</li><li>Check whether 3 years have passed since the loan started — after that the fee is ₩0 (FCPA §20).</li><li>Check that the loan is eligible for the online refinance platform: apartment mortgage 6 months after execution and ≤₩1bn; jeonse loan 3 months after execution to before half the lease term; credit loan anytime (6 months if no fee).</li><li>Look up the 2027 disclosed fee rate of the new bank in January (2026 rates apply to contracts up to 31 Dec 2026).</li><li>Add up all costs: prepayment fee + deed tax (your 50%: ₩35k / ₩75k / ₩175k) + release fee (about ₩40–70k) + KHC bond purchase cost.</li><li>Divide total cost by the monthly saving to get the break-even months — it must be shorter than the remaining term.</li><li>Check the DSR limit: 40% banks / 50% non-banks, with the stress rate added for assessment only.</li><li>Check the LTV limit, the house-price cap (₩600M / ₩400M / ₩200M in metro/regulated) and the senior-tenant deduction (Seoul ₩55M).</li><li>Remember: a refinance is a new contract — the 3-year prepayment-fee window and the new fee rate start again.</li><li>Compare rate types — variable 100%, mixed 80/60/40%, cyclic 40/30/20%, fixed 21y+ 0% — because they change the stress DSR limit.</li><li>Check whether the bank or you pays each cost: mortgage setup fee and appraisal are the bank&#x27;s; release fee and KHC bond purchase are yours; deed tax is split 50/50.</li><li>After execution, confirm the old loan is fully repaid and keep the new contract, the fee schedule and the registration documents.</li></ol>
+          </div>
+          <div>
+            <div class="summary-card">
+              <h3>④ 2027 limits &amp; DSR</h3>
+              <div class="result-hero">
+                <div class="result-hero-item accent"><span class="res-label">Estimated mortgage limit</span><span class="res-big" id="res-limit">—</span></div>
+              </div>
+              <p class="calc-note">The lowest of DSR limit, LTV limit and the house-price cap.</p>
+              <table class="breakdown summary-table" style="margin-top:8px">
+                <tbody>
+                  <tr><td>DSR ratio</td><td class="num" id="r-l-dsrratio">—</td></tr>
+                  <tr><td>Annual repayment allowed</td><td class="num" id="r-l-allow">—</td></tr>
+                  <tr><td>− Existing loans</td><td class="num" id="r-l-existing">—</td></tr>
+                  <tr><td>Room for the new loan</td><td class="num" id="r-l-room">—</td></tr>
+                  <tr><td>Stress rate (%p)</td><td class="num" id="r-l-stress">—</td></tr>
+                  <tr><td>Assessment rate (contract + stress)</td><td class="num" id="r-l-exam">—</td></tr>
+                  <tr><td>DSR limit</td><td class="num" id="r-l-dsrlimit">—</td></tr>
+                  <tr><td>LTV limit (price × LTV − 방공제)</td><td class="num" id="r-l-ltvlimit">—</td></tr>
+                  <tr><td>House-price cap</td><td class="num" id="r-l-cap">—</td></tr>
+                  <tr><td><strong>Estimated limit (lowest)</strong></td><td class="num"><strong id="r-l-final">—</strong></td></tr>
+                  <tr><td><strong>Binding constraint</strong></td><td class="num"><strong id="r-l-binding">—</strong></td></tr>
+                </tbody>
+              </table>
+              <div id="limit-advice"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Check it in 4 steps</h2></div>
+    <div class="grid-4"><div class="card step-card"><div class="step-num">1</div><h3>Open your loan contract</h3><p>Find the balance, rate, start date, prepayment-fee rate and maturity — the fee rate fixed at signing stays for the whole term.</p></div><div class="card step-card"><div class="step-num">2</div><h3>Run the break-even</h3><p>Tab ① subtracts the prepayment fee and deed tax and shows the break-even months.</p></div><div class="card step-card"><div class="step-num">3</div><h3>Compare methods and limits</h3><p>Tab ② compares 4 repayment methods; tab ④ shows the 2027 DSR, stress DSR and LTV limit.</p></div><div class="card step-card"><div class="step-num">4</div><h3>Before you sign</h3><p>Read the 12-step checklist and the 2027 changes in the guide, then confirm the final terms with the bank or platform.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="card kit-card">
+      <div>
+        <h2 style="margin-top:0">LoanRefiKR Pro — refinance, repayment &amp; DSR kit ($12)</h2>
+        <p>The same calculations as the web calculator in an Excel workbook (6 sheets with formulas), a 40-row refinance review register, a 5-page PDF guide (EN · KO · VI), the checklist and 30 AI prompts.</p>
+        <ul class="pro-feature-list" style="margin:10px 0 14px"><li>Excel 6 sheets — Summary · Refinance_Calc · Repayment_Compare · Prepayment_Fee · DSR_Limit · Inputs</li><li>Refinance review register, 40 rows — balance, rate, fee, break-even auto-calculated</li><li>PDF guide 5 pages (EN · Korean · Vietnamese)</li><li>Bank prepayment-fee table (2026 disclosure, plus the pre-13 Jan 2025 old rates)</li><li>2027 changes (12 items) · 12-step checklist · 30 AI prompts</li><li>Same licence key activates Pro in the web app — one-time $12</li></ul>
+        <p class="field-hint">Checkout on Gumroad (card or PayPal) → licence key by email → paste it into the ★ Pro box in the web app.</p>
+        <a class="btn btn-accent" href="https://halka2.gumroad.com/l/tetbonusvn-pro" target="_blank" rel="noopener">See the Pro kit on Gumroad — $12</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head"><h2>Frequently asked</h2></div>
+    <div class="faq"><details><summary>When does the prepayment fee become ₩0?</summary><p>Three years after the loan agreement — FCPA §20 bars any fee after that. A 30-year term still uses 3 years (1,095 days) as the denominator. KakaoBank mortgages are waived for applications up to 30 Jun 2027; policy jeonse loans (버팀목) and card loans are exempt too.</p></details><details><summary>What fee rate applies if I refinance in January 2027?</summary><p>Rates for contracts signed in 2027 are disclosed by the banks on the Korea Federation of Banks portal in January 2027. The 2026 disclosed rates apply to contracts up to 31 Dec 2026. The rate on your existing loan is the one fixed at signing and stays until maturity.</p></details><details><summary>Is refinancing always a gain?</summary><p>No. Total cost (prepayment fee + your half of the deed tax + mortgage-release cost) must be recovered from the savings first — the break-even months in tab ① must be shorter than the remaining term. A refinance is a new contract, so a new 3-year fee period starts.</p></details><details><summary>How does the 2027 stress DSR change?</summary><p>H1 2027 stays as now: metro/regulated mortgage stage 3 at 100% (3.0%p), local mortgage stage 2 at 50% (0.75%p), credit and other loans stage 3 at 100% (1.5%p). The exact metro stress rate for H1 2027 is announced by the Korea Federation of Banks at the end of December.</p></details><details><summary>How is my mortgage limit decided?</summary><p>The lowest of: DSR limit (40% banks, 50% non-banks), LTV limit (regulated no-home 40%, etc.), and the house-price cap in the metro/regulated area (≤₩1.5bn → ₩600M · ≤₩2.5bn → ₩400M · above → ₩200M). LTV also subtracts the senior-tenant deduction (방공제: Seoul ₩55M).</p></details><details><summary>Does the mortgage interest deduction change in 2027?</summary><p>Yes. For interest paid from 1 Jan 2027 the borrower must actually live in the home (Income Tax Act §52⑤3, Law 22151). Mortgages set up on or before 31 Dec 2026 keep the old rule through 2029. For jeonse-loan principal &amp; interest deduction, a spouse living apart may claim their own from repayments in 2027 (couple cap ₩4M).</p></details></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/logo.svg" alt="" width="40" height="40">
+        <div><strong>LoanRefiKR</strong><p>Korea loan refinance · prepayment fee · DSR calculator (2027)</p></div>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="index.html">Calculator</a></li>
+          <li><a href="guide.html">2027 guide</a></li>
+          <li><a href="https://halka2.gumroad.com/l/tetbonusvn-pro" target="_blank" rel="noopener">Pro kit (Gumroad)</a></li>
+          <li><a href="../index.html">VietTradeCalc ↗</a></li><li><a href="../tradedocgen/">TradeDocGen ↗</a></li><li><a href="../vietpayrollcalc/">VietPayrollCalc ↗</a></li><li><a href="../2027reset/">2027 Reset Planner ↗</a></li><li><a href="../multiviralgen/">MultiViralGen ↗</a></li><li><a href="../vietquotegen/">VietQuoteGen ↗</a></li><li><a href="../tripbudgetgen/">TripBudgetGen ↗</a></li><li><a href="../menucostcalc/">MenuCostCalc ↗</a></li><li><a href="../yearendtaxcalc/">YearEndTaxCalc ↗</a></li><li><a href="../vietsellercalc/">VietSellerCalc ↗</a></li><li><a href="../severancecalc/">SeveranceCalc ↗</a></li><li><a href="../hanoievcalc/">HanoiEVCalc ↗</a></li><li><a href="../vatcalckr/">VATCalcKR ↗</a></li><li><a href="../hkdcalc/">HKDCalc ↗</a></li><li><a href="../salarycalckr/">SalaryCalcKR ↗</a></li><li><a href="../renttaxvn/">RentTaxVN ↗</a></li><li><a href="../freelancetaxkr/">FreelanceTaxKR ↗</a></li><li><a href="../tetbonusvn/">TetBonusVN ↗</a></li><li><a href="../loanrefikr/">LoanRefiKR ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Info</h4>
+        <ul>
+          <li><a href="https://halka2.gumroad.com/l/tetbonusvn-pro" target="_blank" rel="noopener">Pro kit (Gumroad)</a></li>
+          <li><a href="guide.html">2027 guide &amp; sources</a></li>
+          <li><a href="https://halka2.gumroad.com" target="_blank" rel="noopener">Gumroad store</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">Reference calculator only — not financial or legal advice. Confirm the actual rate, limit and fee in your loan contract and with the lender&#x27;s disclosure.</p>
+    <p class="disclaimer">Custom calculators · workflow automation: @urihalka (Threads)</p>
+    <p class="copyright">© 2026 LoanRefiKR · computed in your browser · inputs stored on this device</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ LoanRefiKR Pro · $12 one-time</span>
+    <h2 id="pro-modal-title">Unlock Pro</h2>
+    <p class="modal-lead">One licence key unlocks the Pro features in this web app and the Gumroad kit.</p>
+    <ul class="pro-feature-list"><li>Watermark-free print/PDF — current tab or all 4 tabs (4 pages)</li><li>Excel (.xls) 6 sheets — Summary · Refinance_Calc · Repayment_Compare · Prepayment_Fee · DSR_Limit · Inputs</li><li>Save, load and delete up to 40 scenarios</li><li>Full bank fee table — credit loans, guarantee/other loans, pre-13 Jan 2025 old rates</li><li>Full year-by-year repayment schedule for the whole term</li><li>2 Pro presets — a 2023 fixed mortgage, a bullet loan about to mature</li><li>PDF guide · Excel workbook · 30 AI prompts · checklist (Gumroad kit)</li><li>One key for phone and PC (activated per browser)</li></ul>
+    <div class="pro-active-box" id="pro-active-box" hidden>
+      <span>Pro is active on this browser.</span>
+      <button type="button" class="btn btn-sm" id="pro-deactivate">Deactivate</button>
+    </div>
+    <div class="pro-price-box" id="pro-cta-box">
+      <div>
+        <div class="price">$12 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">one-time · lifetime</small></div>
+        <div class="price-note">Card · PayPal · Gumroad licence key</div>
+      </div>
+      <a class="btn btn-accent" href="https://halka2.gumroad.com/l/tetbonusvn-pro?wanted=true" target="_blank" rel="noopener">Buy on Gumroad</a>
+    </div>
+    <div class="license-box" id="pro-license-box">
+      <h3>Already bought? Enter your licence key</h3>
+      <div class="license-row">
+        <input id="pro-license-input" type="text" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="Already bought? Enter your licence key">
+        <button type="button" class="btn btn-primary" id="pro-verify-btn">Verify</button>
+      </div>
+      <p class="license-msg" id="pro-license-msg" role="status"></p>
+      <p class="license-help">The key is in the Gumroad receipt email, or re-open it from halka2.gumroad.com.</p>
+    </div>
+    <p class="field-hint" style="margin-top:14px">The key is sent only to the Gumroad API; it is stored in this browser.</p>
+    <p class="field-hint" style="margin-top:6px">Custom calculators · workflow automation: @urihalka (Threads)</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="tpl-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tpl-modal-title">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+    <span class="modal-badge">★ Pro</span>
+    <h2 id="tpl-modal-title">Saved scenarios ★Pro</h2>
+    <p class="modal-lead">Save the whole set of inputs under a name — up to 40.</p>
+    <div class="tpl-save-row">
+      <input id="tpl-name" type="text" autocomplete="off" placeholder="e.g. Mortgage ₩300M · Jan 2027 refinance check" aria-label="e.g. Mortgage ₩300M · Jan 2027 refinance check">
+      <button type="button" class="btn btn-primary btn-sm" id="tpl-save">Save</button>
+    </div>
+    <ul class="saved-list" id="tpl-list"></ul>
+    <p class="saved-empty" id="tpl-empty">No saved scenarios yet.</p>
+  </div>
+</div>
+<div id="print-area" aria-hidden="true"></div>
+<script src="assets/js/app.js?v=20261228a"></script>
+</body>
+</html>
