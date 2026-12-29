@@ -49,7 +49,7 @@
 
   /* ================= formatting ================= */
   var SEP = LANG === "vi" ? "." : ",";
-  var DEC = (LANG === "en") ? "." : ",";
+  var DEC = (LANG === "vi") ? "," : ".";
   function fmtN(n) {
     if (n === null || n === undefined || !isFinite(n)) return "—";
     var v = Math.round(n), neg = v < 0; v = Math.abs(v);
