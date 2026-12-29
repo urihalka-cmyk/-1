@@ -3048,3 +3048,47 @@ html[data-theme="dark"] .warn-callout { background: #0c2e2a; color: #99f6e4; }
 .pane[data-pane="ins"] .breakdown.guide-table td.num { white-space: normal; }
 .pane[data-pane="ins"] .breakdown.guide-table td:first-child { font-weight: 600; }
 .pane[data-pane="ins"] .breakdown.guide-table th { white-space: normal; line-height: 1.2; vertical-align: bottom; }
+
+/* ==========================================================================
+   CarTaxKR 2027 — theme override (navy / blue) + layout tweaks
+   ========================================================================== */
+:root {
+  --brand: #1d4ed8;
+  --brand-600: #1a3fa3;
+  --brand-50: #e6edfd;
+  --brand-ring: rgba(29, 78, 216, 0.25);
+  --hero-1: #0a1640;
+  --hero-2: #16307a;
+  --hero-3: #1d4ed8;
+}
+html[data-theme="dark"] {
+  --brand: #7aa7ff;
+  --brand-600: #4f80f5;
+  --brand-50: #12224a;
+  --brand-ring: rgba(122, 167, 255, 0.3);
+  --hero-1: #050b1e;
+  --hero-2: #0d2251;
+  --hero-3: #14307c;
+}
+.hero { background: linear-gradient(135deg, var(--hero-1) 0%, var(--hero-2) 55%, var(--hero-3) 100%); }
+.hero h1 .accent { color: #93c5fd; display: inline-block; }
+.topbar { background: linear-gradient(90deg, #0a1640, #1d4ed8); color: #dbeafe; }
+.topbar a { color: #fde68a; }
+html[data-theme="dark"] .warn-callout { background: #1e2a4a; color: #bfdbfe; }
+.calc-note { line-height: 1.55; }
+@media print {
+  .p-head { border-bottom-color: #1d4ed8; }
+  .p-brand { color: #1d4ed8; }
+  .p-sheet h2 { color: #1d4ed8; }
+  .p-box { border-color: #bfdbfe; background: #eff6ff; }
+  .p-table th { background: #1d4ed8; }
+  .p-table td { border-bottom-color: #bfdbfe; }
+  .p-table tr.p-tot td { border-top-color: #1d4ed8; }
+  .p-wm { color: #1d4ed8; }
+}
+/* CarTaxKR: prepay comparison table inside the narrow pane column */
+.pane[data-pane="prepay"] .breakdown.guide-table th,
+.pane[data-pane="prepay"] .breakdown.guide-table td { font-size: 12px; padding-left: 6px; padding-right: 6px; }
+.pane[data-pane="prepay"] .breakdown.guide-table th { white-space: normal; line-height: 1.2; vertical-align: bottom; }
+.breakdown.guide-table td.num { white-space: nowrap; }
+.pane[data-pane="acq"] .check-row { align-items: flex-start; font-size: .82rem; line-height: 1.45; }
