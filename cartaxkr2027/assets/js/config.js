@@ -1,0 +1,1 @@
+window.VC_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/cartaxkr2027/", "proProductUrl": "https://halka2.gumroad.com/l/cartaxkr-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/cartaxkr-pro?wanted=true", "licenseProductId": "", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};
