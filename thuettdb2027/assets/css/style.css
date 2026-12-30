@@ -3219,3 +3219,5 @@ html[data-theme="dark"] .breakdown.guide-table tr.row-chg td { background: rgba(
 .chk-item input { margin-top: 3px; }
 .chk-item.done span { text-decoration: line-through; color: var(--muted); }
 @media (max-width: 720px) { .tpl-textarea { min-height: 160px; } }
+.summary-table td.num, .summary-table th.num { white-space: nowrap; }
+.summary-table td { font-size: .86rem; }
