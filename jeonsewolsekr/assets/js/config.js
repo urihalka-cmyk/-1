@@ -1,0 +1,1 @@
+window.JWK_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/jeonsewolsekr/", "proProductUrl": "https://halka2.gumroad.com/l/jeonsewolsekr-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/jeonsewolsekr-pro?wanted=true", "licenseProductId": "", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};
