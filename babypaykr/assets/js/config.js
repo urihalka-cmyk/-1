@@ -1,0 +1,1 @@
+window.VC_CONFIG = {"siteUrl": "https://urihalka-cmyk.github.io/-1/babypaykr/", "proProductUrl": "https://halka2.gumroad.com/l/babypaykr-pro", "proCheckoutUrl": "https://halka2.gumroad.com/l/babypaykr-pro?wanted=true", "licenseProductId": "", "licenseEndpoint": "https://api.gumroad.com/v2/licenses/verify", "defaultLang": "en"};
