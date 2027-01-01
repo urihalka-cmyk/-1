@@ -1,0 +1,195 @@
+<!-- 2027년 1월 1일부터 달라지는 건강보험·병원비 총정리 — 외래진료 연 300회 90% 본인부담·무치악 임플란트 2개·장기요양보험료 13.9%·포괄수가 인하 -->
+<p><strong>2027년 1월 1일(금)</strong>부터 건강보험과 병원비 제도가 한꺼번에 바뀝니다. 한 해 <strong>외래진료가 300회를 넘으면 301회째부터 본인부담률이 90%</strong>로 오르고, <strong>치아가 하나도 없는 65세 이상 어르신도 임플란트 2개</strong>를 건강보험으로 시술받을 수 있게 됩니다. <strong>장기요양보험료율은 0.9994%(건강보험료 대비 13.90%)</strong>로 올라 세대당 월평균 약 1,100원이 더 나오고, <strong>맹장수술·제왕절개 등 7개 질병군 포괄수가</strong>는 6년 만에 개정돼 제왕절개(단태아) 본인부담이 0원이 됩니다. 건강보험료율은 작년과 같은 7.19%로 동결됩니다.</p>
+<p>이 글은 보건복지부 보도자료(2026년 9월 8일 국무회의, 11월 27일 제21차 건강보험정책심의위원회, 12월 29일 국무회의, 12월 30일 조간), 복지부 고시 제2026-259호, 국민건강보험법·노인장기요양보험법 시행령, 국민건강보험공단 급여 안내와 정책브리핑·연합뉴스·뉴시스·매일경제·중앙일보·한국일보 보도를 대조해 2027년 1월 1일 기준으로 정리했습니다. 특정 상품이나 제휴 링크가 없는 순수 정보 글입니다.</p>
+<h2>한눈에 보기 — 2027년 1월 1일부터 달라지는 숫자</h2>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">구분</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2026년 (현행)</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2027년 1월 1일부터</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">외래진료 본인부담 90% 기준</td><td style="border:1px solid #ccc;padding:8px">연 365회 초과 (366회째부터)</td><td style="border:1px solid #ccc;padding:8px"><strong>연 300회 초과 (301회째부터)</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">65세 이상 임플란트</td><td style="border:1px solid #ccc;padding:8px">부분 무치악만 (완전 무치악 제외)</td><td style="border:1px solid #ccc;padding:8px"><strong>완전 무치악(치아 0개)도 평생 2개</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">충치 치료 레진 급여 연령</td><td style="border:1px solid #ccc;padding:8px">5~12세</td><td style="border:1px solid #ccc;padding:8px"><strong>5~13세</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">건강보험료율</td><td style="border:1px solid #ccc;padding:8px">7.19%</td><td style="border:1px solid #ccc;padding:8px"><strong>7.19% 동결</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">장기요양보험료율 (소득 대비)</td><td style="border:1px solid #ccc;padding:8px">0.9448%</td><td style="border:1px solid #ccc;padding:8px"><strong>0.9994%</strong> (5.78% 인상)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">장기요양보험료율 (건강보험료 대비)</td><td style="border:1px solid #ccc;padding:8px">13.14%</td><td style="border:1px solid #ccc;padding:8px"><strong>13.90%</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">가입자 세대당 월평균 장기요양보험료</td><td style="border:1px solid #ccc;padding:8px">19,029원</td><td style="border:1px solid #ccc;padding:8px"><strong>20,129원</strong> (월 1,100원↑)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">복강경 맹장수술 본인부담 (예시)</td><td style="border:1px solid #ccc;padding:8px">약 122만 원</td><td style="border:1px solid #ccc;padding:8px"><strong>약 87만 원</strong> (35만 원↓)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">복강경 자궁적출술 본인부담 (예시)</td><td style="border:1px solid #ccc;padding:8px">약 169만 원</td><td style="border:1px solid #ccc;padding:8px"><strong>약 122만 원</strong> (47만 원↓)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">단태아 제왕절개 본인부담 (예시)</td><td style="border:1px solid #ccc;padding:8px">약 16만 원</td><td style="border:1px solid #ccc;padding:8px"><strong>0원</strong></td></tr>
+</tbody></table>
+<p>정리하면 <strong>“병원을 자주 다니는 사람은 300회를 넘기면 진료비가 크게 오르고, 65세 이상 무치악 어르신과 제왕절개·맹장수술 환자는 부담이 줄며, 월급에서 떼는 장기요양보험료는 조금 오른다”</strong>고 이해하면 됩니다. 달라지는 항목을 하나씩 자세히 살펴보겠습니다.</p>
+<h2>1) 외래진료 연 300회 초과 시 본인부담률 90% — 365회에서 300회로</h2>
+<p>2024년 7월부터 시행 중인 <strong>외래진료 본인부담 차등제</strong>는 한 해 외래진료를 <strong>365회</strong> 넘게 받으면 366회째부터 요양급여비용 총액의 <strong>90%</strong>를 환자가 내는 제도였습니다. 2027년 1월 1일 진료분부터 이 문턱이 <strong>300회</strong>로 65회 낮아집니다. 연 300회는 <strong>일주일에 약 6번</strong> 병원을 찾는 수준입니다.</p>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">구분</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2026년</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2027년 1월 1일부터</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">90% 적용 기준</td><td style="border:1px solid #ccc;padding:8px">연간 외래진료 365회 초과</td><td style="border:1px solid #ccc;padding:8px"><strong>연간 외래진료 300회 초과</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">적용 시작</td><td style="border:1px solid #ccc;padding:8px">366회째 외래진료부터</td><td style="border:1px solid #ccc;padding:8px"><strong>301회째 외래진료부터</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">본인부담률</td><td style="border:1px solid #ccc;padding:8px">300회까지는 일반 외래 본인부담률(의원 30% 등), 초과분은 요양급여비용 총액의 90%</td><td style="border:1px solid #ccc;padding:8px">동일 (기준 횟수만 300회로 하향)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">횟수 산정 기간</td><td style="border:1px solid #ccc;padding:8px">매년 1월 1일~12월 31일 (해가 바뀌면 0부터 다시 셈)</td><td style="border:1px solid #ccc;padding:8px">동일</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">근거</td><td style="border:1px solid #ccc;padding:8px">국민건강보험법 시행령 별표 2 제5호의2</td><td style="border:1px solid #ccc;padding:8px">시행령 개정(대통령령 제36675호, 2026. 9. 15. 공포) + <strong>복지부 고시 제2026-259호</strong>(2026. 12. 15. 개정, 2027. 1. 1. 시행)</td></tr>
+</tbody></table>
+<p>보건복지부에 따르면 우리나라 국민 1인당 연간 외래진료 횟수는 2024년 기준 <strong>17.9회</strong>로 경제협력개발기구(OECD) 평균(6.6회)의 약 <strong>2.7배</strong>입니다. 2025년 외래진료 이용자 약 4,840만 명 가운데 연 300회를 넘긴 사람은 <strong>7,765명</strong>이었고, 이들의 연평균 외래진료 횟수는 약 <strong>344.7회</strong>, 가장 많은 사례는 연간 <strong>1,775회</strong>였습니다. 정부는 여러 병원을 옮겨 다니며 같은 검사와 처방이 반복되는 과도한 외래 이용을 줄이겠다는 취지입니다.</p>
+<h3>얼마나 더 내나 — 계산 예시</h3>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">요양급여비용 총액 (예시)</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">의원 외래 30% 기준 (300회까지)</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">301회째부터 90% 적용</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">1회 추가 부담</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">1만 원</td><td style="border:1px solid #ccc;padding:8px">3,000원</td><td style="border:1px solid #ccc;padding:8px">9,000원</td><td style="border:1px solid #ccc;padding:8px">+6,000원</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">3만 원</td><td style="border:1px solid #ccc;padding:8px">9,000원</td><td style="border:1px solid #ccc;padding:8px">2만 7,000원</td><td style="border:1px solid #ccc;padding:8px">+1만 8,000원</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">5만 원</td><td style="border:1px solid #ccc;padding:8px">1만 5,000원</td><td style="border:1px solid #ccc;padding:8px">4만 5,000원</td><td style="border:1px solid #ccc;padding:8px">+3만 원</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">10만 원</td><td style="border:1px solid #ccc;padding:8px">3만 원</td><td style="border:1px solid #ccc;padding:8px">9만 원</td><td style="border:1px solid #ccc;padding:8px">+6만 원</td></tr>
+</tbody></table>
+<p>연 344.7회를 이용한 사람이 300회를 넘긴 44.7회를 요양급여비용 3만 원짜리 진료로 받는다고 가정하면 추가 부담은 약 <strong>80만 원</strong>이 됩니다. 90%를 적용받아 낸 진료비는 <strong>본인부담상한제</strong>의 연간 본인부담금 합산에서 제외되므로, 연말에 돌려받는 환급금도 줄어들 수 있습니다.</p>
+<h3>횟수는 어떻게 세나</h3>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">구분</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">산정 방식</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">포함</td><td style="border:1px solid #ccc;padding:8px">병·의원, 보건소 등 <strong>외래 방문</strong> 횟수</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">제외</td><td style="border:1px solid #ccc;padding:8px"><strong>약국 방문·조제 횟수, 처방(투약) 일수, 입원일수</strong> — 30일 치 고혈압약을 처방받아도 외래진료는 1회</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">하루에 여러 병원</td><td style="border:1px solid #ccc;padding:8px">병원마다 각각 1회 (A병원 + B의원 = 2회)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">같은 병원에서 두 과</td><td style="border:1px solid #ccc;padding:8px">진료과마다 1회 (내과 + 정형외과 = 2회)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">기준 기간</td><td style="border:1px solid #ccc;padding:8px">매년 1월 1일~12월 31일 — 2027년 1월 1일에 0부터 새로 셉니다</td></tr>
+</tbody></table>
+<h3>300회 기준에서 빠지는 사람 — 예외 대상</h3>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">예외 대상</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">인정 범위 (2027년 1월 1일 시행령 개정으로 명확해진 기준)</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px"><strong>아동</strong></td><td style="border:1px solid #ccc;padding:8px">18세에 도달하는 날이 속하는 연도의 <strong>12월 31일까지</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px"><strong>임산부</strong></td><td style="border:1px solid #ccc;padding:8px">임신 중인 날이 속한 연도의 1월 1일~12월 31일</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">출산·유산·사산한 사람</td><td style="border:1px solid #ccc;padding:8px">출산 등이 있은 날부터 6개월이 되는 날이 속한 연도의 12월 31일까지</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px"><strong>산정특례 대상 중증장애인</strong></td><td style="border:1px solid #ccc;padding:8px">해당 진료 전반 (단, 감기 같은 경증질환으로 진료받은 횟수는 300회에 포함)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">중증·희귀·중증난치질환자</td><td style="border:1px solid #ccc;padding:8px">산정특례에 등록된 <strong>해당 질환</strong>으로 받는 진료</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">심의로 인정</td><td style="border:1px solid #ccc;padding:8px">위 기준에 해당하지 않아도 국민건강보험공단 <strong>과다의료이용심의위원회</strong>가 의학적 필요성을 심의해 예외를 인정할 수 있음</td></tr>
+</tbody></table>
+<p>예를 들어 산정특례에 등록된 암 환자라도 등록 질환이 아닌 다른 질환으로 외래진료를 300회 넘게 받으면 90%가 적용됩니다. 2026년 12월 29일 국무회의에서 의결된 시행령 개정(대통령령 제37051호, 2027년 1월 1일 시행)은 아동·임산부가 연도 중에 요건에서 벗어나더라도 그해 말까지는 예외를 인정하도록 기간을 명확히 했습니다.</p>
+<h3>내 외래진료 횟수 확인하는 방법</h3>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">경로</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">순서</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">모바일 앱 <strong>The건강보험</strong></td><td style="border:1px solid #ccc;padding:8px">전체 메뉴 → 건강모아(건강iN) → 진료내용 → <strong>외래진료 이용 현황</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">공단 홈페이지 nhis.or.kr</td><td style="border:1px solid #ccc;padding:8px">건강모아 → 나의건강관리 → 나의 의료이용 정보 → <strong>외래진료 이용 현황</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">공단 '건강모아' 앱</td><td style="border:1px solid #ccc;padding:8px">외래진료 이용현황 (최근 3년 진료 횟수·진료비를 연령대 평균과 비교)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">공단 지사 방문</td><td style="border:1px solid #ccc;padding:8px">신분증 지참 후 창구에서 확인</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">전화</td><td style="border:1px solid #ccc;padding:8px">국민건강보험공단 <strong>1577-1000</strong></td></tr>
+</tbody></table>
+<p>확인 화면은 공동인증서·금융인증서 또는 간편인증 로그인이 필요하고, 청구·지급이 끝난 자료만 반영되므로 최근 3개월 진료는 빠져 있을 수 있습니다.</p>
+<h2>2) 65세 이상 완전 무치악 임플란트 2개 건강보험 — 치아가 하나도 없어도</h2>
+<p>그동안 65세 이상 노인 임플란트와 부분틀니는 위턱·아래턱 중 <strong>치아가 하나라도 남아 있는 부분 무치악</strong> 환자만 건강보험을 적용받았고, 치아가 전혀 없는 <strong>완전 무치악</strong> 환자는 완전틀니만 지원받았습니다. 2027년 1월 1일부터는 치아가 하나도 없는 어르신도 <strong>평생 2개</strong>의 임플란트를 건강보험으로 시술받고, 이어서 <strong>부분틀니</strong>까지 지원받을 수 있습니다. 보건복지부는 2026년 12월 30일 이 같은 내용을 발표했으며, 2026년 9월 8일 제15차 건강보험정책심의위원회에서 의결한 <strong>「건강보험 보장 1단계 혁신방안」</strong>의 후속 조치입니다. 매년 어르신 약 <strong>7만 명</strong>이 1인당 약 <strong>230만 원</strong>의 혜택을 볼 것으로 예상됩니다.</p>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">항목</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">내용</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">시행일</td><td style="border:1px solid #ccc;padding:8px"><strong>2027년 1월 1일</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">대상</td><td style="border:1px solid #ccc;padding:8px">만 65세 이상 건강보험 가입자·피부양자 중 위턱·아래턱에 치아가 하나도 없는 <strong>완전 무치악</strong> 환자</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">지원 개수</td><td style="border:1px solid #ccc;padding:8px"><strong>평생 2개</strong> (위·아래, 앞니·어금니 구분 없음)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">본인부담률</td><td style="border:1px solid #ccc;padding:8px">건강보험 가입자 <strong>30%</strong> (차상위 10~20%, 의료급여 1종 10%·2종 20%)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">함께 받는 틀니</td><td style="border:1px solid #ccc;padding:8px">임플란트 시술 후 <strong>부분틀니</strong>도 건강보험 적용 (본인부담 30%)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">완전틀니를 이미 받았다면</td><td style="border:1px solid #ccc;padding:8px">원칙적으로 완전틀니를 지원받은 날부터 <strong>7년이 지나야</strong> 같은 부위 임플란트 급여 가능. 구강 상태가 크게 변해 새 틀니 제작이 불가피하다는 의학적 소견이 있거나 천재지변 등 부득이한 사유가 있으면 예외</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">이미 임플란트 2개를 받았다면</td><td style="border:1px solid #ccc;padding:8px">추가 지원 불가 (평생 2개 한도)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">사전등록</td><td style="border:1px solid #ccc;padding:8px"><strong>시술 전 사전등록을 마친 뒤 시술을 시작</strong>해야 급여 적용. 2027년 1월 1일 전부터 비급여로 시술 중인 경우는 사전등록·급여 적용 불가</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">급여 재료·술식</td><td style="border:1px solid #ccc;padding:8px">분리형 식립재료(고정체·지대주), 비귀금속도재관(PFM) 또는 지르코니아 크라운. 일체형 재료·관골 식립·비급여 보철재료는 전액 비급여</td></tr>
+</tbody></table>
+<p>예를 들어 70대 부모님이 위·아래턱에 치아가 하나도 없어 그동안 완전틀니만 쓰셨다면, 2027년 1월 1일 이후 치과에서 <strong>대상자 판정 → 공단 사전등록 → 시술</strong> 순서로 진행하면 임플란트 2개를 본인부담 30%로 받을 수 있습니다. 사전등록은 치과에서 대행(요양기관정보마당)하므로 환자가 공단을 따로 찾아갈 필요는 없지만, <strong>등록 없이 시작하면 급여를 소급해서 받을 수 없다</strong>는 점을 기억해야 합니다.</p>
+<h3>함께 달라지는 치과 급여 — 충치 치료 레진 13세까지</h3>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">구분</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2026년</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2027년 1월 1일부터</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">광중합형 복합레진(충치 치료) 건강보험 연령</td><td style="border:1px solid #ccc;padding:8px">5~12세</td><td style="border:1px solid #ccc;padding:8px"><strong>5~13세</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">65세 이상 임플란트 대상</td><td style="border:1px solid #ccc;padding:8px">부분 무치악</td><td style="border:1px solid #ccc;padding:8px">부분 무치악 + <strong>완전 무치악</strong></td></tr>
+</tbody></table>
+<h2>3) 건강보험료율 7.19% 동결 · 장기요양보험료율 0.9994%(13.90%) 인상</h2>
+<p>2027년 <strong>건강보험료율은 7.19%로 동결</strong>됩니다(2026년 9월 8일 제15차 건정심 결정). 직장가입자는 보수월액의 7.19%를 회사와 절반씩 내므로 월급에서 떼는 본인 몫은 <strong>3.595%</strong>이고, 지역가입자 재산보험료 부과점수당 금액도 211.5원으로 그대로입니다. 다만 <strong>장기요양보험료율</strong>은 소득 대비 0.9448%에서 <strong>0.9994%</strong>로 5.78% 인상돼, 건강보험료에 곱하는 비율이 13.14%에서 <strong>13.90%</strong>로 오릅니다(노인장기요양보험법 시행령, 대통령령 제37003호, 2026년 12월 29일 공포, 2027년 1월 1일 시행).</p>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">항목</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2026년</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2027년</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">건강보험료율 (직장·지역)</td><td style="border:1px solid #ccc;padding:8px">7.19%</td><td style="border:1px solid #ccc;padding:8px"><strong>7.19% (동결)</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">직장가입자 본인 부담</td><td style="border:1px solid #ccc;padding:8px">3.595%</td><td style="border:1px solid #ccc;padding:8px">3.595%</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">지역 재산보험료 부과점수당 금액</td><td style="border:1px solid #ccc;padding:8px">211.5원</td><td style="border:1px solid #ccc;padding:8px">211.5원 (동결)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">장기요양보험료율 (소득 대비)</td><td style="border:1px solid #ccc;padding:8px">0.9448%</td><td style="border:1px solid #ccc;padding:8px"><strong>0.9994%</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">장기요양보험료율 (건강보험료 대비)</td><td style="border:1px solid #ccc;padding:8px">13.14%</td><td style="border:1px solid #ccc;padding:8px"><strong>13.90%</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">세대당 월평균 장기요양보험료</td><td style="border:1px solid #ccc;padding:8px">19,029원</td><td style="border:1px solid #ccc;padding:8px"><strong>20,129원</strong> (월 1,100원↑)</td></tr>
+</tbody></table>
+<p>계산은 간단합니다. <strong>장기요양보험료 = 건강보험료 × 13.90%</strong>입니다. 보수월액이 300만 원인 직장가입자를 예로 들면 건강보험료는 300만 원 × 7.19% = <strong>21만 5,700원</strong>(근로자·회사 각 10만 7,850원)으로 작년과 같고, 여기에 붙는 장기요양보험료는 28,344원에서 <strong>29,982원</strong>으로 약 1,638원 늘어납니다(회사와 절반씩 부담하므로 근로자 몫은 약 819원 증가).</p>
+<h2>4) 7개 질병군 포괄수가 6년 만에 전면 개정 — 맹장수술 122→87만 원, 제왕절개 0원</h2>
+<p><strong>포괄수가제</strong>는 입원해 수술을 받을 때 검사·수술·입원 등 항목별로 비용을 하나씩 매기지 않고, 질병군별로 미리 정해진 금액을 건강보험이 지급하는 제도입니다. 2026년 11월 27일 제21차 건강보험정책심의위원회가 2020년 이후 6년 만에 개정안을 의결해 2027년 1월부터 적용합니다. 대상은 <strong>7개 질병군</strong> — 수정체 절개술(백내장), 편도 및 아데노이드 절제술, 충수절제술(맹장수술), 서혜 및 대퇴부 탈장 수술, 항문 수술(치핵 등), 자궁 및 자궁부속기 수술, 제왕절개술입니다.</p>
+<p>이번 개정의 핵심은 그동안 환자가 비용의 <strong>80%</strong>를 따로 부담했던 <strong>절삭기</strong>(충수절제술·자궁 및 자궁부속기 수술에 쓰는 조직 절단 기구, 약 65만~78만 원)와 <strong>유착방지제</strong>(자궁 수술·제왕절개에 쓰는 재료, 약 1만 4,000~51만 원)를 포괄수가에 넣어 환자 본인부담률을 <strong>20%</strong>로 낮춘 것입니다. 개정에 따라 연간 1,132억 원이 추가로 듭니다.</p>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">수술 (예시)</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">기존 환자부담</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">2027년 1월부터</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">차이</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">복강경 충수절제술 (맹장수술)</td><td style="border:1px solid #ccc;padding:8px">약 122만 원</td><td style="border:1px solid #ccc;padding:8px"><strong>약 87만 원</strong></td><td style="border:1px solid #ccc;padding:8px">약 35만 원 ↓</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">복강경 자궁적출술</td><td style="border:1px solid #ccc;padding:8px">약 169만 원</td><td style="border:1px solid #ccc;padding:8px"><strong>약 122만 원</strong></td><td style="border:1px solid #ccc;padding:8px">약 47만 원 ↓</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">제왕절개분만 (단태아)</td><td style="border:1px solid #ccc;padding:8px">약 16만 원</td><td style="border:1px solid #ccc;padding:8px"><strong>0원</strong></td><td style="border:1px solid #ccc;padding:8px">약 16만 원 ↓</td></tr>
+</tbody></table>
+<p>복강경 맹장수술을 예로 들면, 기존에는 포괄수가 350만 원의 20%(70만 원)와 비포괄 치료재료 65만 원의 80%(52만 원)를 합쳐 122만 원을 냈습니다. 2027년부터는 기준수가 인상과 치료재료 포괄화가 반영된 435만 원(포괄수가 380만 원 + 치료재료 55만 원)의 20%인 <strong>87만 원</strong>만 부담하면 됩니다. 단태아 제왕절개는 포괄수가 본인부담금이 원래 0원이었지만 유착방지제 비용 16만 원을 따로 냈는데, 이 재료가 포괄수가에 들어가면서 환자 부담이 <strong>0원</strong>이 됩니다.</p>
+<p>다만 이 금액은 보건복지부가 제시한 대표 예시입니다. 실제 본인부담금은 입원일수, 병원 종류, 식대, 상급병실료, 비급여 진료 등에 따라 달라집니다. 건강보험심사평가원 홈페이지의 <strong>‘7개 질병군(DRG) 진료비 확인’</strong>에서 수술명과 입원일수 등을 넣어 예상 진료비를 계산해 볼 수 있습니다.</p>
+<h2>5) 그 밖에 2027년 1월부터 달라지는 건강보험 제도</h2>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">제도</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">내용</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">시행</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px"><strong>지역 가산분 본인부담 면제</strong></td><td style="border:1px solid #ccc;padding:8px">비수도권·수도권 취약지 종합병원 이상의 수술·처치 등 지역 우대 수가로 병원이 추가로 받는 <strong>지역 가산분</strong>은 환자 본인부담을 면제. 기본 요양급여 본인부담은 종전과 같음 (국민건강보험법 시행령 개정, 2026. 12. 29. 국무회의 의결)</td><td style="border:1px solid #ccc;padding:8px">2027. 1. 1.</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px"><strong>비대면 진료 제도화</strong></td><td style="border:1px solid #ccc;padding:8px">의료법 개정으로 정식 제도 시행(2026. 12. 24.), 2027년 1월부터 <strong>본 수가</strong> 적용. 대면진료 원칙, 재진 중심(최근 6개월 내 같은 병원·같은 증상), 초진은 같은 시·도 내 원칙, 동일 의료기관 월 최대 2회 급여</td><td style="border:1px solid #ccc;padding:8px">2026. 12. 24. 시행 / <strong>본 수가 2027. 1.</strong></td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">요양급여비용 차등 지급·공공정책급여</td><td style="border:1px solid #ccc;padding:8px">지역·필수·공공의료 기능 유지, 기관 간 협력, 환자 지속관리를 계약으로 보상하는 <strong>공공정책급여</strong> 도입 근거 마련</td><td style="border:1px solid #ccc;padding:8px">2027. 1. 1.</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px"><em>(이미 시행 중)</em> 희귀·중증난치·중증치매 산정특례</td><td style="border:1px solid #ccc;padding:8px">본인부담률 10% → <strong>7%</strong> (2028년 상반기 5% 예정)</td><td style="border:1px solid #ccc;padding:8px">2026. 12. 1. 진료분</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px"><em>(이미 시행 중)</em> 중증 당뇨병 관리기기</td><td style="border:1px solid #ccc;padding:8px">인슐린자동주입기·연속혈당측정기 본인부담 10~30%로 인하, 중증 2형 당뇨병까지 확대</td><td style="border:1px solid #ccc;padding:8px">2026. 12. 1.</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px"><em>(이미 시행 중)</em> 도수치료 관리급여</td><td style="border:1px solid #ccc;padding:8px">새 수술·골절 시 연간 인정 횟수 재산정(최대 48회), 6세 미만 사경 48회</td><td style="border:1px solid #ccc;padding:8px">2027. 1. 1.</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">요양급여내역 확인시스템</td><td style="border:1px solid #ccc;padding:8px">진료 현장에서 다른 의료기관 진료내역(CT·MRI)을 확인 — 반복 검사 방지</td><td style="border:1px solid #ccc;padding:8px">2026. 12. 24.</td></tr>
+</tbody></table>
+<p>도수치료 급여기준과 희귀질환 산정특례는 각각 <a href="https://hanoiminsu.tistory.com/44">도수치료 급여 기준 완화</a>, <a href="https://hanoiminsu.tistory.com/45">희귀질환 산정특례 77개 확대</a> 글에서 더 자세히 다뤘습니다.</p>
+<h2>6) 병원에 가기 전 챙길 체크리스트</h2>
+<table style="border-collapse:collapse;width:100%">
+<thead><tr>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">상황</th>
+<th style="border:1px solid #ccc;padding:8px;background:#f4f4f4">할 일</th>
+</tr></thead><tbody>
+<tr><td style="border:1px solid #ccc;padding:8px">병원을 자주 다닌다</td><td style="border:1px solid #ccc;padding:8px">The건강보험 앱 → 건강모아 → 진료내용 → <strong>외래진료 이용 현황</strong>에서 올해 횟수 확인</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">300회에 가깝다</td><td style="border:1px solid #ccc;padding:8px">단골 병원을 한두 곳으로 좁히고, 약국 방문·처방일수는 횟수에 포함되지 않음을 참고</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">65세 이상·치아 0개</td><td style="border:1px solid #ccc;padding:8px">치과에서 <strong>대상자 판정 → 사전등록</strong> 후 시술 시작 (등록 전 시술은 비급여)</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">완전틀니를 최근 받았다</td><td style="border:1px solid #ccc;padding:8px">지원받은 날부터 <strong>7년 경과</strong> 여부와 예외 사유(의학적 소견·천재지변) 확인</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">맹장수술·제왕절개 예정</td><td style="border:1px solid #ccc;padding:8px">병원이 <strong>포괄수가제</strong> 적용 기관인지, 진료비 예상액 확인</td></tr>
+<tr><td style="border:1px solid #ccc;padding:8px">월급 명세서가 궁금하다</td><td style="border:1px solid #ccc;padding:8px">건강보험료율 7.19% 동결, 장기요양보험료율 13.90% 적용 확인</td></tr>
+</tbody></table>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<h3>Q1. 외래진료 300회는 어떻게 세나요? 약국도 포함되나요?</h3>
+<p>아니요. <strong>병·의원, 보건소 등 외래 방문 횟수만</strong> 셉니다. 약국 방문, 처방(투약) 일수, 입원일수는 포함되지 않습니다. 30일 치 고혈압약을 처방받아도 외래진료는 1회이고, 하루에 두 병원을 가면 2회, 같은 병원에서 두 과를 보면 2회로 셉니다. 횟수는 매년 1월 1일부터 12월 31일까지로, 2027년 1월 1일에 0부터 다시 셉니다.</p>
+<h3>Q2. 301회째부터 얼마를 내나요?</h3>
+<p>301회째부터 그해 12월 31일까지 <strong>요양급여비용 총액의 90%</strong>를 환자가 냅니다. 요양급여비용이 3만 원인 의원 진료라면 지금은 30%(9,000원)이지만, 301회째부터는 2만 7,000원으로 1만 8,000원이 늘어납니다. 90%를 적용받아 낸 금액은 본인부담상한제 환급금 산정에서 제외됩니다.</p>
+<h3>Q3. 300회 기준에서 빠지는 사람은 누구인가요?</h3>
+<p>18세 미만 아동(18세 도달 연도 12월 31일까지), 임산부(임신 중인 날이 속한 연도), 출산·유산·사산 후 6개월이 되는 날이 속한 연도 말까지, 산정특례 대상 중증장애인, 중증·희귀·중증난치질환으로 해당 질환을 치료받는 환자입니다. 이에 해당하지 않아도 국민건강보험공단 <strong>과다의료이용심의위원회</strong>가 의학적 필요성을 심의해 예외를 인정할 수 있습니다. 다만 산정특례 중증장애인이라도 경증질환으로 받은 진료는 300회에 포함됩니다.</p>
+<h3>Q4. 65세 이상 부모님이 치아가 하나도 없는데 임플란트를 받을 수 있나요?</h3>
+<p>네. 2027년 1월 1일부터 <strong>완전 무치악</strong>인 만 65세 이상도 <strong>평생 2개</strong> 임플란트를 건강보험(본인부담 30%)으로 받을 수 있고 부분틀니까지 지원됩니다. 다만 <strong>시술 전 사전등록</strong>을 마친 뒤 시술을 시작해야 하며, 시행일 전부터 비급여로 시술 중이었던 경우는 적용되지 않습니다. 이미 건강보험으로 완전틀니를 지원받았다면 원칙적으로 7년이 지나야 같은 부위 임플란트 급여가 가능합니다.</p>
+<h3>Q5. 2027년 건강보험료는 얼마나 오르나요?</h3>
+<p>건강보험료율은 <strong>7.19%로 동결</strong>입니다. 다만 장기요양보험료율이 소득 대비 0.9448%에서 <strong>0.9994%</strong>(건강보험료 대비 13.90%)로 올라 가입자 세대당 월평균 장기요양보험료가 19,029원에서 <strong>20,129원</strong>으로 약 1,100원 늘어납니다. 계산은 건강보험료 × 13.90%입니다.</p>
+<h3>Q6. 맹장수술·제왕절개는 얼마나 줄어드나요?</h3>
+<p>보건복지부 예시 기준으로 복강경 충수절제술(맹장수술)은 122만 원에서 <strong>87만 원</strong>(35만 원↓), 복강경 자궁적출술은 169만 원에서 <strong>122만 원</strong>(47만 원↓), 단태아 제왕절개는 16만 원에서 <strong>0원</strong>으로 줄어듭니다. 실제 부담액은 입원일수·병원 종류·식대·비급여 진료에 따라 달라집니다.</p>
+<h2>참고 자료 및 문의</h2>
+<p>이 글은 보건복지부 2026년 9월 8일 국무회의 의결 보도자료, 보건복지부 고시 제2026-259호 「외래진료 본인부담차등 기준 등에 관한 고시」, 국민건강보험법 시행령(대통령령 제36675호·제37051호), 보건복지부 2026년 10월 30일 제5차 장기요양위원회, 노인장기요양보험법 시행령(대통령령 제37003호), 보건복지부 2026년 11월 27일 제21차 건강보험정책심의위원회, 보건복지부 2026년 12월 30일 「2027년부터 치아 없는 어르신에게도 임플란트 2개 지원」 보도자료, 2026년 12월 29일 국무회의 「국민건강보험법 시행령」 일부개정령안, 국민건강보험공단 「외래진료 본인부담 차등화 제도」·「치과임플란트 급여안내」·「노인틀니 건강보험 적용」 안내, 정책브리핑·연합뉴스·뉴시스·매일경제·중앙일보·한국일보 보도를 바탕으로 2027년 1월 1일 작성했습니다.</p>
+<p>개별 진료의 급여 여부와 본인부담금은 담당 의료기관과 국민건강보험공단(1577-1000, nhis.or.kr)에서 확인하는 것이 가장 정확합니다. 이 글은 일반 정보 안내로, 개인별 진료·보험료 판단을 대신하지 않습니다.</p>
